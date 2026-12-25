@@ -1,0 +1,590 @@
+[
+ {
+  "id": 0,
+  "name": "Коготь зверя",
+  "cat": 0,
+  "path": "dist/assets/s6_7.png",
+  "index": 140
+ },
+ {
+  "id": 1,
+  "name": "Пучок перьев",
+  "cat": 0,
+  "path": "dist/assets/s6_4.png",
+  "index": 138
+ },
+ {
+  "id": 2,
+  "name": "Клык вожака",
+  "cat": 0,
+  "path": "dist/assets/s6_5.png",
+  "index": 139
+ },
+ {
+  "id": 3,
+  "name": "Чешуя ящера",
+  "cat": 0,
+  "path": "dist/assets/s6_14.png",
+  "index": 137
+ },
+ {
+  "id": 4,
+  "name": "Череп зверя",
+  "cat": 0,
+  "path": "dist/assets/s6_10.png",
+  "index": 135
+ },
+ {
+  "id": 5,
+  "name": "Крыло мотылька",
+  "cat": 0,
+  "path": "dist/assets/s6_12.png",
+  "index": 136
+ },
+ {
+  "id": 6,
+  "name": "Красный гриб",
+  "cat": 1,
+  "path": "dist/assets/s7_0.png",
+  "index": 141
+ },
+ {
+  "id": 7,
+  "name": "Лунный гриб",
+  "cat": 1,
+  "path": "dist/assets/s7_1.png",
+  "index": 142
+ },
+ {
+  "id": 8,
+  "name": "Лечебный лист",
+  "cat": 1,
+  "path": "dist/assets/s7_2.png",
+  "index": 143
+ },
+ {
+  "id": 9,
+  "name": "Морозный цветок",
+  "cat": 1,
+  "path": "dist/assets/s7_3.png",
+  "index": 144
+ },
+ {
+  "id": 10,
+  "name": "Сухой корень",
+  "cat": 1,
+  "path": "dist/assets/s7_5.png",
+  "index": 145
+ },
+ {
+  "id": 11,
+  "name": "Солнечный цвет",
+  "cat": 1,
+  "path": "dist/assets/s7_6.png",
+  "index": 146
+ },
+ {
+  "id": 12,
+  "name": "Уголь",
+  "cat": 2,
+  "path": "dist/assets/s8_0.png",
+  "index": 147
+ },
+ {
+  "id": 13,
+  "name": "Серебряная руда",
+  "cat": 2,
+  "path": "dist/assets/s8_1.png",
+  "index": 148
+ },
+ {
+  "id": 14,
+  "name": "Золотая руда",
+  "cat": 2,
+  "path": "dist/assets/s8_2.png",
+  "index": 149
+ },
+ {
+  "id": 15,
+  "name": "Аметист",
+  "cat": 2,
+  "path": "dist/assets/s8_3.png",
+  "index": 151
+ },
+ {
+  "id": 16,
+  "name": "Ледяной кристалл",
+  "cat": 2,
+  "path": "dist/assets/s8_4.png",
+  "index": 152
+ },
+ {
+  "id": 17,
+  "name": "Кристальная жеода",
+  "cat": 2,
+  "path": "dist/assets/s8_5.png",
+  "index": 153
+ },
+ {
+  "id": 18,
+  "name": "Железный меч",
+  "cat": 3,
+  "path": "dist/assets/s9_0.png",
+  "index": 155
+ },
+ {
+  "id": 19,
+  "name": "Кинжал",
+  "cat": 3,
+  "path": "dist/assets/s9_1.png",
+  "index": 156
+ },
+ {
+  "id": 20,
+  "name": "Топор",
+  "cat": 3,
+  "path": "dist/assets/s9_2.png",
+  "index": 159
+ },
+ {
+  "id": 21,
+  "name": "Копьё",
+  "cat": 3,
+  "path": "dist/assets/s9_3.png",
+  "index": 160
+ },
+ {
+  "id": 22,
+  "name": "Охотничий лук",
+  "cat": 3,
+  "path": "dist/assets/s9_4.png",
+  "index": 161
+ },
+ {
+  "id": 23,
+  "name": "Арбалет",
+  "cat": 3,
+  "path": "dist/assets/s9_5.png",
+  "index": 162
+ },
+ {
+  "id": 24,
+  "name": "Шлем",
+  "cat": 3,
+  "path": "dist/assets/s9_6.png",
+  "index": 163
+ },
+ {
+  "id": 25,
+  "name": "Красный щит",
+  "cat": 3,
+  "path": "dist/assets/s9_7.png",
+  "index": 164
+ },
+ {
+  "id": 26,
+  "name": "Латная перчатка",
+  "cat": 3,
+  "path": "dist/assets/s9_8.png",
+  "index": 165
+ },
+ {
+  "id": 27,
+  "name": "Сапоги",
+  "cat": 3,
+  "path": "dist/assets/s9_9.png",
+  "index": 166
+ },
+ {
+  "id": 28,
+  "name": "Кольчуга",
+  "cat": 3,
+  "path": "dist/assets/s9_10.png",
+  "index": 157
+ },
+ {
+  "id": 29,
+  "name": "Верёвка",
+  "cat": 3,
+  "path": "dist/assets/s9_14.png",
+  "index": 158
+ },
+ {
+  "id": 30,
+  "name": "Стейк рогача",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-0.png",
+  "index": 52
+ },
+ {
+  "id": 31,
+  "name": "Рёбра зверя",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-1.png",
+  "index": 53
+ },
+ {
+  "id": 32,
+  "name": "Пряное мясо",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-2.png",
+  "index": 63
+ },
+ {
+  "id": 33,
+  "name": "Лапка грифона",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-3.png",
+  "index": 64
+ },
+ {
+  "id": 34,
+  "name": "Крыло грифона",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-4.png",
+  "index": 65
+ },
+ {
+  "id": 35,
+  "name": "Филе ящера",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-5.png",
+  "index": 66
+ },
+ {
+  "id": 36,
+  "name": "Жир ящера",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-6.png",
+  "index": 67
+ },
+ {
+  "id": 37,
+  "name": "Охотничьи колбаски",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-7.png",
+  "index": 68
+ },
+ {
+  "id": 38,
+  "name": "Кусочки мяса",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-8.png",
+  "index": 69
+ },
+ {
+  "id": 39,
+  "name": "Окорок зверя",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-9.png",
+  "index": 70
+ },
+ {
+  "id": 40,
+  "name": "Рёбра вожака",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-10.png",
+  "index": 54
+ },
+ {
+  "id": 41,
+  "name": "Хвост ящера",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-11.png",
+  "index": 55
+ },
+ {
+  "id": 42,
+  "name": "Мешочек бобов",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-12.png",
+  "index": 56
+ },
+ {
+  "id": 43,
+  "name": "Вяленое мясо",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-13.png",
+  "index": 57
+ },
+ {
+  "id": 44,
+  "name": "Грудинка зверя",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-14.png",
+  "index": 58
+ },
+ {
+  "id": 45,
+  "name": "Мозговая кость",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-15.png",
+  "index": 59
+ },
+ {
+  "id": 46,
+  "name": "Сердце зверя",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-16.png",
+  "index": 60
+ },
+ {
+  "id": 47,
+  "name": "Печень зверя",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-17.png",
+  "index": 61
+ },
+ {
+  "id": 48,
+  "name": "Язык зверя",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item5-18.png",
+  "index": 62
+ },
+ {
+  "id": 49,
+  "name": "Рога быка",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-0.png",
+  "index": 71
+ },
+ {
+  "id": 50,
+  "name": "Клыки кабана",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-1.png",
+  "index": 72
+ },
+ {
+  "id": 51,
+  "name": "Когти чудовища",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-2.png",
+  "index": 80
+ },
+ {
+  "id": 52,
+  "name": "Пятнистая шкура",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-3.png",
+  "index": 81
+ },
+ {
+  "id": 53,
+  "name": "Белый мех",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-4.png",
+  "index": 82
+ },
+ {
+  "id": 54,
+  "name": "Кожа ящера",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-5.png",
+  "index": 83
+ },
+ {
+  "id": 55,
+  "name": "Красная чешуя",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-6.png",
+  "index": 84
+ },
+ {
+  "id": 56,
+  "name": "Пёстрые перья",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-7.png",
+  "index": 85
+ },
+ {
+  "id": 57,
+  "name": "Лапа хищника",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-8.png",
+  "index": 86
+ },
+ {
+  "id": 58,
+  "name": "Кости зверя",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-9.png",
+  "index": 87
+ },
+ {
+  "id": 59,
+  "name": "Череп дракончика",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-10.png",
+  "index": 73
+ },
+ {
+  "id": 60,
+  "name": "Спинные шипы",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-11.png",
+  "index": 74
+ },
+ {
+  "id": 61,
+  "name": "Крыло летучей мыши",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-12.png",
+  "index": 75
+ },
+ {
+  "id": 62,
+  "name": "Выделанная кожа",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-13.png",
+  "index": 76
+ },
+ {
+  "id": 63,
+  "name": "Обломки костей",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-14.png",
+  "index": 77
+ },
+ {
+  "id": 64,
+  "name": "Панцирь чудовища",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-15.png",
+  "index": 78
+ },
+ {
+  "id": 65,
+  "name": "Золотые рога",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item6-16.png",
+  "index": 79
+ },
+ {
+  "id": 66,
+  "name": "Голубая слизь",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-0.png",
+  "index": 88
+ },
+ {
+  "id": 67,
+  "name": "Болотная слизь",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-1.png",
+  "index": 89
+ },
+ {
+  "id": 68,
+  "name": "Ядовитая железа",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-2.png",
+  "index": 98
+ },
+ {
+  "id": 69,
+  "name": "Глаза чудовища",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-3.png",
+  "index": 99
+ },
+ {
+  "id": 70,
+  "name": "Магическое ядро",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-4.png",
+  "index": 100
+ },
+ {
+  "id": 71,
+  "name": "Огненная печень",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-5.png",
+  "index": 101
+ },
+ {
+  "id": 72,
+  "name": "Сердце чудовища",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-6.png",
+  "index": 102
+ },
+ {
+  "id": 73,
+  "name": "Ядовитый клык",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-7.png",
+  "index": 103
+ },
+ {
+  "id": 74,
+  "name": "Паучий шёлк",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-8.png",
+  "index": 104
+ },
+ {
+  "id": 75,
+  "name": "Яйцо дракончика",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-9.png",
+  "index": 105
+ },
+ {
+  "id": 76,
+  "name": "Кристальная кость",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-10.png",
+  "index": 90
+ },
+ {
+  "id": 77,
+  "name": "Кровь чудовища",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-11.png",
+  "index": 91
+ },
+ {
+  "id": 78,
+  "name": "Ледяные перья",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-12.png",
+  "index": 92
+ },
+ {
+  "id": 79,
+  "name": "Ледяная железа",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-13.png",
+  "index": 93
+ },
+ {
+  "id": 80,
+  "name": "Огненная плоть",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-14.png",
+  "index": 94
+ },
+ {
+  "id": 81,
+  "name": "Теневой рог",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-15.png",
+  "index": 95
+ },
+ {
+  "id": 82,
+  "name": "Синяя чешуя",
+  "cat": 0,
+  "path": "dist/assets/ingredients/item7-16.png",
+  "index": 96
+ },
+ {
+  "id": 83,
+  "name": "Золотой жир",
+  "cat": 4,
+  "path": "dist/assets/ingredients/item7-17.png",
+  "index": 97
+ }
+]

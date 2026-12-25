@@ -1,0 +1,147 @@
+{
+  "triangles": 984,
+  "drawVertices": 1044,
+  "closedComponents": 27,
+  "UVIslands": 81,
+  "openOrReversedEdges": 0,
+  "overlapPixels": 0,
+  "atlas": 1536,
+  "three": "179",
+  "parts": [
+    {
+      "name": "Hide",
+      "begin": 0,
+      "count": 276
+    },
+    {
+      "name": "Scute_1",
+      "begin": 276,
+      "count": 32
+    },
+    {
+      "name": "Scute_2",
+      "begin": 308,
+      "count": 32
+    },
+    {
+      "name": "Scute_3",
+      "begin": 340,
+      "count": 32
+    },
+    {
+      "name": "Scute_4",
+      "begin": 372,
+      "count": 16
+    },
+    {
+      "name": "Scute_5",
+      "begin": 388,
+      "count": 32
+    },
+    {
+      "name": "Scute_6",
+      "begin": 420,
+      "count": 12
+    },
+    {
+      "name": "Scute_7",
+      "begin": 432,
+      "count": 28
+    },
+    {
+      "name": "Scute_8",
+      "begin": 460,
+      "count": 28
+    },
+    {
+      "name": "Scute_9",
+      "begin": 488,
+      "count": 36
+    },
+    {
+      "name": "Scute_10",
+      "begin": 524,
+      "count": 24
+    },
+    {
+      "name": "Scute_11",
+      "begin": 548,
+      "count": 16
+    },
+    {
+      "name": "Scute_12",
+      "begin": 564,
+      "count": 32
+    },
+    {
+      "name": "Scute_13",
+      "begin": 596,
+      "count": 32
+    },
+    {
+      "name": "Scute_14",
+      "begin": 628,
+      "count": 28
+    },
+    {
+      "name": "Scute_15",
+      "begin": 656,
+      "count": 28
+    },
+    {
+      "name": "Scute_16",
+      "begin": 684,
+      "count": 16
+    },
+    {
+      "name": "Scute_17",
+      "begin": 700,
+      "count": 28
+    },
+    {
+      "name": "Scute_18",
+      "begin": 728,
+      "count": 36
+    },
+    {
+      "name": "Scute_19",
+      "begin": 764,
+      "count": 28
+    },
+    {
+      "name": "Scute_20",
+      "begin": 792,
+      "count": 28
+    },
+    {
+      "name": "Scute_21",
+      "begin": 820,
+      "count": 28
+    },
+    {
+      "name": "Scute_22",
+      "begin": 848,
+      "count": 20
+    },
+    {
+      "name": "Scute_23",
+      "begin": 868,
+      "count": 28
+    },
+    {
+      "name": "Scute_24",
+      "begin": 896,
+      "count": 32
+    },
+    {
+      "name": "Scute_25",
+      "begin": 928,
+      "count": 24
+    },
+    {
+      "name": "Scute_26",
+      "begin": 952,
+      "count": 32
+    }
+  ]
+}

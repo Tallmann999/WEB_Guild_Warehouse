@@ -1,0 +1,175 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Коллекция · Гильдия трофеев</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100dvh;color:#f5e8ce;background:#101b1a;font:15px system-ui;display:flex;flex-direction:column;overflow:hidden}
+header,footer{padding:18px 4vw;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #73664c66}footer{border-top:1px solid #73664c66;justify-content:center;gap:16px}
+h1{font:normal clamp(24px,3vw,38px) Georgia;margin:5px 0 0}
+small{font-size:11px;color:#dabb7c;letter-spacing:2.4px;font-weight:600}
+.meta{color:#c5c6b8;text-align:right;font-size:14px;line-height:1.75}strong{color:#ecc888;font-weight:600}
+main{flex:1;position:relative;min-height:0;background:radial-gradient(ellipse at 50% 44%,#45605a 0,#223733 48%,#14221f 95%);isolation:isolate}
+canvas{display:block;width:100%;height:100%;position:absolute;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#tip{position:absolute;bottom:15px;width:100%;font-size:13px;text-align:center;color:#e8e4d1aa;pointer-events:none}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+button{color:#e1e3d6;border:1px solid #41544c;background:#1a2c28;font:500 14px system-ui;border-radius:8px;cursor:pointer;min-height:42px;padding:8px 14px}
+button:hover{border-color:#d5b778}button.on{color:#1e241e;background:#e5c28a;border-color:#e5c28a}
+#labels{position:absolute;inset:0;display:none;pointer-events:none;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+#labels div{display:flex;align-items:end;justify-content:center;font:20px Georgia;padding:0 0 12px;border:1px solid #a798691f}
+.four #labels{display:grid}.four #tip,.sheet footer,.sheet #tip,.uv #labels{display:none}
+.sheet header{padding:14px 4vw}.sheet main{background:radial-gradient(ellipse,#344c46,#172624)}
+#uv{display:none;object-fit:contain;cursor:default}.uv #uv{display:block}.uv #model{visibility:hidden}
+@media(max-width:780px){
+ header{padding:11px 15px;gap:4px}small{font-size:9px;letter-spacing:1.6px}.meta{font-size:12px}h1{font-size:23px}
+ footer{gap:7px;padding:10px 5px}button{padding:6px 9px;font-size:12px;min-height:40px}nav{gap:4px}
+ #tip{font-size:11px;bottom:8px}#labels div{font-size:15px}
+}
+@media(max-width:510px){header{display:block}.meta{text-align:left;margin-top:3px}.meta br{display:none}.meta strong{margin-right:10px}}
+@media(max-height:500px){header,#tip{display:none}footer{padding:4px;gap:4px}button{font-size:11px;padding:3px 6px;min-height:32px}}
+select{font:14px system-ui;background:#1a2c28;border:1px solid #576259;color:#f8dfaf;border-radius:8px;max-width:230px;padding:8px}
+header{padding:10px 2vw}h1{font-size:24px}#card{width:12%;height:19%;object-fit:contain;position:absolute;bottom:3%;left:2%;pointer-events:none;z-index:2}
+article{position:absolute;inset:0;background:#172624;z-index:4;text-align:center;overflow:auto}article img{width:100%;height:76%;object-fit:contain}p{margin:8px auto;max-width:780px;padding:6px;line-height:1.55}
+.four #card,.uv #card{display:none}
+@media(max-width:900px){header{display:flex;justify-content:center;gap:6px}header div:first-child{display:none}header nav{width:100%;flex-wrap:nowrap}select{font-size:12px;min-width:0}#item{flex:1}.meta{font-size:12px}.meta br{display:none}footer{gap:4px}button{padding:4px 7px;min-height:36px}header nav button{min-width:30px}}
+@media(max-height:500px){.meta{display:none}header{padding:3px}}
+</style>
+<header><div><small>ГИЛЬДИЯ ТРОФЕЕВ　 /　 КОЛЛЕКЦИЯ</small><h1></h1></div>
+<nav><select id="cat"><option value="-1">Все предметы</option><option value="0">Трофеи</option><option value="1">Травы и грибы</option><option value="2">Руда и камни</option><option value="3">Снаряжение</option><option value="4">Припасы</option></select><button id="prev">‹</button><select id="item"></select><button id="next">›</button></nav>
+<div class="meta"></div></header>
+<main><article hidden><img id="design"><p></p></article><img id="card" title="Оригинальная карточка"><canvas id="model"></canvas><canvas id="uv"></canvas><div id="labels"><div>Спереди</div><div>Сзади</div><div>Слева</div><div>Справа</div></div><div id="tip">Загрузка модели…</div></main>
+<footer><nav id="views"><button data-v="0">Спереди</button><button data-v="1">Слева</button><button data-v="2">Сзади</button><button data-v="3">Справа</button><button id="all">4 вида</button></nav>
+<nav><button id="art">Мокап и ТЗ</button><button id="spin">Вращать</button><button id="wire">Сетка</button><button id="unfold">UV-швы</button><button id="home">Сброс</button></nav></footer>
+<!-- THREE_LICENSE -->
+<script type="module">
+const $=s=>document.querySelector(s),tip=$('#tip'),canvas=$('#model'),uv=$('#uv'),main=$('main')
+try{
+/*THREE*/
+const library=CATALOG_DATA
+async function decode(row){
+const raw=Uint8Array.from(atob(row.glb),v=>v.charCodeAt(0)),size=new DataView(raw.buffer).getUint32(12,true),item=JSON.parse(new TextDecoder().decode(raw.subarray(20,20+size)))
+const block=k=>{let b=item.bufferViews[k];return raw.subarray(28+size+b.byteOffset,28+size+b.byteOffset+b.byteLength)}
+const mesh=new T.BufferGeometry()
+for(const [i,name] of ['position','normal','uv','index'].entries()){
+ let a=item.accessors[i],data=block(a.bufferView)
+ if(i===3)mesh.setIndex(new T.Uint16BufferAttribute(new Uint16Array(data.buffer,data.byteOffset,a.count),1))
+ else mesh.setAttribute(name,new T.Float32BufferAttribute(new Float32Array(data.buffer,data.byteOffset,data.byteLength/4),i===2?2:3))
+}
+const url=URL.createObjectURL(new Blob([block(item.images[0].bufferView)],{type:'image/png'}))
+const map=await new T.TextureLoader().loadAsync(url)
+map.flipY=false;map.colorSpace=T.SRGBColorSpace;map.anisotropy=4
+
+URL.revokeObjectURL(url)
+return {mesh,map}
+}
+let current=library.find(r=>r.id===+(location.hash.slice(1)||24))||library[0],{mesh,map}=await decode(current)
+const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true})
+renderer.setPixelRatio(Math.min(2,devicePixelRatio))
+const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,20)
+camera.position.z=5
+let obj=new T.Mesh(mesh,new T.MeshStandardMaterial({map,roughness:.84,metalness:0,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1}))
+scene.add(obj,new T.HemisphereLight(0xfff9ec,0xffedde,2.4))
+let wire=new T.LineSegments(new T.WireframeGeometry(mesh),new T.LineBasicMaterial({color:0xffe6aa,transparent:true,opacity:.8}))
+obj.add(wire);wire.visible=false
+function sun(color,x,y,z,power){const l=new T.DirectionalLight(color,power);l.position.set(x,y,z);scene.add(l)}
+sun(0xfff9ed,-3,4,5,1.3);sun(0xd0eeff,5,1,2,.75);sun(0xffdda7,2,2,-3,1)
+let yaw=-.43,pitch=.18,zoom=1,rot=false,four=false,flat=false,chosen=-1,dirty=true
+const sheet=false
+const update=(s,b)=>$(s).classList.toggle('on',b)
+function ui(){
+ document.body.classList.toggle('four',four);document.body.classList.toggle('uv',flat)
+ update('#wire',wire.visible);update('#unfold',flat);update('#all',four);update('#spin',rot)
+ for(const b of document.querySelectorAll('[data-v]'))b.classList.toggle('on',!flat&&!four&&+b.dataset.v===chosen)
+ $('article').hidden=true;update('#art',false)
+ tip.textContent=flat?'Бирюзовые линии обозначают разрезы':'Тяните для вращения  ·  Колесо или щипок для масштаба'
+ dirty=true
+}
+function reset(n=-1){
+ yaw=n<0?-.43:-n*Math.PI/2;pitch=n<0?.18:0;zoom=1;rot=flat=four=false;chosen=n;ui()
+}
+for(const b of document.querySelectorAll('[data-v]'))b.onclick=()=>reset(+b.dataset.v)
+$('#home').onclick=()=>{wire.visible=false;reset()}
+$('#spin').onclick=()=>{four=flat=false;rot=!rot;chosen=-1;ui()}
+$('#all').onclick=()=>{four=!four;rot=flat=false;zoom=1;ui()}
+$('#wire').onclick=()=>{flat=false;wire.visible=!wire.visible;ui()}
+const uvDraw=()=>{
+ const ctx=uv.getContext('2d'),verts=mesh.attributes.uv,edges=new Map()
+ const w=uv.width=uv.height=map.image.width
+ ctx.drawImage(map.image,0,0)
+ for(let i=0;i<mesh.index.count;i+=3)for(let k=0;k<3;k++){
+  let a=mesh.index.getX(i+k),b=mesh.index.getX(i+(k+1)%3)
+  const key=[Math.min(a,b),Math.max(a,b)].join()
+  edges.set(key,edges.has(key)?null:[a,b])
+ }
+ for(const seam of [false,true]){
+  ctx.beginPath()
+  for(const [key,e] of edges)if(!!e===seam){
+   const [a,b]=key.split(',').map(Number)
+   ctx.moveTo(verts.getX(a)*w,verts.getY(a)*w);ctx.lineTo(verts.getX(b)*w,verts.getY(b)*w)
+  }
+  ctx.strokeStyle=seam?'#5af1df':'#fff1c381';ctx.lineWidth=seam?2:1;ctx.stroke()
+ }
+}
+$('#unfold').onclick=()=>{rot=false;flat=!flat;if(flat)uvDraw();ui()}
+const pointers=new Map(),length=()=>{const [a,b]=pointers.values();return Math.hypot(a.x-b.x,a.y-b.y)}
+canvas.onpointerdown=e=>{if(four)return;canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,e);rot=false;ui()}
+const magnify=k=>{zoom=T.MathUtils.clamp(zoom*k,.55,4);dirty=true}
+canvas.onpointermove=e=>{
+ const old=pointers.get(e.pointerId);if(!old)return
+ const prev=pointers.size===2?length():0;pointers.set(e.pointerId,e)
+ if(prev)magnify(length()/prev)
+ else{yaw+=(e.x-old.x)*.011;pitch+=(e.y-old.y)*.011;chosen=-1;ui()}
+}
+canvas.onlostpointercapture=e=>pointers.delete(e.pointerId)
+canvas.onpointercancel=canvas.onpointerup=canvas.onlostpointercapture
+canvas.onwheel=e=>{e.preventDefault();if(!four)magnify(Math.exp(-e.deltaY*.0012))}
+canvas.ondblclick=()=>reset()
+function view(x,y,w,h,ang,tilt){
+ let pad=four?40:32,k=Math.min(w,h-pad)*.427*zoom
+ const X=w/(2*k),Y=h/(2*k),dy=pad*.37/k
+ Object.assign(camera,{left:-X,right:X,top:Y-dy,bottom:-Y-dy});camera.updateProjectionMatrix()
+ obj.rotation.set(tilt,ang,0,'XYZ')
+ renderer.setViewport(x,y,w,h);renderer.setScissor(x,y,w,h);renderer.render(scene,camera)
+}
+let last=0
+function draw(t){
+ if(rot){yaw+=Math.min(.08,(t-last)/1000)*.62;dirty=true}
+ last=t
+ if(dirty&&!flat){
+  let w=main.clientWidth,h=main.clientHeight
+  if(canvas.clientWidth!==canvas.width/renderer.getPixelRatio()||canvas.clientHeight!==canvas.height/renderer.getPixelRatio())renderer.setSize(w,h,false)
+  renderer.setScissorTest(true)
+  if(four)for(let i=0;i<4;i++)view(i%2*w/2,i<2?h/2:0,w/2,h/2,[0,2,3,1][i]*Math.PI/2,0)
+  else view(0,0,w,h,yaw,pitch)
+  dirty=false;document.body.dataset.ready='1'
+ }
+ requestAnimationFrame(draw)
+}
+new ResizeObserver(()=>dirty=true).observe(main)
+if(sheet){document.body.classList.add('sheet');four=true}
+const select=$('#item'),cat=$('#cat')
+let token=0
+function caption(){
+ $('h1').textContent=current.name;$('.meta').textContent=current.name+' · '+current.triangles+' трис · '+current.charts+' UV'
+ $('#card').src=current.icon;$('#design').src=current.art;$('p').textContent=current.brief
+ select.value=current.id
+}
+function populate(){
+ select.replaceChildren()
+ for(let row of library)if(+cat.value<0||row.cat===+cat.value)select.add(new Option(('0'+row.id).slice(-2)+'  '+row.name,row.id))
+}
+async function change(){
+ const seq=++token,row=library.find(r=>r.id===+select.value)
+ if(!row)return
+ let next=await decode(row)
+ if(seq!==token){next.map.dispose();next.mesh.dispose();return}
+ mesh.dispose();map.dispose();wire.geometry.dispose()
+ mesh=next.mesh;map=next.map;obj.geometry=mesh;obj.material.map=map;wire.geometry=new T.WireframeGeometry(mesh)
+ current=row;caption();reset();wire.visible=false;ui()
+}
+cat.onchange=()=>{populate();change()};select.onchange=change
+function step(d){select.selectedIndex=(select.selectedIndex+d+select.length)%select.length;change()}
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1)
+$('#art').onclick=()=>{rot=false;$('article').hidden=!$('article').hidden;update('#art',!$('article').hidden);update('#spin',false)}
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);if(e.key==='Escape')reset()}
+populate();caption();ui();draw(0)
+}catch(e){tip.textContent='Ошибка просмотра · '+e.message;throw e}
+</script></html>
