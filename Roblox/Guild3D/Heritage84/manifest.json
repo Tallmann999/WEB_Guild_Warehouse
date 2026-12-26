@@ -1,0 +1,653 @@
+[
+  {
+    "key": "I0",
+    "file": "../Collection/Трофеи/Models/0.glb",
+    "sha256": "5c901c34c7c4a9d563560db6d5348a48a24a2835c53054e2ca2c2aac452a9de5",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I1",
+    "file": "../Collection/Трофеи/Models/1.glb",
+    "sha256": "759f6bc7f2ddf1c57b1c990c7f4f38f7637de5249035ccd18d6dee270e25c3ab",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I2",
+    "file": "../Collection/Трофеи/Models/2.glb",
+    "sha256": "e7b1b4ccaeb7c5830e5c31ea8f468c4a6e65ad519e353d5d8b620087eadc94f6",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I3",
+    "file": "../ScaleStudy/Scale.glb",
+    "sha256": "917c7de74b297b39f525707fa8020ad209067523de93a77b52e2e5e2d0e0471b",
+    "triangles": 984,
+    "parts": 1
+  },
+  {
+    "key": "I4",
+    "file": "../Collection/Трофеи/Models/4.glb",
+    "sha256": "bf454b472de1652a681eea87ba69f0cf47400929dafbb8543858894382d10546",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I5",
+    "file": "../Collection/Трофеи/Models/5.glb",
+    "sha256": "d20b2b88f579e687e754f470ee3bd711de52954c767a3daf69cb7f5ccc8929b6",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I6",
+    "file": "../Collection/Растения/Models/6.glb",
+    "sha256": "10e66c9bce353ac4766dfbb4ba535706650312d21525846b5be6dc8a4004779f",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I7",
+    "file": "../Collection/Растения/Models/7.glb",
+    "sha256": "3ec49217f5a32290214f27d5d562d735f03069b65322265a3617826e2d6f13dd",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I8",
+    "file": "../Collection/Растения/Models/8.glb",
+    "sha256": "f91f0d65d15247e29daafad3c3df911d19ccb89a8f602464ec58947ce829803d",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I9",
+    "file": "../Collection/Растения/Models/9.glb",
+    "sha256": "8e054b431bae86e2716a1082fdf540487e60dceb4cfde745465e67d644f45e0a",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I10",
+    "file": "../Collection/Растения/Models/10.glb",
+    "sha256": "0015132206ae75937beb9088fed87a77968b20b61a6a0157b2e1febfe4e05109",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I11",
+    "file": "../Collection/Растения/Models/11.glb",
+    "sha256": "35877cb754217bac38a7471b88c7b5886a2579ee3015dfbf418ffa44aaaba348",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I12",
+    "file": "../Collection/Минералы/Models/12.glb",
+    "sha256": "6ae236cf29a5f2afc52876767f4a8a5b1a9493676449f943737b8ec9b742f045",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I13",
+    "file": "../Collection/Минералы/Models/13.glb",
+    "sha256": "1a7a2a84a7a2d674fb64cc1420488c99c4abc2c02412e6f2b516698e9f850887",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I14",
+    "file": "../Collection/Минералы/Models/14.glb",
+    "sha256": "e041c7e3e9f13f50654c5b7f5abbf9c180c92d052132e17e078f8ee1d79a29ca",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I15",
+    "file": "../Collection/Минералы/Models/15.glb",
+    "sha256": "a2cd9bdac6d34c1aa76efc82d9e07f412830f85d28f258817e23c9348012b14e",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I16",
+    "file": "../Collection/Минералы/Models/16.glb",
+    "sha256": "6c331126471e8aaef051f6d908df18794770fab5de8dae4d349df632b880e88b",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I17",
+    "file": "../Collection/Минералы/Models/17.glb",
+    "sha256": "6c5d1c940d873cc98febe92fef35edf4d7fefc70ce001d6864d418bbfe7c20ae",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I18",
+    "file": "../Collection/Снаряжение/Models/18.glb",
+    "sha256": "b84b147c8a4f470afbdb5d46784ae7589ad9c5dd760a76f3f037e353a2ffe7fc",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I19",
+    "file": "../Collection/Снаряжение/Models/19.glb",
+    "sha256": "0c62e529d99505439db9486ab406912af7922dcb7d424107a1011926ac18115f",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I20",
+    "file": "../Collection/Снаряжение/Models/20.glb",
+    "sha256": "98ac3cd48764e888bf994e372328ad66a97f8aa1f922f4688db12ebd0891a1a7",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I21",
+    "file": "../Collection/Снаряжение/Models/21.glb",
+    "sha256": "bf39fb5015284f858e390ae0655fb7ad1f9a6dea24c53a54049f56dbe78f9eff",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I22",
+    "file": "../Collection/Снаряжение/Models/22.glb",
+    "sha256": "904e0e328b165e053906cde3a5d0ba6dd577ef946578b13eea3e56e27bc39150",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I23",
+    "file": "../Collection/Снаряжение/Models/23.glb",
+    "sha256": "77077945f63cab0370266c2762ccc74c2a9e743cb96cc7f21e90f98123745bdd",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I24",
+    "file": "../HelmetStudy/Helmet.glb",
+    "sha256": "dc75ac20129e2db25578aca71d34d463a86ecc3c31bb414bf62b1116db58bc5f",
+    "triangles": 940,
+    "parts": 1
+  },
+  {
+    "key": "I25",
+    "file": "../Collection/Снаряжение/Models/25.glb",
+    "sha256": "946542d32c2964536426d5776a5587273fa622882e70880f7058ef6767682390",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I26",
+    "file": "../Collection/Снаряжение/Models/26.glb",
+    "sha256": "99acc28115eec20068312c4052e8d373a9aa0385e6c03e7c743fb7975fba6016",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I27",
+    "file": "../Collection/Снаряжение/Models/27.glb",
+    "sha256": "bb99fd397520e9027f550cfe281f35723e13a16f912de1fbf145b9180247171a",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I28",
+    "file": "../Collection/Снаряжение/Models/28.glb",
+    "sha256": "c3c1bd78e22c35b270e2f98e1f95b5c0f7809c6de67f33237404411daaad42ac",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I29",
+    "file": "../Collection/Снаряжение/Models/29.glb",
+    "sha256": "2b58c61ce423a07c229f639ea56e658030f3543efd13360784571566d51cd22b",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I30",
+    "file": "../Collection/Провизия/Models/30.glb",
+    "sha256": "890ae08224a77b3d9d8d6aaff152c95714d8709de6729d7cf882284011b57fb6",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I31",
+    "file": "../Collection/Провизия/Models/31.glb",
+    "sha256": "996f77e3cb11e6745c021a6e348c24b3cda5f59725ce98fff70f57b5fedf0a7f",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I32",
+    "file": "../Collection/Провизия/Models/32.glb",
+    "sha256": "43e29be2522941f3aedcf7c7a379559018ade6ba62e72b656e5b2bc87e26a504",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I33",
+    "file": "../Collection/Провизия/Models/33.glb",
+    "sha256": "752f1570b1665695ce2f61fdcb99647df5e748e403661d7837c3fe3a1289ebbf",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I34",
+    "file": "../Collection/Провизия/Models/34.glb",
+    "sha256": "5882972a929bd1e6f869aba32b07ce4c12c3d56111d457f7824608600f93e593",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I35",
+    "file": "../Collection/Провизия/Models/35.glb",
+    "sha256": "67eceae984fd4fd120e6891e71817b3b7ddeace67b7cfb15153f7c6b73d5c58b",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I36",
+    "file": "../Collection/Провизия/Models/36.glb",
+    "sha256": "b6a20c98bb17ed5e638857896fba2dd93457bdfe05d8d0e15cbde7212fd925e8",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I37",
+    "file": "../Collection/Провизия/Models/37.glb",
+    "sha256": "67b143fcf06088c83474541eba1aa755d835300181fefd1a6ad5b76fe05f4436",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I38",
+    "file": "../Collection/Провизия/Models/38.glb",
+    "sha256": "ba333895aa774f42512f5d94a35824d91d95e32175cfa15803d0981770431dcd",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I39",
+    "file": "../Collection/Провизия/Models/39.glb",
+    "sha256": "1831f34e480125e4639c86d92f51c183cdbe90e7508a2f880ef49c792c745024",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I40",
+    "file": "../Collection/Провизия/Models/40.glb",
+    "sha256": "778b80f9b5958475e32d6d0f0a183ca28c0ea29b87fab9b9622488942663fb1d",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I41",
+    "file": "../Collection/Провизия/Models/41.glb",
+    "sha256": "ca82c09ad748e3e1c3e91c6fd20fbe8be469045752e86f2ef2d98592dca95b21",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I42",
+    "file": "../Collection/Провизия/Models/42.glb",
+    "sha256": "c1b4740a64c59f849cfcc9f5f5c9063afbb16cd41601b54917639e9364c8a49d",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I43",
+    "file": "../Collection/Провизия/Models/43.glb",
+    "sha256": "f1a2e43ca6afe9ddc890368c2877605b8be569672e4b59e63d62193487e858b8",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I44",
+    "file": "../Collection/Провизия/Models/44.glb",
+    "sha256": "5ea92fc75a48f2e53593dea6937bdd2074c34319d8ca6d8fc1b947b1bdfcf345",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I45",
+    "file": "../Collection/Провизия/Models/45.glb",
+    "sha256": "abe114be39d4fd946eaa5474b7f470191197c1a56a838bae2ef0f947a7958a36",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I46",
+    "file": "../Collection/Провизия/Models/46.glb",
+    "sha256": "5b00c839fc73748f2f0bf8bd38f3d77749d1c49fd24ad049f0cb59877dbb1445",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I47",
+    "file": "../Collection/Провизия/Models/47.glb",
+    "sha256": "a945be055d4e635f7a9dec40b03319297ebf78ef5e9593298f10bf93b57bed72",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I48",
+    "file": "../Collection/Провизия/Models/48.glb",
+    "sha256": "72d5b06143f8409b0cfb112d96177e124cc97abb3b17c23ad8659ac5037f2fd9",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I49",
+    "file": "../Collection/Трофеи/Models/49.glb",
+    "sha256": "7dfa3c4a2d4ec6ccca318cfa6ed6c92fe38913d814d1f7b03e9b0bf4ec79ebd6",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I50",
+    "file": "../Collection/Трофеи/Models/50.glb",
+    "sha256": "efc225fbb501344883d6c8265681cb847665790823cd922c8fffcf0c733bc93c",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I51",
+    "file": "../Collection/Трофеи/Models/51.glb",
+    "sha256": "1dced136fdf1f4b34d97013fb2a289c32fdcf862f8938484321b0f410248ce37",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I52",
+    "file": "../Collection/Трофеи/Models/52.glb",
+    "sha256": "80a539ea7c8559c2a9b39253201a287e0ecddafc12aa96e41043d5552922fb83",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I53",
+    "file": "../Collection/Трофеи/Models/53.glb",
+    "sha256": "1239833568d46f7cc34f8e4f3e7312f27f6c4f034387bffaecafb74f233e08f9",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I54",
+    "file": "../Collection/Трофеи/Models/54.glb",
+    "sha256": "95ef8750beffa90e35210115dfed72de1100874874faeb84a8f631f18f40c1df",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I55",
+    "file": "../Collection/Трофеи/Models/55.glb",
+    "sha256": "cfc212ee63d77948418d0d39312b75d25dbc7a3a5e187fc83b43b8300d7bf892",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I56",
+    "file": "../Collection/Трофеи/Models/56.glb",
+    "sha256": "748aa7183221fc6ba74c51e7863aa818c0ce9f8dd5e09e55e8d2f80dc3362866",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I57",
+    "file": "../Collection/Трофеи/Models/57.glb",
+    "sha256": "97b2ae222a55a423a1b2f03a820c096709e5ebc8c22b40de4d34f9a7e2549b85",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I58",
+    "file": "../Collection/Трофеи/Models/58.glb",
+    "sha256": "283638ffe07ccb00ea4c68d33036ebed88717fe2a1d90d36854e1e42a08b651d",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I59",
+    "file": "../Collection/Трофеи/Models/59.glb",
+    "sha256": "4c960ce22452dcdc024758bb0c94977f025129353d17122509efaf18c685048b",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I60",
+    "file": "../Collection/Трофеи/Models/60.glb",
+    "sha256": "c19a0b27542d0ddbe61991687307fc03ecc02c9d8bdfde9bb3b216e9a26c0994",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I61",
+    "file": "../Collection/Трофеи/Models/61.glb",
+    "sha256": "5eebe2fc41656409acdc24ec40eeefcdbfdcece2461d686c8b2ed4195505b41f",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I62",
+    "file": "../Collection/Трофеи/Models/62.glb",
+    "sha256": "07a7f9231afaf7009a056362630595318f888d66a959be9d1bdafdda60b3c416",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I63",
+    "file": "../Collection/Трофеи/Models/63.glb",
+    "sha256": "3b42507e6bf3a088c7309878617636d1d5adcb3e6a752a8dfc019ef07491ae0f",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I64",
+    "file": "../Collection/Трофеи/Models/64.glb",
+    "sha256": "bcf782aba977bba408d7a562e714ad6e673e23db40cb736d8dd4d4945deb0d99",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I65",
+    "file": "../Collection/Трофеи/Models/65.glb",
+    "sha256": "ff4e23f0cbb14850ef3afbc3670c0ca5773167d1e8bb44409ac161da08c552fe",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I66",
+    "file": "../Collection/Провизия/Models/66.glb",
+    "sha256": "7a893b0faacc75288ae7655e37571c03ec278f88d70fa370078d79a8af3382e9",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I67",
+    "file": "../Collection/Трофеи/Models/67.glb",
+    "sha256": "05244607ee6d6b33faf820c03d669e96743350ce6e9f071d03fc76d4ba00b6d2",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I68",
+    "file": "../Collection/Трофеи/Models/68.glb",
+    "sha256": "9688a28c6dd6da3fb9904402f9cf1bde086d061e5e79d135a9893a191ea556e0",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I69",
+    "file": "../Collection/Провизия/Models/69.glb",
+    "sha256": "8aa54ddd560a6d18d4df944a3272d65c559149965043ae9761ce5a516adc5519",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I70",
+    "file": "../Collection/Трофеи/Models/70.glb",
+    "sha256": "99f537193d48c513d7eb44c036abbbf5b1fe3536f3776fe67871d773baa63451",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I71",
+    "file": "../Collection/Провизия/Models/71.glb",
+    "sha256": "cb1e74c6c1a4071b66468ab2321e8715e4e000e7fe0ab4b47e50c60a870b919c",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I72",
+    "file": "../Collection/Провизия/Models/72.glb",
+    "sha256": "3aa48c81fc634d9dffb2a734a009d4fea67dd34a3d3563c1ad1b99864a0c5c2b",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I73",
+    "file": "../Collection/Трофеи/Models/73.glb",
+    "sha256": "a0706cfad5733d30b647205e45ae400af127682bbfd99df95696b49a71af34fb",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I74",
+    "file": "../Collection/Трофеи/Models/74.glb",
+    "sha256": "a87ff59f9aa6138689da4a84172bff599353e034107e7ef2085348b27e3133e3",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I75",
+    "file": "../Collection/Провизия/Models/75.glb",
+    "sha256": "4ddd19e3061e8ff286476f13cec571bd98e145680eda2c3ac528682a559f4f97",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I76",
+    "file": "../Collection/Провизия/Models/76.glb",
+    "sha256": "1ecea3a77864e782c78042dc27781b750088c86a87c6603c39a702f546038fec",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I77",
+    "file": "../Collection/Провизия/Models/77.glb",
+    "sha256": "52c11f54444ffa36aa6ed7c15177a86a7f1103f870e3121a31095c9b2132803e",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I78",
+    "file": "../Collection/Трофеи/Models/78.glb",
+    "sha256": "3d79022fc5c20e612fac7413493728d7d7031415a9a9d44f395a08529549ea86",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I79",
+    "file": "../Collection/Трофеи/Models/79.glb",
+    "sha256": "db1cfa7e7e1cc11eabb6df6d07b528691dc467720b55838dc60f7196ab458060",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I80",
+    "file": "../Collection/Провизия/Models/80.glb",
+    "sha256": "03d634700078e992ace3bb09e492ea5b1503565d8b86565adf0718c2d8431968",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I81",
+    "file": "../Collection/Трофеи/Models/81.glb",
+    "sha256": "499542617911364396e62eb2f8cc164f92182836924d7dbb26b8fd35a7141f6e",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I82",
+    "file": "../Collection/Трофеи/Models/82.glb",
+    "sha256": "0f332f4e2773a890e968dae2e25887d9c02eb72d9930705829fac26ee7b88a37",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "I83",
+    "file": "../Collection/Провизия/Models/83.glb",
+    "sha256": "1ea69c6608e4fd20293a8bccb30256c7892c0c9477490be47b9c287424fffb7f",
+    "triangles": 1000,
+    "parts": 1
+  },
+  {
+    "key": "A01_Finn",
+    "file": "../HeritageWeb84/Cast/A01_Finn.glb",
+    "sha256": "3050a2b2ea1e3ec6052ce7c22fc2f89c68b8c8ce7553707c57b3eac0db5d0f6a",
+    "triangles": 10488,
+    "parts": 15
+  },
+  {
+    "key": "C01_Tom",
+    "file": "../HeritageWeb84/Cast/C01_Tom.glb",
+    "sha256": "1a5253cc30a9ca3ecc2ef2bde9a83622ff224aae109cb59559a06f0b2311aac3",
+    "triangles": 8304,
+    "parts": 15
+  },
+  {
+    "key": "C02_Mira",
+    "file": "../HeritageWeb84/Cast/C02_Mira.glb",
+    "sha256": "108d8bacdd22c6154221c6e008e61399d4a900f6347c73edd0fd84e61ed7922c",
+    "triangles": 12164,
+    "parts": 15
+  },
+  {
+    "key": "C03_Lev",
+    "file": "../HeritageWeb84/Cast/C03_Lev.glb",
+    "sha256": "ef0b8bc14495718d4a9681f0b9019250b8657f345b0a63d263a7f8a94ab6cd5b",
+    "triangles": 11088,
+    "parts": 15
+  },
+  {
+    "key": "C04_Tess",
+    "file": "../HeritageWeb84/Cast/C04_Tess.glb",
+    "sha256": "a378bd356cc182018499756a7e8f6cd1c6304db9e2a1e987eea4a8fe486f2ce0",
+    "triangles": 11096,
+    "parts": 15
+  },
+  {
+    "key": "C05_Remi",
+    "file": "../HeritageWeb84/Cast/C05_Remi.glb",
+    "sha256": "b2882a4f5bd0e5c58a935a2034a3a792abe322bfc0523fd958850e77dac098d9",
+    "triangles": 10222,
+    "parts": 15
+  },
+  {
+    "key": "C06_Agnes",
+    "file": "../HeritageWeb84/Cast/C06_Agnes.glb",
+    "sha256": "f8bc3d9aa4d441dce9674913ee29d85c6781d8a3b522be7fa2dea0932def8a3c",
+    "triangles": 12776,
+    "parts": 15
+  },
+  {
+    "key": "C07_Rune",
+    "file": "../HeritageWeb84/Cast/C07_Rune.glb",
+    "sha256": "a5bde765d1bac8a083a812f300636d8d30b9000be8792dc35c35b11113a13619",
+    "triangles": 11676,
+    "parts": 15
+  },
+  {
+    "key": "C08_Bee",
+    "file": "../HeritageWeb84/Cast/C08_Bee.glb",
+    "sha256": "439e55c3808d9be9f8818dcb400c09b2b24570b602cda196ee16a6ce9fee79c7",
+    "triangles": 10734,
+    "parts": 15
+  }
+]

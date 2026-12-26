@@ -1,0 +1,7 @@
+# Studio embeds Luau sources verbatim. Keep them identical on Windows checkouts.
+*.rbxlx binary
+*.luau text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.md text eol=lf

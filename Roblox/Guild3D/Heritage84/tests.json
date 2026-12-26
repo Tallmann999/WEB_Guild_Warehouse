@@ -1,0 +1,9 @@
+{
+  "runs": 64,
+  "calls": 2544,
+  "sorts": 12288,
+  "studies": 1536,
+  "payments": 1536,
+  "openings": 48,
+  "serverRevisions": 228
+}
