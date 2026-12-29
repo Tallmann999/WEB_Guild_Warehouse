@@ -1,0 +1,30 @@
+{
+  "quality": "light",
+  "kind": "prop",
+  "min": 300,
+  "limit": 1500,
+  "triangles": 1488,
+  "bytes": 2844064,
+  "materials": 7,
+  "clips": "CarryIdle, Walk",
+  "errors": 0,
+  "warnings": 0,
+  "LOD": 0,
+  "trianglesByMesh": {
+    "Bag": 364,
+    "Belt": 104,
+    "Cape": 228,
+    "Head": 160,
+    "Knot": 100,
+    "Left Arm": 44,
+    "Left Leg": 44,
+    "Right Arm": 44,
+    "Right Leg": 44,
+    "Torso": 28,
+    "Wolf": 328
+  },
+  "visibleMeshes": 11,
+  "skins": 1,
+  "joints": 7,
+  "usedTextureCount": 7
+}

@@ -1,0 +1,20 @@
+{
+  "CarryIdle": {
+    "frames": 91,
+    "maxLoopError": 0,
+    "maxSupportError": 0,
+    "peakLift": [
+      0,
+      0
+    ]
+  },
+  "Walk": {
+    "frames": 31,
+    "maxLoopError": 0,
+    "maxSupportError": 2.2550000000620685e-7,
+    "peakLift": [
+      0.19385883040000002,
+      0.19385883040000002
+    ]
+  }
+}

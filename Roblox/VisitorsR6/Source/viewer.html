@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Торн · Примерочная R6 · The Lootkeeper</title>
+<style>/*STYLES*/</style>
+</head><body data-mode="single">
+<header>
+ <div class="brand"><svg class="sigil" viewBox="0 0 64 48" aria-hidden="true"><path d="M3 24Q32-4 61 24Q32 52 3 24ZM32 9C20 16 20 32 32 39C44 32 44 16 32 9ZM32 1v5M32 42v5M11 7l4 4M53 7l-4 4"/><path d="M32 16l4 8-4 8-4-8z" fill="currentColor"/></svg><select id="visitor" aria-label="Гости лавки">@@GUESTS@@</select></div>
+ <nav id="modes" aria-label="Режим просмотра">
+  <button id="single" aria-pressed="true">@spin@Обзор 360°</button>
+  <button id="quad" aria-pressed="false">@grid@4 ракурса</button>
+  <button id="compare" aria-pressed="false">@split@С эскизом</button>
+ </nav>
+ <div class="actions">
+  <select id="movement" aria-label="Анимация"><option value="walk">Ходьба</option><option value="idle">На месте</option><option value="route">Пройтись</option></select><button id="capture" title="Сохранить текущий ракурс в PNG" aria-label="Сохранить снимок">@camera@<span>Снимок</span></button>
+  <button id="full" title="На весь экран" aria-label="На весь экран">@full@</button>
+ </div>
+</header>
+<main>
+ <section class="identity">
+  <div class="kicker"><b>@@TYPE@@</b><em></em><i></i></div>
+  <h1>Торн</h1>
+  <p>Охотник на чудовищ</p>
+  <div class="stats"><strong>R6</strong><span id="count">1 488</span> треуг.</div>
+  <button id="sketch" title="Сравнить с исходным эскизом">
+   <span class="print"><img alt="Эскиз охотника героя" draggable="false" id="drawing" src="data:image/png;base64,@@b64(../../Visitors2D/Views/03-Thorn/01-front.png)@@"></span>
+   <span class="legend">Эскиз героя @expand@</span>
+  </button>
+ </section>
+ <div id="viewport">
+  <section id="stage" tabindex="0" aria-label="3D-модель героя. Перетащите для поворота, используйте колесо для приближения.">
+   <button id="exitPart" hidden>@left@ К персонажу</button><div id="wait" role="status">Загружаю героя…</div>
+   <div id="art" hidden><img alt="Эскиз с выбранного ракурса"><b>Эскиз</b></div>
+   <div id="tiles" hidden></div>
+  </section>
+  <div id="compass" aria-hidden="true"><div id="dial"></div><span id="angle">341°</span></div>
+  <div class="tools">
+    <button id="spin" aria-pressed="false" title="Автовращение" aria-label="Автовращение">@spin@</button>
+    <button id="out" title="Отдалить" aria-label="Отдалить">@minus@</button>
+    <button id="in" title="Приблизить" aria-label="Приблизить">@plus@</button>
+    <button id="reset" title="Вернуть исходный ракурс" aria-label="Сброс камеры">@reset@</button>
+  </div>
+  <footer>
+    <div class="angles" aria-label="Сторона обзора">
+     <button data-angle="0">Спереди</button>
+     <button data-angle="-90">Слева</button>
+     <button data-angle="180">Сзади</button>
+     <button data-angle="90">Справа</button>
+     <span></span>
+     <button data-angle="up" title="Сверху">Сверху</button>
+     <button data-angle="down" title="Снизу">Снизу</button>
+    </div>
+    <div class="hint" id="hint">@mouse@Поворот мышью <i></i> Колесо для масштаба <i></i> Shift для сдвига</div>
+  </footer>
+ </div>
+ <button id="options" aria-expanded="false" aria-controls="panel">@options@ Облик</button>
+ <div id="shade"></div>
+ <aside id="panel" aria-label="Настройки облика">
+   <div id="dress">
+    <div class="heading"><h2>Облик</h2><button id="restore" title="Вернуть исходный облик">@reset@ Сбросить</button></div>
+    <div class="pair"><button id="hero" aria-pressed="true">Торн</button><button id="base" aria-pressed="false">База R6</button></div>
+    <div class="heading"><h2>Снаряжение</h2><button id="all">Снять всё</button></div>
+    <div class="list">@@LAYERS@@</div>
+    <div class="revision"><button id="patch" aria-pressed="false">@grid@Проверка UV<i></i></button></div>
+    <select aria-label="Осмотреть отдельно" id="inspect"><option value="">Персонаж целиком</option><option value="Head">Только голова</option><option value="Knot">@@Hair@@</option><option value="Body">Только тело</option><option value="Wolf">@@Wolf@@</option><option value="Cape">@@Cape@@</option><option value="Bag">@@Bag@@</option><option value="Belt">@@Belt@@</option></select>
+    <button id="adjust">@options@Подогнать снаряжение @right@</button>
+    <div class="extras">
+     <button id="play" aria-pressed="true">@pause@@play@<span>Пауза</span></button>
+     <button id="wire" aria-pressed="false">@wire@Сетка</button>
+    </div>
+   </div>
+   <section id="fit" hidden>
+    <div class="heading"><button id="toDress">@left@ Облик</button><button id="undo">Сбросить деталь</button></div>
+    <h2>Посадка</h2>
+    <select id="item" aria-label="Деталь для подгонки"></select>
+    <div id="sliders"></div>
+    <p>Размер и смещение применяются только в просмотрщике.</p>
+    <button id="saveFit">@save@ Сохранить настройки</button>
+    <button id="loadFit">Загрузить настройки</button>
+    <input type="file" id="import" accept=".json,application/json" hidden>
+   </section>
+ </aside>
+ <div id="notice" role="status" hidden></div>
+</main>
+<noscript>Для вращения модели включите JavaScript в браузере.</noscript>
+<!-- /*LICENSE*/ -->
+<script type="module">/*APP*/</script>
+</body></html>

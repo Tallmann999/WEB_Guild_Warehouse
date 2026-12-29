@@ -1,0 +1,1158 @@
+{
+  "ok": true,
+  "triangles": 1354,
+  "parts": 27,
+  "islands": 84,
+  "maps": [
+    {
+      "tex": "Body",
+      "w": 1024,
+      "h": 1024,
+      "triangles": 204,
+      "islands": 15,
+      "minimumGapPx": 12.000051199999916,
+      "minimumGapBetween": [
+        "Torso#0",
+        "Right Arm#1"
+      ],
+      "borderPx": 6.000025599999958,
+      "pxPerStud": 132.85672175662117,
+      "coveragePercent": 91.73432200031203,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Torso",
+          "triangles": 28,
+          "stretchRatio95ByArea": 1.0875540636835888,
+          "stretchRatioMax": 1.0875597519611484,
+          "worstStretch": "Torso#15",
+          "volume": 4.042997800000002,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 15.919295837869537,
+          "pixelArea": 272994.08941739425,
+          "minimumTrianglePixels": 262.3636018351346,
+          "pxPerStud": 130.9527718081199
+        },
+        {
+          "name": "Right Arm",
+          "triangles": 44,
+          "stretchRatio95ByArea": 1.2758632013057882,
+          "stretchRatioMax": 1.832595203292181,
+          "worstStretch": "Right Arm#27",
+          "volume": 1.9856320373333332,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 9.591408037641598,
+          "pixelArea": 172208.9594381402,
+          "minimumTrianglePixels": 15.871724633456836,
+          "pxPerStud": 133.99441213770808
+        },
+        {
+          "name": "Right Leg",
+          "triangles": 44,
+          "stretchRatio95ByArea": 1.2681923553392398,
+          "stretchRatioMax": 1.8277735316531034,
+          "worstStretch": "Right Leg#21",
+          "volume": 1.994624352,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 9.696948965964012,
+          "pixelArea": 172246.03798215862,
+          "minimumTrianglePixels": 11.236906631168438,
+          "pxPerStud": 133.27756991320646
+        },
+        {
+          "name": "Left Arm",
+          "triangles": 44,
+          "stretchRatio95ByArea": 1.2758632013057885,
+          "stretchRatioMax": 1.8325952032921882,
+          "worstStretch": "Left Arm#35",
+          "volume": 1.9856320373333332,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 9.5914080376416,
+          "pixelArea": 172208.95943814033,
+          "minimumTrianglePixels": 15.871724633456708,
+          "pxPerStud": 133.9944121377081
+        },
+        {
+          "name": "Left Leg",
+          "triangles": 44,
+          "stretchRatio95ByArea": 1.2681923553392398,
+          "stretchRatioMax": 1.8277735316531034,
+          "worstStretch": "Left Leg#27",
+          "volume": 1.994624352,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 9.696948965964012,
+          "pixelArea": 172246.0379821586,
+          "minimumTrianglePixels": 11.236906631168438,
+          "pxPerStud": 133.27756991320646
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Torso#14",
+          "count": 16,
+          "area": 11.86819583786954,
+          "uvArea": 208655.94716160267,
+          "pxPerStud": 132.59374338554454
+        },
+        {
+          "name": "Torso#16",
+          "count": 6,
+          "area": 2.02555,
+          "uvArea": 32169.071127895768,
+          "pxPerStud": 126.0224087887517
+        },
+        {
+          "name": "Torso#22",
+          "count": 6,
+          "area": 2.0255499999999995,
+          "uvArea": 32169.071127895764,
+          "pxPerStud": 126.0224087887517
+        },
+        {
+          "name": "Right Arm#14",
+          "count": 16,
+          "area": 7.46315441844172,
+          "uvArea": 137999.96026880265,
+          "pxPerStud": 135.98101134808243
+        },
+        {
+          "name": "Right Arm#25",
+          "count": 14,
+          "area": 1.0641268095999394,
+          "uvArea": 17104.499584668803,
+          "pxPerStud": 126.78226139495338
+        },
+        {
+          "name": "Right Arm#39",
+          "count": 14,
+          "area": 1.0641268095999394,
+          "uvArea": 17104.499584668807,
+          "pxPerStud": 126.7822613949534
+        },
+        {
+          "name": "Right Leg#14",
+          "count": 16,
+          "area": 7.608198108573312,
+          "uvArea": 137999.96026880262,
+          "pxPerStud": 134.67859416596374
+        },
+        {
+          "name": "Right Leg#25",
+          "count": 14,
+          "area": 1.0443754286953513,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 128.04484488220575
+        },
+        {
+          "name": "Right Leg#39",
+          "count": 14,
+          "area": 1.0443754286953508,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 128.04484488220578
+        },
+        {
+          "name": "Left Arm#14",
+          "count": 16,
+          "area": 7.463154418441722,
+          "uvArea": 137999.96026880265,
+          "pxPerStud": 135.98101134808243
+        },
+        {
+          "name": "Left Arm#25",
+          "count": 14,
+          "area": 1.0641268095999394,
+          "uvArea": 17104.4995846688,
+          "pxPerStud": 126.78226139495337
+        },
+        {
+          "name": "Left Arm#39",
+          "count": 14,
+          "area": 1.0641268095999394,
+          "uvArea": 17104.4995846688,
+          "pxPerStud": 126.78226139495337
+        },
+        {
+          "name": "Left Leg#14",
+          "count": 16,
+          "area": 7.608198108573312,
+          "uvArea": 137999.9602688026,
+          "pxPerStud": 134.67859416596372
+        },
+        {
+          "name": "Left Leg#25",
+          "count": 14,
+          "area": 1.0443754286953513,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 128.04484488220575
+        },
+        {
+          "name": "Left Leg#39",
+          "count": 14,
+          "area": 1.0443754286953508,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 128.04484488220578
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Head",
+      "w": 1024,
+      "h": 1024,
+      "triangles": 160,
+      "islands": 3,
+      "minimumGapPx": 34.00007679999999,
+      "minimumGapBetween": [
+        "Head#8",
+        "Head#144"
+      ],
+      "borderPx": 11.99994879999997,
+      "pxPerStud": 358.04203048571947,
+      "coveragePercent": 75.099428969933,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Head",
+          "triangles": 160,
+          "stretchRatio95ByArea": 2.1484672854294957,
+          "stretchRatioMax": 2.248554465703109,
+          "worstStretch": "Head#20",
+          "volume": 1.2608368985141103,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 6.142830406227792,
+          "pixelArea": 787474.5883157647,
+          "minimumTrianglePixels": 1812.997004800821,
+          "pxPerStud": 358.04203048571947
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Head#30",
+          "count": 128,
+          "area": 4.720541437097261,
+          "uvArea": 502999.9616000001,
+          "pxPerStud": 326.4284996021978
+        },
+        {
+          "name": "Head#128",
+          "count": 16,
+          "area": 0.6022032878282235,
+          "uvArea": 136299.60675587525,
+          "pxPerStud": 475.74665155147284
+        },
+        {
+          "name": "Head#144",
+          "count": 16,
+          "area": 0.8200856813023041,
+          "uvArea": 148175.0199598894,
+          "pxPerStud": 425.0674822459669
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Cape",
+      "w": 1024,
+      "h": 1024,
+      "triangles": 172,
+      "islands": 6,
+      "minimumGapPx": 26.240676599808783,
+      "minimumGapBetween": [
+        "Winter mantle#127",
+        "Winter mantle#128"
+      ],
+      "borderPx": 9.249996799999963,
+      "pxPerStud": 125.1480478828625,
+      "coveragePercent": 45.653466484625,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Winter mantle",
+          "triangles": 172,
+          "stretchRatio95ByArea": 1.7054972367751573,
+          "stretchRatioMax": 2.3966063943467293,
+          "worstStretch": "Winter mantle#33",
+          "volume": 2.307606850187254,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 30.565078336687893,
+          "pixelArea": 478711.29272582143,
+          "minimumTrianglePixels": 209.04208117006473,
+          "pxPerStud": 125.1480478828625
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Winter mantle#14",
+          "count": 56,
+          "area": 14.506145614786815,
+          "uvArea": 312071.689533396,
+          "pxPerStud": 146.67333596565484
+        },
+        {
+          "name": "Winter mantle#102",
+          "count": 56,
+          "area": 13.580080676764283,
+          "uvArea": 114462.36511293933,
+          "pxPerStud": 91.80792730709845
+        },
+        {
+          "name": "Winter mantle#112",
+          "count": 16,
+          "area": 0.6756258294617601,
+          "uvArea": 12377.727452326113,
+          "pxPerStud": 135.35282844619235
+        },
+        {
+          "name": "Winter mantle#128",
+          "count": 6,
+          "area": 0.5771041101419335,
+          "uvArea": 12911.488260898805,
+          "pxPerStud": 149.5757085063526
+        },
+        {
+          "name": "Winter mantle#134",
+          "count": 6,
+          "area": 0.5634428912092818,
+          "uvArea": 13732.386921083033,
+          "pxPerStud": 156.11623313230217
+        },
+        {
+          "name": "Winter mantle#140",
+          "count": 32,
+          "area": 0.6626792143238044,
+          "uvArea": 13155.635445178043,
+          "pxPerStud": 140.8978093373447
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Belt",
+      "w": 512,
+      "h": 512,
+      "triangles": 24,
+      "islands": 3,
+      "minimumGapPx": 11.665777283667737,
+      "minimumGapBetween": [
+        "Pouch_1#1",
+        "Pouch_1#4"
+      ],
+      "borderPx": 4.9999872,
+      "pxPerStud": 208.46976929098358,
+      "coveragePercent": 13.956592403104995,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Pouch_1",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.688661468929273,
+          "stretchRatioMax": 1.688661468929273,
+          "worstStretch": "Pouch_1#22",
+          "volume": 0.05311222711503978,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.8418469556025197,
+          "pixelArea": 36586.36958919556,
+          "minimumTrianglePixels": 235.3094950911996,
+          "pxPerStud": 208.46976929098358
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Pouch_1#0",
+          "count": 5,
+          "area": 0.19185445494096118,
+          "uvArea": 7880.686573798035,
+          "pxPerStud": 202.6730875234766
+        },
+        {
+          "name": "Pouch_1#1",
+          "count": 5,
+          "area": 0.16937987180572917,
+          "uvArea": 7880.686573798032,
+          "pxPerStud": 215.7004880491925
+        },
+        {
+          "name": "Pouch_1#10",
+          "count": 14,
+          "area": 0.4806126288558294,
+          "uvArea": 20824.996441599495,
+          "pxPerStud": 208.15884943940753
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Shoulder",
+      "w": 768,
+      "h": 768,
+      "triangles": 160,
+      "islands": 6,
+      "minimumGapPx": 12,
+      "minimumGapBetween": [
+        "Pauldron_1#2",
+        "Pauldron_2#41"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 162.8966380935365,
+      "coveragePercent": 51.623301401484014,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Pauldron_1",
+          "triangles": 80,
+          "stretchRatio95ByArea": 2.484834637798751,
+          "stretchRatioMax": 4.01901223629198,
+          "worstStretch": "Pauldron_1#40",
+          "volume": 0.9849599355929363,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 5.7373847771496935,
+          "pixelArea": 152243.3347998548,
+          "minimumTrianglePixels": 578.2981867890313,
+          "pxPerStud": 162.89665102457195
+        },
+        {
+          "name": "Pauldron_2",
+          "triangles": 80,
+          "stretchRatio95ByArea": 2.4848368276277037,
+          "stretchRatioMax": 4.01901650497884,
+          "worstStretch": "Pauldron_2#40",
+          "volume": 0.9849599355929368,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 5.737384777149695,
+          "pixelArea": 152243.28645843425,
+          "minimumTrianglePixels": 578.2981867890313,
+          "pxPerStud": 162.89662516250002
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Pauldron_1#18",
+          "count": 60,
+          "area": 3.7184816335069026,
+          "uvArea": 104202.15856924259,
+          "pxPerStud": 167.4000322817323
+        },
+        {
+          "name": "Pauldron_1#60",
+          "count": 10,
+          "area": 1.766430908074949,
+          "uvArea": 42258.179119050925,
+          "pxPerStud": 154.6703478408833
+        },
+        {
+          "name": "Pauldron_1#70",
+          "count": 10,
+          "area": 0.2524722355678455,
+          "uvArea": 5782.997111561257,
+          "pxPerStud": 151.3455565965976
+        },
+        {
+          "name": "Pauldron_2#18",
+          "count": 60,
+          "area": 3.718481633506903,
+          "uvArea": 104202.11395298528,
+          "pxPerStud": 167.39999644387726
+        },
+        {
+          "name": "Pauldron_2#60",
+          "count": 10,
+          "area": 1.7664309080749487,
+          "uvArea": 42258.17911905093,
+          "pxPerStud": 154.6703478408833
+        },
+        {
+          "name": "Pauldron_2#70",
+          "count": 10,
+          "area": 0.2524722355678455,
+          "uvArea": 5782.993386398025,
+          "pxPerStud": 151.34550785137233
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Knot",
+      "w": 768,
+      "h": 768,
+      "triangles": 428,
+      "islands": 33,
+      "minimumGapPx": 12,
+      "minimumGapBetween": [
+        "Mushroom_3#12",
+        "Fly agaric_11#13"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 89.2650958619562,
+      "coveragePercent": 23.831889515448996,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Mushroom_3",
+          "triangles": 128,
+          "stretchRatio95ByArea": 3.278551184271084,
+          "stretchRatioMax": 4.242704409107817,
+          "worstStretch": "Mushroom_3#64",
+          "volume": 2.484465464213994,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 14.078825001152525,
+          "pixelArea": 110952.36383215876,
+          "minimumTrianglePixels": 280.8201054309574,
+          "pxPerStud": 88.77385393248066
+        },
+        {
+          "name": "Stem_4",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.1751912237400695,
+          "stretchRatioMax": 1.1751912237400695,
+          "worstStretch": "Stem_4#11",
+          "volume": 0.0019870559962586374,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.09437439468527925,
+          "pixelArea": 747.9021251808458,
+          "minimumTrianglePixels": 8.524598011821842,
+          "pxPerStud": 89.02157918043557
+        },
+        {
+          "name": "Fly agaric_5",
+          "triangles": 36,
+          "stretchRatio95ByArea": 3.1876166001737714,
+          "stretchRatioMax": 3.47025965142069,
+          "worstStretch": "Fly agaric_5#23",
+          "volume": 0.013477174114128902,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.3623361972864421,
+          "pixelArea": 3079.8159806280455,
+          "minimumTrianglePixels": 15.154982213713929,
+          "pxPerStud": 92.19482048198883
+        },
+        {
+          "name": "Stem_6",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.2158586316024993,
+          "stretchRatioMax": 1.2158586316024993,
+          "worstStretch": "Stem_6#11",
+          "volume": 0.003603866001749943,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.14035456222896597,
+          "pixelArea": 1082.3465098602062,
+          "minimumTrianglePixels": 12.734491923578634,
+          "pxPerStud": 87.81524019265578
+        },
+        {
+          "name": "Fly agaric_7",
+          "triangles": 36,
+          "stretchRatio95ByArea": 3.161643931669055,
+          "stretchRatioMax": 3.420963567387273,
+          "worstStretch": "Fly agaric_7#23",
+          "volume": 0.024443154131249995,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.5388700415435849,
+          "pixelArea": 4594.319297422289,
+          "minimumTrianglePixels": 23.679508213923597,
+          "pxPerStud": 92.3354707080017
+        },
+        {
+          "name": "Stem_8",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.2011861022367263,
+          "stretchRatioMax": 1.2011861022367263,
+          "worstStretch": "Stem_8#11",
+          "volume": 0.0015448375827622949,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.07979383150000177,
+          "pixelArea": 621.1880920468691,
+          "minimumTrianglePixels": 8.524598011821968,
+          "pxPerStud": 88.23215797167461
+        },
+        {
+          "name": "Fly agaric_9",
+          "triangles": 36,
+          "stretchRatio95ByArea": 3.217457914593868,
+          "stretchRatioMax": 3.5257622191983726,
+          "worstStretch": "Fly agaric_9#23",
+          "volume": 0.010477827323249292,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.30635624263286176,
+          "pixelArea": 2586.39831800414,
+          "minimumTrianglePixels": 12.73428368031738,
+          "pxPerStud": 91.88282457292675
+        },
+        {
+          "name": "Stem_10",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.201185861750109,
+          "stretchRatioMax": 1.201185861750109,
+          "worstStretch": "Stem_10#11",
+          "volume": 0.012606194762225067,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.3234224131600193,
+          "pixelArea": 2462.6495570706493,
+          "minimumTrianglePixels": 30.41533593649126,
+          "pxPerStud": 87.26020938609761
+        },
+        {
+          "name": "Fly agaric_11",
+          "triangles": 36,
+          "stretchRatio95ByArea": 3.1761199139879266,
+          "stretchRatioMax": 3.448555415964607,
+          "worstStretch": "Fly agaric_11#23",
+          "volume": 0.08550126883006284,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 1.2417311315154123,
+          "pixelArea": 10433.347830902307,
+          "minimumTrianglePixels": 50.93755120779268,
+          "pxPerStud": 91.6638424414234
+        },
+        {
+          "name": "Stem_12",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.1981603890166126,
+          "stretchRatioMax": 1.1981603890166126,
+          "worstStretch": "Stem_12#11",
+          "volume": 0.0021056566667874473,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.09809325483716076,
+          "pixelArea": 792.5140423360515,
+          "minimumTrianglePixels": 10.524116574535544,
+          "pxPerStud": 89.88431446946991
+        },
+        {
+          "name": "Fly agaric_13",
+          "triangles": 36,
+          "stretchRatio95ByArea": 3.143193198770522,
+          "stretchRatioMax": 3.3853663374253604,
+          "worstStretch": "Fly agaric_13#23",
+          "volume": 0.014281572421171151,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.3766140580837515,
+          "pixelArea": 3213.358429991739,
+          "minimumTrianglePixels": 15.154982213713929,
+          "pxPerStud": 92.37008047107044
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Mushroom_3#30",
+          "count": 96,
+          "area": 7.765073712334258,
+          "uvArea": 67095.15046306579,
+          "pxPerStud": 92.95500406467505
+        },
+        {
+          "name": "Mushroom_3#96",
+          "count": 16,
+          "area": 5.558858242662531,
+          "uvArea": 38734.17824449955,
+          "pxPerStud": 83.4746052159391
+        },
+        {
+          "name": "Mushroom_3#112",
+          "count": 16,
+          "area": 0.7548930461557336,
+          "uvArea": 5123.035124593459,
+          "pxPerStud": 82.37984193943636
+        },
+        {
+          "name": "Stem_4#10",
+          "count": 12,
+          "area": 0.07433605152827924,
+          "uvArea": 605.8236672,
+          "pxPerStud": 90.27622144687726
+        },
+        {
+          "name": "Stem_4#12",
+          "count": 6,
+          "area": 0.012770606610000007,
+          "uvArea": 90.93057480327192,
+          "pxPerStud": 84.38188148540318
+        },
+        {
+          "name": "Stem_4#18",
+          "count": 6,
+          "area": 0.007267736547000001,
+          "uvArea": 51.14788317757396,
+          "pxPerStud": 83.89078230626626
+        },
+        {
+          "name": "Fly agaric_5#10",
+          "count": 24,
+          "area": 0.21818867543044224,
+          "uvArea": 2028.435998801259,
+          "pxPerStud": 96.4194282348707
+        },
+        {
+          "name": "Fly agaric_5#24",
+          "count": 6,
+          "area": 0.13211280555,
+          "uvArea": 960.4494070235152,
+          "pxPerStud": 85.26382051849686
+        },
+        {
+          "name": "Fly agaric_5#30",
+          "count": 6,
+          "area": 0.012034716305999999,
+          "uvArea": 90.93057480327192,
+          "pxPerStud": 86.92346690646357
+        },
+        {
+          "name": "Stem_6#10",
+          "count": 12,
+          "area": 0.11055332932896593,
+          "uvArea": 863.8608052282964,
+          "pxPerStud": 88.39668362852193
+        },
+        {
+          "name": "Stem_6#12",
+          "count": 6,
+          "area": 0.018992593800000013,
+          "uvArea": 142.07875309043663,
+          "pxPerStud": 86.49130074443727
+        },
+        {
+          "name": "Stem_6#18",
+          "count": 6,
+          "area": 0.010808639099999996,
+          "uvArea": 76.40695154147315,
+          "pxPerStud": 84.0777204374085
+        },
+        {
+          "name": "Fly agaric_7#10",
+          "count": 24,
+          "area": 0.3244923716435851,
+          "uvArea": 3057.3486715502545,
+          "pxPerStud": 97.06669423340234
+        },
+        {
+          "name": "Fly agaric_7#24",
+          "count": 6,
+          "area": 0.196479525,
+          "uvArea": 1394.8927246850444,
+          "pxPerStud": 84.25811806989606
+        },
+        {
+          "name": "Fly agaric_7#30",
+          "count": 6,
+          "area": 0.0178981449,
+          "uvArea": 142.07790118698958,
+          "pxPerStud": 89.09621540230185
+        },
+        {
+          "name": "Stem_8#10",
+          "count": 12,
+          "area": 0.06285134778730178,
+          "uvArea": 493.6327461863437,
+          "pxPerStud": 88.62264003181139
+        },
+        {
+          "name": "Stem_8#12",
+          "count": 6,
+          "area": 0.010797597170100008,
+          "uvArea": 76.40695154147315,
+          "pxPerStud": 84.12069958614217
+        },
+        {
+          "name": "Stem_8#18",
+          "count": 6,
+          "area": 0.006144886542600002,
+          "uvArea": 51.14839431905229,
+          "pxPerStud": 91.23449405858673
+        },
+        {
+          "name": "Fly agaric_9#10",
+          "count": 24,
+          "area": 0.1844790927032617,
+          "uvArea": 1691.620590786969,
+          "pxPerStud": 95.75862566245718
+        },
+        {
+          "name": "Fly agaric_9#24",
+          "count": 6,
+          "area": 0.11170176731999998,
+          "uvArea": 818.3714004054821,
+          "pxPerStud": 85.5943699735201
+        },
+        {
+          "name": "Fly agaric_9#30",
+          "count": 6,
+          "area": 0.0101753826096,
+          "uvArea": 76.40632681168938,
+          "pxPerStud": 86.65413406367536
+        },
+        {
+          "name": "Stem_10#10",
+          "count": 12,
+          "area": 0.2547507089776192,
+          "uvArea": 1974.530984745376,
+          "pxPerStud": 88.03883275531783
+        },
+        {
+          "name": "Stem_10#12",
+          "count": 6,
+          "area": 0.043765084420199996,
+          "uvArea": 305.62655670632404,
+          "pxPerStud": 83.566393387312
+        },
+        {
+          "name": "Stem_10#18",
+          "count": 6,
+          "area": 0.024906619762199995,
+          "uvArea": 182.4920156189488,
+          "pxPerStud": 85.59818156192006
+        },
+        {
+          "name": "Fly agaric_11#10",
+          "count": 24,
+          "area": 0.747735551162412,
+          "uvArea": 6944.536837613824,
+          "pxPerStud": 96.37128018443076
+        },
+        {
+          "name": "Fly agaric_11#24",
+          "count": 6,
+          "area": 0.45275245240500006,
+          "uvArea": 3183.184436582157,
+          "pxPerStud": 83.84950356218381
+        },
+        {
+          "name": "Fly agaric_11#30",
+          "count": 6,
+          "area": 0.041243127947999995,
+          "uvArea": 305.62655670632404,
+          "pxPerStud": 86.08346634727141
+        },
+        {
+          "name": "Stem_12#10",
+          "count": 12,
+          "area": 0.07726528794116076,
+          "uvArea": 622.6516224000007,
+          "pxPerStud": 89.76981874993642
+        },
+        {
+          "name": "Stem_12#12",
+          "count": 6,
+          "area": 0.013273850581200003,
+          "uvArea": 106.71649676328946,
+          "pxPerStud": 89.66383656920291
+        },
+        {
+          "name": "Stem_12#18",
+          "count": 6,
+          "area": 0.0075541163147999964,
+          "uvArea": 63.145923172761144,
+          "pxPerStud": 91.42833788902077
+        },
+        {
+          "name": "Fly agaric_13#10",
+          "count": 24,
+          "area": 0.22678639038855153,
+          "uvArea": 2161.9784481649513,
+          "pxPerStud": 97.63762028163778
+        },
+        {
+          "name": "Fly agaric_13#24",
+          "count": 6,
+          "area": 0.13731871824000003,
+          "uvArea": 960.449407023516,
+          "pxPerStud": 83.63197941998553
+        },
+        {
+          "name": "Fly agaric_13#30",
+          "count": 6,
+          "area": 0.012508949455199985,
+          "uvArea": 90.93057480327192,
+          "pxPerStud": 85.25984708028211
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Wolf",
+      "w": 768,
+      "h": 768,
+      "triangles": 90,
+      "islands": 6,
+      "minimumGapPx": 12,
+      "minimumGapBetween": [
+        "Stem_14#1",
+        "Fly agaric_15#0"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 273.9955303288515,
+      "coveragePercent": 27.424451610516495,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Stem_14",
+          "triangles": 36,
+          "stretchRatio95ByArea": 1.1941601349482551,
+          "stretchRatioMax": 1.2160476858474707,
+          "worstStretch": "Stem_14#17",
+          "volume": 0.020416539395012877,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.43390391735763284,
+          "pixelArea": 30803.573613955643,
+          "minimumTrianglePixels": 262.77621097955273,
+          "pxPerStud": 266.442663285867
+        },
+        {
+          "name": "Fly agaric_15",
+          "triangles": 54,
+          "stretchRatio95ByArea": 2.9313370096420925,
+          "stretchRatioMax": 3.3544434633069073,
+          "worstStretch": "Fly agaric_15#35",
+          "volume": 0.1384747914026321,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 1.7207297197601135,
+          "pixelArea": 130952.42385325718,
+          "minimumTrianglePixels": 439.39306256007023,
+          "pxPerStud": 275.867437520668
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Stem_14#16",
+          "count": 18,
+          "area": 0.33574738103547763,
+          "uvArea": 24270.315487266085,
+          "pxPerStud": 268.86321902594835
+        },
+        {
+          "name": "Stem_14#18",
+          "count": 9,
+          "area": 0.062556013310034,
+          "uvArea": 4168.264124140088,
+          "pxPerStud": 258.13273536694464
+        },
+        {
+          "name": "Stem_14#27",
+          "count": 9,
+          "area": 0.035600523012121146,
+          "uvArea": 2364.9940025494743,
+          "pxPerStud": 257.74297242466923
+        },
+        {
+          "name": "Fly agaric_15#16",
+          "count": 36,
+          "area": 1.0146324276339822,
+          "uvArea": 84453.33230765013,
+          "pxPerStud": 288.50545296985075
+        },
+        {
+          "name": "Fly agaric_15#36",
+          "count": 9,
+          "area": 0.6471460078197376,
+          "uvArea": 42544.54800391569,
+          "pxPerStud": 256.4016518825386
+        },
+        {
+          "name": "Fly agaric_15#45",
+          "count": 9,
+          "area": 0.0589512843063935,
+          "uvArea": 3954.543541691352,
+          "pxPerStud": 259.0010622954775
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Bag",
+      "w": 768,
+      "h": 768,
+      "triangles": 116,
+      "islands": 12,
+      "minimumGapPx": 12,
+      "minimumGapBetween": [
+        "Staff_16#14",
+        "Charm_19#1"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 153.98492545854663,
+      "coveragePercent": 20.618549519662487,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Staff_16",
+          "triangles": 32,
+          "stretchRatio95ByArea": 1.004009252391257,
+          "stretchRatioMax": 1.004009252391257,
+          "worstStretch": "Staff_16#9",
+          "volume": 0.20634169135705174,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 3.717169783138799,
+          "pixelArea": 84863.34465510989,
+          "minimumTrianglePixels": 124.08379623604188,
+          "pxPerStud": 151.09631513035498
+        },
+        {
+          "name": "Branch_17",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.002280638890424,
+          "stretchRatioMax": 1.002280638890424,
+          "worstStretch": "Branch_17#9",
+          "volume": 0.013272892339562348,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.39815906765717857,
+          "pixelArea": 9092.73234374296,
+          "minimumTrianglePixels": 71.1441890869247,
+          "pxPerStud": 151.118939863005
+        },
+        {
+          "name": "Branch_18",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.0027815121090884,
+          "stretchRatioMax": 1.0027815121090884,
+          "worstStretch": "Branch_18#8",
+          "volume": 0.01401017738057908,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.4181905986304161,
+          "pixelArea": 9554.730790309723,
+          "minimumTrianglePixels": 71.1441890869247,
+          "pxPerStud": 151.1548528907472
+        },
+        {
+          "name": "Charm_19",
+          "triangles": 36,
+          "stretchRatio95ByArea": 2.898992285240014,
+          "stretchRatioMax": 3.2227101784405936,
+          "worstStretch": "Charm_19#0",
+          "volume": 0.032274615860428305,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.5953794213500542,
+          "pixelArea": 18102.345729691493,
+          "minimumTrianglePixels": 17.785940705279923,
+          "pxPerStud": 174.36949818584003
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Staff_16#14",
+          "count": 16,
+          "area": 3.631587210637081,
+          "uvArea": 82878.00145919996,
+          "pxPerStud": 151.06762305327945
+        },
+        {
+          "name": "Staff_16#16",
+          "count": 8,
+          "area": 0.04279128651275879,
+          "uvArea": 992.6703698883376,
+          "pxPerStud": 152.30875130412394
+        },
+        {
+          "name": "Staff_16#24",
+          "count": 8,
+          "area": 0.04279128598895966,
+          "uvArea": 992.6728260216416,
+          "pxPerStud": 152.30894066259228
+        },
+        {
+          "name": "Branch_17#10",
+          "count": 12,
+          "area": 0.3606168687305517,
+          "uvArea": 8238.997644800169,
+          "pxPerStud": 151.15209477915792
+        },
+        {
+          "name": "Branch_17#12",
+          "count": 6,
+          "area": 0.01877110012970551,
+          "uvArea": 426.8666111547791,
+          "pxPerStud": 150.79996126395633
+        },
+        {
+          "name": "Branch_17#18",
+          "count": 6,
+          "area": 0.018771098796921404,
+          "uvArea": 426.86808778801236,
+          "pxPerStud": 150.8002274437672
+        },
+        {
+          "name": "Branch_18#10",
+          "count": 12,
+          "area": 0.38064838195132195,
+          "uvArea": 8700.997568000168,
+          "pxPerStud": 151.1898129073626
+        },
+        {
+          "name": "Branch_18#12",
+          "count": 6,
+          "area": 0.01877111360424199,
+          "uvArea": 426.8666111547791,
+          "pxPerStud": 150.79990713930536
+        },
+        {
+          "name": "Branch_18#18",
+          "count": 6,
+          "area": 0.018771103074852184,
+          "uvArea": 426.8666111547791,
+          "pxPerStud": 150.79994943385717
+        },
+        {
+          "name": "Charm_19#10",
+          "count": 24,
+          "area": 0.5833633197613238,
+          "uvArea": 17813.13647899116,
+          "pxPerStud": 174.7433424180933
+        },
+        {
+          "name": "Charm_19#24",
+          "count": 6,
+          "area": 0.007859181098897862,
+          "uvArea": 182.49201561895046,
+          "pxPerStud": 152.38186543230904
+        },
+        {
+          "name": "Charm_19#30",
+          "count": 6,
+          "area": 0.004156920489832467,
+          "uvArea": 106.71723508137934,
+          "pxPerStud": 160.2254217609904
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    }
+  ]
+}

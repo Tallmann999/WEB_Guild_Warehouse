@@ -1,0 +1,1384 @@
+{
+  "ok": true,
+  "triangles": 1498,
+  "parts": 32,
+  "islands": 103,
+  "maps": [
+    {
+      "tex": "Body",
+      "w": 1024,
+      "h": 1024,
+      "triangles": 300,
+      "islands": 15,
+      "minimumGapPx": 12.000051199999916,
+      "minimumGapBetween": [
+        "Torso#0",
+        "Right Arm#61"
+      ],
+      "borderPx": 6.000025599999958,
+      "pxPerStud": 136.9066313352145,
+      "coveragePercent": 91.73432200031202,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Torso",
+          "triangles": 28,
+          "stretchRatio95ByArea": 1.0875540636835888,
+          "stretchRatioMax": 1.0875597519611484,
+          "worstStretch": "Torso#15",
+          "volume": 4.042997800000002,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 15.919295837869537,
+          "pixelArea": 272994.08941739425,
+          "minimumTrianglePixels": 262.3636018351346,
+          "pxPerStud": 130.9527718081199
+        },
+        {
+          "name": "Right Arm",
+          "triangles": 76,
+          "stretchRatio95ByArea": 1.3820408775372546,
+          "stretchRatioMax": 2.387591819477854,
+          "worstStretch": "Right Arm#8",
+          "volume": 1.4544081590528601,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 7.9973660625201175,
+          "pixelArea": 172208.95943814018,
+          "minimumTrianglePixels": 15.871724633456836,
+          "pxPerStud": 146.74198298624816
+        },
+        {
+          "name": "Right Leg",
+          "triangles": 60,
+          "stretchRatio95ByArea": 1.6988885478940878,
+          "stretchRatioMax": 1.827773531653097,
+          "worstStretch": "Right Leg#25",
+          "volume": 1.8701246151402724,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 9.702758662867064,
+          "pixelArea": 172246.0379821586,
+          "minimumTrianglePixels": 11.236906631168438,
+          "pxPerStud": 133.23766279742833
+        },
+        {
+          "name": "Left Arm",
+          "triangles": 76,
+          "stretchRatio95ByArea": 1.382040877537261,
+          "stretchRatioMax": 2.3875918194778607,
+          "worstStretch": "Left Arm#11",
+          "volume": 1.4544081590528597,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 7.9973660625201175,
+          "pixelArea": 172208.95943814027,
+          "minimumTrianglePixels": 15.871724633456708,
+          "pxPerStud": 146.7419829862482
+        },
+        {
+          "name": "Left Leg",
+          "triangles": 60,
+          "stretchRatio95ByArea": 1.698888547894088,
+          "stretchRatioMax": 1.827773531653097,
+          "worstStretch": "Left Leg#19",
+          "volume": 1.8701246151402722,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 9.702758662867064,
+          "pixelArea": 172246.03798215854,
+          "minimumTrianglePixels": 11.236906631168438,
+          "pxPerStud": 133.2376627974283
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Torso#14",
+          "count": 16,
+          "area": 11.86819583786954,
+          "uvArea": 208655.94716160267,
+          "pxPerStud": 132.59374338554454
+        },
+        {
+          "name": "Torso#16",
+          "count": 6,
+          "area": 2.02555,
+          "uvArea": 32169.071127895768,
+          "pxPerStud": 126.0224087887517
+        },
+        {
+          "name": "Torso#22",
+          "count": 6,
+          "area": 2.0255499999999995,
+          "uvArea": 32169.071127895764,
+          "pxPerStud": 126.0224087887517
+        },
+        {
+          "name": "Right Arm#9",
+          "count": 14,
+          "area": 0.5334476518848297,
+          "uvArea": 17104.499584668803,
+          "pxPerStud": 179.06441264597035
+        },
+        {
+          "name": "Right Arm#23",
+          "count": 14,
+          "area": 1.0641268095999394,
+          "uvArea": 17104.499584668807,
+          "pxPerStud": 126.7822613949534
+        },
+        {
+          "name": "Right Arm#42",
+          "count": 48,
+          "area": 6.399791601035347,
+          "uvArea": 137999.9602688026,
+          "pxPerStud": 146.84412123091568
+        },
+        {
+          "name": "Right Leg#9",
+          "count": 14,
+          "area": 1.2411529827166834,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 117.45669147422674
+        },
+        {
+          "name": "Right Leg#23",
+          "count": 14,
+          "area": 1.0443754286953508,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 128.04484488220578
+        },
+        {
+          "name": "Right Leg#42",
+          "count": 32,
+          "area": 7.417230251455031,
+          "uvArea": 137999.96026880262,
+          "pxPerStud": 136.4013285012765
+        },
+        {
+          "name": "Left Arm#9",
+          "count": 14,
+          "area": 0.5334476518848297,
+          "uvArea": 17104.4995846688,
+          "pxPerStud": 179.06441264597032
+        },
+        {
+          "name": "Left Arm#23",
+          "count": 14,
+          "area": 1.0641268095999394,
+          "uvArea": 17104.4995846688,
+          "pxPerStud": 126.78226139495337
+        },
+        {
+          "name": "Left Arm#42",
+          "count": 48,
+          "area": 6.399791601035347,
+          "uvArea": 137999.96026880262,
+          "pxPerStud": 146.8441212309157
+        },
+        {
+          "name": "Left Leg#9",
+          "count": 14,
+          "area": 1.2411529827166834,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 117.45669147422674
+        },
+        {
+          "name": "Left Leg#23",
+          "count": 14,
+          "area": 1.0443754286953508,
+          "uvArea": 17123.038856677973,
+          "pxPerStud": 128.04484488220578
+        },
+        {
+          "name": "Left Leg#42",
+          "count": 32,
+          "area": 7.417230251455031,
+          "uvArea": 137999.96026880262,
+          "pxPerStud": 136.4013285012765
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Head",
+      "w": 1024,
+      "h": 1024,
+      "triangles": 160,
+      "islands": 3,
+      "minimumGapPx": 34.00007679999999,
+      "minimumGapBetween": [
+        "Head#8",
+        "Head#144"
+      ],
+      "borderPx": 11.99994879999997,
+      "pxPerStud": 353.3398831772251,
+      "coveragePercent": 75.099428969933,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Head",
+          "triangles": 160,
+          "stretchRatio95ByArea": 2.262459652360775,
+          "stretchRatioMax": 3.6432419564785463,
+          "worstStretch": "Head#11",
+          "volume": 1.3581036071386905,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 6.307412374941397,
+          "pixelArea": 787474.5883157647,
+          "minimumTrianglePixels": 1812.997004800821,
+          "pxPerStud": 353.3398831772251
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Head#30",
+          "count": 128,
+          "area": 4.643671609614338,
+          "uvArea": 502999.9616000001,
+          "pxPerStud": 329.1192055753703
+        },
+        {
+          "name": "Head#128",
+          "count": 16,
+          "area": 0.7463255665961698,
+          "uvArea": 136299.60675587525,
+          "pxPerStud": 427.34944251188335
+        },
+        {
+          "name": "Head#144",
+          "count": 16,
+          "area": 0.9174151987308883,
+          "uvArea": 148175.0199598894,
+          "pxPerStud": 401.88753088963006
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Cape",
+      "w": 1024,
+      "h": 1024,
+      "triangles": 172,
+      "islands": 6,
+      "minimumGapPx": 26.240676599808783,
+      "minimumGapBetween": [
+        "Winter mantle#127",
+        "Winter mantle#128"
+      ],
+      "borderPx": 9.249996799999963,
+      "pxPerStud": 125.1480478828625,
+      "coveragePercent": 45.653466484625,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Winter mantle",
+          "triangles": 172,
+          "stretchRatio95ByArea": 1.7054972367751573,
+          "stretchRatioMax": 2.3966063943467293,
+          "worstStretch": "Winter mantle#33",
+          "volume": 2.307606850187254,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 30.565078336687893,
+          "pixelArea": 478711.29272582143,
+          "minimumTrianglePixels": 209.04208117006473,
+          "pxPerStud": 125.1480478828625
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Winter mantle#14",
+          "count": 56,
+          "area": 14.506145614786815,
+          "uvArea": 312071.689533396,
+          "pxPerStud": 146.67333596565484
+        },
+        {
+          "name": "Winter mantle#102",
+          "count": 56,
+          "area": 13.580080676764283,
+          "uvArea": 114462.36511293933,
+          "pxPerStud": 91.80792730709845
+        },
+        {
+          "name": "Winter mantle#112",
+          "count": 16,
+          "area": 0.6756258294617601,
+          "uvArea": 12377.727452326113,
+          "pxPerStud": 135.35282844619235
+        },
+        {
+          "name": "Winter mantle#128",
+          "count": 6,
+          "area": 0.5771041101419335,
+          "uvArea": 12911.488260898805,
+          "pxPerStud": 149.5757085063526
+        },
+        {
+          "name": "Winter mantle#134",
+          "count": 6,
+          "area": 0.5634428912092818,
+          "uvArea": 13732.386921083033,
+          "pxPerStud": 156.11623313230217
+        },
+        {
+          "name": "Winter mantle#140",
+          "count": 32,
+          "area": 0.6626792143238044,
+          "uvArea": 13155.635445178043,
+          "pxPerStud": 140.8978093373447
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Belt",
+      "w": 512,
+      "h": 512,
+      "triangles": 104,
+      "islands": 12,
+      "minimumGapPx": 9.999974400000042,
+      "minimumGapBetween": [
+        "Sash#0",
+        "Sash#1"
+      ],
+      "borderPx": 4.9999872,
+      "pxPerStud": 216.872753308531,
+      "coveragePercent": 62.14278374740201,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Pouch_1",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.688661468929273,
+          "stretchRatioMax": 1.688661468929273,
+          "worstStretch": "Pouch_1#22",
+          "volume": 0.05311222711503978,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.8418469556025197,
+          "pixelArea": 36586.36958919556,
+          "minimumTrianglePixels": 235.3094950911996,
+          "pxPerStud": 208.46976929098358
+        },
+        {
+          "name": "Pouch_2",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.5137155022881394,
+          "stretchRatioMax": 1.5137155022881394,
+          "worstStretch": "Pouch_2#22",
+          "volume": 0.06658935940166394,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.9650804635691932,
+          "pixelArea": 43811.38656199706,
+          "minimumTrianglePixels": 235.30949509119958,
+          "pxPerStud": 213.0648148443612
+        },
+        {
+          "name": "Pouch_3",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.3617392624579032,
+          "stretchRatioMax": 1.3617409624964607,
+          "worstStretch": "Pouch_3#7",
+          "volume": 0.031204201403819912,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.5941717928920556,
+          "pixelArea": 41171.385537997056,
+          "minimumTrianglePixels": 235.30949509119824,
+          "pxPerStud": 263.23384405992385
+        },
+        {
+          "name": "Sash",
+          "triangles": 32,
+          "stretchRatio95ByArea": 2.478228383480291,
+          "stretchRatioMax": 2.4782283834802996,
+          "worstStretch": "Sash#2",
+          "volume": 0.02246138185983996,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 1.0624442344928129,
+          "pixelArea": 41334.43733759983,
+          "minimumTrianglePixels": 152.4120575999999,
+          "pxPerStud": 197.24361025239742
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Pouch_1#0",
+          "count": 5,
+          "area": 0.19185445494096118,
+          "uvArea": 7880.686573798035,
+          "pxPerStud": 202.6730875234766
+        },
+        {
+          "name": "Pouch_1#1",
+          "count": 5,
+          "area": 0.16937987180572917,
+          "uvArea": 7880.686573798032,
+          "pxPerStud": 215.7004880491925
+        },
+        {
+          "name": "Pouch_1#10",
+          "count": 14,
+          "area": 0.4806126288558294,
+          "uvArea": 20824.996441599495,
+          "pxPerStud": 208.15884943940753
+        },
+        {
+          "name": "Pouch_2#0",
+          "count": 5,
+          "area": 0.19655002422659534,
+          "uvArea": 7880.686573798034,
+          "pxPerStud": 200.23752878523305
+        },
+        {
+          "name": "Pouch_2#1",
+          "count": 5,
+          "area": 0.1735247569219576,
+          "uvArea": 7880.686573798034,
+          "pxPerStud": 213.10876158242667
+        },
+        {
+          "name": "Pouch_2#10",
+          "count": 14,
+          "area": 0.5950056824206402,
+          "uvArea": 28050.013414400986,
+          "pxPerStud": 217.12307446318897
+        },
+        {
+          "name": "Pouch_3#0",
+          "count": 5,
+          "area": 0.12743508242708912,
+          "uvArea": 7880.686573798035,
+          "pxPerStud": 248.6780914370225
+        },
+        {
+          "name": "Pouch_3#1",
+          "count": 5,
+          "area": 0.11250873248082623,
+          "uvArea": 7880.686573798033,
+          "pxPerStud": 264.6603677876075
+        },
+        {
+          "name": "Pouch_3#10",
+          "count": 14,
+          "area": 0.35422797798414046,
+          "uvArea": 25410.012390400985,
+          "pxPerStud": 267.8311020820947
+        },
+        {
+          "name": "Sash#6",
+          "count": 7,
+          "area": 0.43703190439279815,
+          "uvArea": 17655.218515199915,
+          "pxPerStud": 200.99255790310835
+        },
+        {
+          "name": "Sash#7",
+          "count": 7,
+          "area": 0.43703190439279815,
+          "uvArea": 17655.218515199915,
+          "pxPerStud": 200.99255790310835
+        },
+        {
+          "name": "Sash#14",
+          "count": 18,
+          "area": 0.18838042570721664,
+          "uvArea": 6024.0003072,
+          "pxPerStud": 178.82350612405352
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Pack",
+      "w": 768,
+      "h": 768,
+      "triangles": 132,
+      "islands": 10,
+      "minimumGapPx": 10.999987199999964,
+      "minimumGapBetween": [
+        "HuntingPack#64",
+        "Carry Strap#3"
+      ],
+      "borderPx": 5.500032,
+      "pxPerStud": 104.13029932878936,
+      "coveragePercent": 29.876334930957,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "HuntingPack",
+          "triangles": 96,
+          "stretchRatio95ByArea": 1.553656102007406,
+          "stretchRatioMax": 1.7151073954875427,
+          "worstStretch": "HuntingPack#78",
+          "volume": 3.8305499969707437,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 12.8703449174515,
+          "pixelArea": 140071.75125571145,
+          "minimumTrianglePixels": 175.9628930501809,
+          "pxPerStud": 104.32302853464581
+        },
+        {
+          "name": "Carry Strap",
+          "triangles": 36,
+          "stretchRatio95ByArea": 1.4829728406117837,
+          "stretchRatioMax": 1.6498634790560114,
+          "worstStretch": "Carry Strap#29",
+          "volume": 0.15008165827878892,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 3.3812326840083493,
+          "pixelArea": 36146.04248745636,
+          "minimumTrianglePixels": 199.75013479710742,
+          "pxPerStud": 103.39340743999088
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "HuntingPack#60",
+          "count": 16,
+          "area": 2.6295342228282004,
+          "uvArea": 29795.63167063277,
+          "pxPerStud": 106.44784770476521
+        },
+        {
+          "name": "HuntingPack#64",
+          "count": 16,
+          "area": 2.0631910856656313,
+          "uvArea": 21401.951030514152,
+          "pxPerStud": 101.84904394965196
+        },
+        {
+          "name": "HuntingPack#68",
+          "count": 16,
+          "area": 2.734694076996164,
+          "uvArea": 29795.6346970374,
+          "pxPerStud": 104.38111832727913
+        },
+        {
+          "name": "HuntingPack#72",
+          "count": 16,
+          "area": 2.3117078758656477,
+          "uvArea": 24805.758532201013,
+          "pxPerStud": 103.58807906454244
+        },
+        {
+          "name": "HuntingPack#76",
+          "count": 16,
+          "area": 2.241457735381159,
+          "uvArea": 24805.75612434481,
+          "pxPerStud": 105.1988416215029
+        },
+        {
+          "name": "HuntingPack#80",
+          "count": 8,
+          "area": 0.43260995849644,
+          "uvArea": 4606.765978655782,
+          "pxPerStud": 103.19290040777904
+        },
+        {
+          "name": "HuntingPack#88",
+          "count": 8,
+          "area": 0.45714996221825993,
+          "uvArea": 4860.2532223254575,
+          "pxPerStud": 103.10983795526725
+        },
+        {
+          "name": "Carry Strap#24",
+          "count": 32,
+          "area": 3.296572660436511,
+          "uvArea": 35281.042793284214,
+          "pxPerStud": 103.45211650073308
+        },
+        {
+          "name": "Carry Strap#32",
+          "count": 2,
+          "area": 0.044640006835511434,
+          "uvArea": 465.49942457794333,
+          "pxPerStud": 102.11685902173966
+        },
+        {
+          "name": "Carry Strap#34",
+          "count": 2,
+          "area": 0.04002001673632721,
+          "uvArea": 399.50026959421484,
+          "pxPerStud": 99.91251827192258
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Shoulder",
+      "w": 768,
+      "h": 768,
+      "triangles": 160,
+      "islands": 6,
+      "minimumGapPx": 12,
+      "minimumGapBetween": [
+        "Pauldron_1#2",
+        "Pauldron_2#41"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 162.8966380935365,
+      "coveragePercent": 51.623301401484014,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Pauldron_1",
+          "triangles": 80,
+          "stretchRatio95ByArea": 2.484834637798751,
+          "stretchRatioMax": 4.01901223629198,
+          "worstStretch": "Pauldron_1#40",
+          "volume": 0.9849599355929363,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 5.7373847771496935,
+          "pixelArea": 152243.3347998548,
+          "minimumTrianglePixels": 578.2981867890313,
+          "pxPerStud": 162.89665102457195
+        },
+        {
+          "name": "Pauldron_2",
+          "triangles": 80,
+          "stretchRatio95ByArea": 2.4848368276277037,
+          "stretchRatioMax": 4.01901650497884,
+          "worstStretch": "Pauldron_2#40",
+          "volume": 0.9849599355929368,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 5.737384777149695,
+          "pixelArea": 152243.28645843425,
+          "minimumTrianglePixels": 578.2981867890313,
+          "pxPerStud": 162.89662516250002
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Pauldron_1#18",
+          "count": 60,
+          "area": 3.7184816335069026,
+          "uvArea": 104202.15856924259,
+          "pxPerStud": 167.4000322817323
+        },
+        {
+          "name": "Pauldron_1#60",
+          "count": 10,
+          "area": 1.766430908074949,
+          "uvArea": 42258.179119050925,
+          "pxPerStud": 154.6703478408833
+        },
+        {
+          "name": "Pauldron_1#70",
+          "count": 10,
+          "area": 0.2524722355678455,
+          "uvArea": 5782.997111561257,
+          "pxPerStud": 151.3455565965976
+        },
+        {
+          "name": "Pauldron_2#18",
+          "count": 60,
+          "area": 3.718481633506903,
+          "uvArea": 104202.11395298528,
+          "pxPerStud": 167.39999644387726
+        },
+        {
+          "name": "Pauldron_2#60",
+          "count": 10,
+          "area": 1.7664309080749487,
+          "uvArea": 42258.17911905093,
+          "pxPerStud": 154.6703478408833
+        },
+        {
+          "name": "Pauldron_2#70",
+          "count": 10,
+          "area": 0.2524722355678455,
+          "uvArea": 5782.993386398025,
+          "pxPerStud": 151.34550785137233
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Wolf",
+      "w": 768,
+      "h": 768,
+      "triangles": 64,
+      "islands": 9,
+      "minimumGapPx": 12,
+      "minimumGapBetween": [
+        "Grip_3#1",
+        "Blade_5#6"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 466.00786942514895,
+      "coveragePercent": 43.312829976764,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Grip_3",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.0017429408934093,
+          "stretchRatioMax": 1.0017429408934093,
+          "worstStretch": "Grip_3#3",
+          "volume": 0.0089071626624001,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.2647452257883498,
+          "pixelArea": 51279.232432607736,
+          "minimumTrianglePixels": 725.0190813256089,
+          "pxPerStud": 440.10539197406644
+        },
+        {
+          "name": "Guard_4",
+          "triangles": 16,
+          "stretchRatio95ByArea": 1.0051451259374746,
+          "stretchRatioMax": 1.0051451259374746,
+          "worstStretch": "Guard_4#12",
+          "volume": 0.010949606398641627,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.3811119928224002,
+          "pixelArea": 72862.25903399341,
+          "minimumTrianglePixels": 1833.6102179556585,
+          "pxPerStud": 437.2451574940857
+        },
+        {
+          "name": "Blade_5",
+          "triangles": 24,
+          "stretchRatio95ByArea": 5.803204756997691,
+          "stretchRatioMax": 6.021182449752853,
+          "worstStretch": "Blade_5#0",
+          "volume": 0.012541320000000024,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.5305359650166137,
+          "pixelArea": 131327.97481554735,
+          "minimumTrianglePixels": 14.704473176801391,
+          "pxPerStud": 497.5322174881316
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Grip_3#10",
+          "count": 12,
+          "area": 0.21883201618834977,
+          "uvArea": 42578.98387200146,
+          "pxPerStud": 441.10523871866076
+        },
+        {
+          "name": "Grip_3#12",
+          "count": 6,
+          "area": 0.022956604799999995,
+          "uvArea": 4350.12192336937,
+          "pxPerStud": 435.308237687302
+        },
+        {
+          "name": "Grip_3#18",
+          "count": 6,
+          "area": 0.022956604799999995,
+          "uvArea": 4350.12663723688,
+          "pxPerStud": 435.30847354101354
+        },
+        {
+          "name": "Guard_4#6",
+          "count": 8,
+          "area": 0.1456365864000003,
+          "uvArea": 28289.99116800005,
+          "pxPerStud": 440.73867377623714
+        },
+        {
+          "name": "Guard_4#8",
+          "count": 4,
+          "area": 0.11773770321119999,
+          "uvArea": 22286.133932996683,
+          "pxPerStud": 435.0704513476535
+        },
+        {
+          "name": "Guard_4#12",
+          "count": 4,
+          "area": 0.11773770321119999,
+          "uvArea": 22286.133932996676,
+          "pxPerStud": 435.07045134765343
+        },
+        {
+          "name": "Blade_5#6",
+          "count": 16,
+          "area": 0.5121919650166138,
+          "uvArea": 127830.5008256434,
+          "pxPerStud": 499.5751927516498
+        },
+        {
+          "name": "Blade_5#16",
+          "count": 4,
+          "area": 0.00028800000000000017,
+          "uvArea": 58.817892707205566,
+          "pxPerStud": 451.9168000000016
+        },
+        {
+          "name": "Blade_5#20",
+          "count": 4,
+          "area": 0.01805599999999999,
+          "uvArea": 3438.6560971967706,
+          "pxPerStud": 436.3988514328876
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Knot",
+      "w": 768,
+      "h": 768,
+      "triangles": 112,
+      "islands": 3,
+      "minimumGapPx": 12.461951999999997,
+      "minimumGapBetween": [
+        "Hood crown_6#0",
+        "Hood crown_6#98"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 177.18075449301674,
+      "coveragePercent": 24.886858302271992,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Hood crown_6",
+          "triangles": 112,
+          "stretchRatio95ByArea": 2.9509907340684642,
+          "stretchRatioMax": 3.7322205718741244,
+          "worstStretch": "Hood crown_6#56",
+          "volume": 0.6900472502329363,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 4.675837629584553,
+          "pixelArea": 146788.66311279277,
+          "minimumTrianglePixels": 146.15996153167825,
+          "pxPerStud": 177.18075449301674
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Hood crown_6#26",
+          "count": 84,
+          "area": 2.980553224470753,
+          "uvArea": 101154.05728176139,
+          "pxPerStud": 184.22272952721823
+        },
+        {
+          "name": "Hood crown_6#84",
+          "count": 14,
+          "area": 1.62071540225644,
+          "uvArea": 43588.35708234596,
+          "pxPerStud": 163.99547698628925
+        },
+        {
+          "name": "Hood crown_6#98",
+          "count": 14,
+          "area": 0.07456900285735998,
+          "uvArea": 2046.2487486853943,
+          "pxPerStud": 165.6532823122255
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    },
+    {
+      "tex": "Bag",
+      "w": 768,
+      "h": 768,
+      "triangles": 294,
+      "islands": 39,
+      "minimumGapPx": 12,
+      "minimumGapBetween": [
+        "Quiver_7#0",
+        "Fletching_13#11"
+      ],
+      "borderPx": 6,
+      "pxPerStud": 258.8716207652193,
+      "coveragePercent": 54.758368478555006,
+      "overlaps": 0,
+      "errors": 0,
+      "perPart": [
+        {
+          "name": "Quiver_7",
+          "triangles": 54,
+          "stretchRatio95ByArea": 1.7224940343639252,
+          "stretchRatioMax": 1.9495508534206214,
+          "worstStretch": "Quiver_7#0",
+          "volume": 0.20754728341806616,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 2.014613976205652,
+          "pixelArea": 137207.06783962995,
+          "minimumTrianglePixels": 838.1000701417864,
+          "pxPerStud": 260.9710425088991
+        },
+        {
+          "name": "Arrow_8",
+          "triangles": 16,
+          "stretchRatio95ByArea": 1.0004417713647962,
+          "stretchRatioMax": 1.0004417713647962,
+          "worstStretch": "Arrow_8#2",
+          "volume": 0.00411239459479969,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.2778984455130179,
+          "pixelArea": 17489.544370457144,
+          "minimumTrianglePixels": 58.81789270720433,
+          "pxPerStud": 250.8685323404072
+        },
+        {
+          "name": "Fletching_9",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.4534321192044186,
+          "stretchRatioMax": 1.5217018490199952,
+          "worstStretch": "Fletching_9#0",
+          "volume": 0.005528885333332597,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.21687077091088647,
+          "pixelArea": 15180.278339557779,
+          "minimumTrianglePixels": 111.55918336819137,
+          "pxPerStud": 264.5692436190279
+        },
+        {
+          "name": "Arrow_10",
+          "triangles": 16,
+          "stretchRatio95ByArea": 1.0011662167756445,
+          "stretchRatioMax": 1.0011662167756445,
+          "worstStretch": "Arrow_10#5",
+          "volume": 0.00338768603093541,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.23022919189684354,
+          "pixelArea": 14500.546814284935,
+          "minimumTrianglePixels": 58.81747622068248,
+          "pxPerStud": 250.96432796508546
+        },
+        {
+          "name": "Fletching_11",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.453432209465999,
+          "stretchRatioMax": 1.5217060997685978,
+          "worstStretch": "Fletching_11#0",
+          "volume": 0.005528885333332914,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.21687077091088666,
+          "pixelArea": 15180.272309226699,
+          "minimumTrianglePixels": 111.55918336819137,
+          "pxPerStud": 264.56919106925704
+        },
+        {
+          "name": "Arrow_12",
+          "triangles": 16,
+          "stretchRatio95ByArea": 1.0005934299621029,
+          "stretchRatioMax": 1.0005934299621029,
+          "worstStretch": "Arrow_12#4",
+          "volume": 0.003570694491093461,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.24226695170558885,
+          "pixelArea": 15232.529215256005,
+          "minimumTrianglePixels": 58.81789270720526,
+          "pxPerStud": 250.74883413691887
+        },
+        {
+          "name": "Fletching_13",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.453434452825352,
+          "stretchRatioMax": 1.5217060997685905,
+          "worstStretch": "Fletching_13#0",
+          "volume": 0.005528885333334092,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.2168707709108866,
+          "pixelArea": 15180.282981985796,
+          "minimumTrianglePixels": 111.55918336819174,
+          "pxPerStud": 264.5692840742667
+        },
+        {
+          "name": "Arrow_14",
+          "triangles": 16,
+          "stretchRatio95ByArea": 1.0003420713689826,
+          "stretchRatioMax": 1.0003420713689826,
+          "worstStretch": "Arrow_14#2",
+          "volume": 0.003980131821812163,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.26919859535889434,
+          "pixelArea": 16940.545764684593,
+          "minimumTrianglePixels": 58.817476220682444,
+          "pxPerStud": 250.85762374840328
+        },
+        {
+          "name": "Fletching_15",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.4534321192044206,
+          "stretchRatioMax": 1.5217018490199972,
+          "worstStretch": "Fletching_15#0",
+          "volume": 0.005528885333333466,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.21687077091088652,
+          "pixelArea": 15180.277090098203,
+          "minimumTrianglePixels": 111.55918336819099,
+          "pxPerStud": 264.56923273093423
+        },
+        {
+          "name": "Arrow_16",
+          "triangles": 16,
+          "stretchRatio95ByArea": 1.003283961649695,
+          "stretchRatioMax": 1.003283961649695,
+          "worstStretch": "Arrow_16#4",
+          "volume": 0.0032629601936940227,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.22202486190773335,
+          "pixelArea": 14012.545150284594,
+          "minimumTrianglePixels": 58.817476220682444,
+          "pxPerStud": 251.2220228071379
+        },
+        {
+          "name": "Fletching_17",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.4534344528253529,
+          "stretchRatioMax": 1.5217043365020098,
+          "worstStretch": "Fletching_17#0",
+          "volume": 0.005528885333332855,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.21687077091088658,
+          "pixelArea": 15180.280710243276,
+          "minimumTrianglePixels": 111.55918336819099,
+          "pxPerStud": 264.56926427775454
+        },
+        {
+          "name": "Arrow_18",
+          "triangles": 16,
+          "stretchRatio95ByArea": 1.001696938599421,
+          "stretchRatioMax": 1.001696938599421,
+          "worstStretch": "Arrow_18#1",
+          "volume": 0.0038717023151352845,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.26206632087628856,
+          "pixelArea": 16513.545727257475,
+          "minimumTrianglePixels": 58.81789270720526,
+          "pxPerStud": 251.02360416245858
+        },
+        {
+          "name": "Fletching_19",
+          "triangles": 24,
+          "stretchRatio95ByArea": 1.453434452825353,
+          "stretchRatioMax": 1.5217060997685923,
+          "worstStretch": "Fletching_19#0",
+          "volume": 0.005528885333333543,
+          "openOrNonmanifold": 0,
+          "windingErrors": 0,
+          "area": 0.21687077091088655,
+          "pixelArea": 15180.282981985796,
+          "minimumTrianglePixels": 111.55918336819174,
+          "pxPerStud": 264.5692840742667
+        }
+      ],
+      "islandDetails": [
+        {
+          "name": "Quiver_7#16",
+          "count": 36,
+          "area": 1.3944061526695728,
+          "uvArea": 99073.31904016227,
+          "pxPerStud": 266.55308362959613
+        },
+        {
+          "name": "Quiver_7#36",
+          "count": 9,
+          "area": 0.16661055389107002,
+          "uvArea": 10293.061496085871,
+          "pxPerStud": 248.55415623210524
+        },
+        {
+          "name": "Quiver_7#45",
+          "count": 9,
+          "area": 0.45359726964501007,
+          "uvArea": 27840.687303381812,
+          "pxPerStud": 247.74492132976002
+        },
+        {
+          "name": "Arrow_8#6",
+          "count": 8,
+          "area": 0.2705024411240192,
+          "uvArea": 17019.001228799512,
+          "pxPerStud": 250.83113335087788
+        },
+        {
+          "name": "Arrow_8#8",
+          "count": 4,
+          "area": 0.0036980021944993465,
+          "uvArea": 235.2715708288198,
+          "pxPerStud": 252.2325577171304
+        },
+        {
+          "name": "Arrow_8#12",
+          "count": 4,
+          "area": 0.0036980021944993465,
+          "uvArea": 235.2715708288198,
+          "pxPerStud": 252.2325577171304
+        },
+        {
+          "name": "Fletching_9#6",
+          "count": 16,
+          "area": 0.20196077091088643,
+          "uvArea": 14236.762945064133,
+          "pxPerStud": 265.5046410256058
+        },
+        {
+          "name": "Fletching_9#16",
+          "count": 4,
+          "area": 0.007807999999999986,
+          "uvArea": 497.2786610208773,
+          "pxPerStud": 252.3655148827969
+        },
+        {
+          "name": "Fletching_9#20",
+          "count": 4,
+          "area": 0.007102000000000024,
+          "uvArea": 446.2367334727689,
+          "pxPerStud": 250.6642073425873
+        },
+        {
+          "name": "Arrow_10#6",
+          "count": 8,
+          "area": 0.22283319882762687,
+          "uvArea": 14030.004505600336,
+          "pxPerStud": 250.92212561555192
+        },
+        {
+          "name": "Arrow_10#8",
+          "count": 4,
+          "area": 0.003697996534608376,
+          "uvArea": 235.27157082882132,
+          "pxPerStud": 252.23275074168063
+        },
+        {
+          "name": "Arrow_10#12",
+          "count": 4,
+          "area": 0.003697996534608376,
+          "uvArea": 235.27073785577562,
+          "pxPerStud": 252.23230422944832
+        },
+        {
+          "name": "Fletching_11#6",
+          "count": 16,
+          "area": 0.20196077091088668,
+          "uvArea": 14236.756914733052,
+          "pxPerStud": 265.50458479508944
+        },
+        {
+          "name": "Fletching_11#16",
+          "count": 4,
+          "area": 0.007808000000000001,
+          "uvArea": 497.27866102087677,
+          "pxPerStud": 252.36551488279656
+        },
+        {
+          "name": "Fletching_11#20",
+          "count": 4,
+          "area": 0.007101999999999997,
+          "uvArea": 446.23673347276895,
+          "pxPerStud": 250.66420734258782
+        },
+        {
+          "name": "Arrow_12#6",
+          "count": 8,
+          "area": 0.23487095447308934,
+          "uvArea": 14761.986073598358,
+          "pxPerStud": 250.70196576803107
+        },
+        {
+          "name": "Arrow_12#8",
+          "count": 4,
+          "area": 0.0036979986162497284,
+          "uvArea": 235.27157082882132,
+          "pxPerStud": 252.23267974946933
+        },
+        {
+          "name": "Arrow_12#12",
+          "count": 4,
+          "area": 0.003697998616249738,
+          "uvArea": 235.27157082882147,
+          "pxPerStud": 252.23267974946907
+        },
+        {
+          "name": "Fletching_13#6",
+          "count": 16,
+          "area": 0.20196077091088657,
+          "uvArea": 14236.766565209196,
+          "pxPerStud": 265.5046747820592
+        },
+        {
+          "name": "Fletching_13#16",
+          "count": 4,
+          "area": 0.007808000000000014,
+          "uvArea": 497.27866102087677,
+          "pxPerStud": 252.36551488279633
+        },
+        {
+          "name": "Fletching_13#20",
+          "count": 4,
+          "area": 0.007101999999999998,
+          "uvArea": 446.2377557557255,
+          "pxPerStud": 250.66449446552167
+        },
+        {
+          "name": "Arrow_14#6",
+          "count": 8,
+          "area": 0.26180259356020963,
+          "uvArea": 16470.003456000002,
+          "pxPerStud": 250.81867706897913
+        },
+        {
+          "name": "Arrow_14#8",
+          "count": 4,
+          "area": 0.0036980008174399143,
+          "uvArea": 235.2707378557754,
+          "pxPerStud": 252.23215816826087
+        },
+        {
+          "name": "Arrow_14#12",
+          "count": 4,
+          "area": 0.0036980009812448617,
+          "uvArea": 235.27157082882164,
+          "pxPerStud": 252.2325990938452
+        },
+        {
+          "name": "Fletching_15#6",
+          "count": 16,
+          "area": 0.20196077091088654,
+          "uvArea": 14236.762945064127,
+          "pxPerStud": 265.5046410256056
+        },
+        {
+          "name": "Fletching_15#16",
+          "count": 4,
+          "area": 0.007807999999999986,
+          "uvArea": 497.2774115613083,
+          "pxPerStud": 252.3651978365106
+        },
+        {
+          "name": "Fletching_15#20",
+          "count": 4,
+          "area": 0.007102000000000001,
+          "uvArea": 446.23673347276895,
+          "pxPerStud": 250.66420734258776
+        },
+        {
+          "name": "Arrow_16#6",
+          "count": 8,
+          "area": 0.21462885477579186,
+          "uvArea": 13542.002841599995,
+          "pxPerStud": 251.1871371438886
+        },
+        {
+          "name": "Arrow_16#8",
+          "count": 4,
+          "area": 0.003698003865677988,
+          "uvArea": 235.27157082882167,
+          "pxPerStud": 252.23250072344965
+        },
+        {
+          "name": "Arrow_16#12",
+          "count": 4,
+          "area": 0.003698003266263521,
+          "uvArea": 235.2707378557754,
+          "pxPerStud": 252.23207465398016
+        },
+        {
+          "name": "Fletching_17#6",
+          "count": 16,
+          "area": 0.20196077091088654,
+          "uvArea": 14236.7665652092,
+          "pxPerStud": 265.5046747820593
+        },
+        {
+          "name": "Fletching_17#16",
+          "count": 4,
+          "area": 0.007808000000000001,
+          "uvArea": 497.2774115613083,
+          "pxPerStud": 252.36519783651033
+        },
+        {
+          "name": "Fletching_17#20",
+          "count": 4,
+          "area": 0.007102000000000013,
+          "uvArea": 446.2367334727689,
+          "pxPerStud": 250.6642073425875
+        },
+        {
+          "name": "Arrow_18#6",
+          "count": 8,
+          "area": 0.2546703150692107,
+          "uvArea": 16043.002585599834,
+          "pxPerStud": 250.98840804009768
+        },
+        {
+          "name": "Arrow_18#8",
+          "count": 4,
+          "area": 0.003698002903538859,
+          "uvArea": 235.27157082882167,
+          "pxPerStud": 252.23253353612571
+        },
+        {
+          "name": "Arrow_18#12",
+          "count": 4,
+          "area": 0.0036980029035388663,
+          "uvArea": 235.27157082882167,
+          "pxPerStud": 252.23253353612546
+        },
+        {
+          "name": "Fletching_19#6",
+          "count": 16,
+          "area": 0.20196077091088652,
+          "uvArea": 14236.766565209196,
+          "pxPerStud": 265.5046747820593
+        },
+        {
+          "name": "Fletching_19#16",
+          "count": 4,
+          "area": 0.007808000000000001,
+          "uvArea": 497.2786610208768,
+          "pxPerStud": 252.36551488279656
+        },
+        {
+          "name": "Fletching_19#20",
+          "count": 4,
+          "area": 0.007102000000000013,
+          "uvArea": 446.2377557557255,
+          "pxPerStud": 250.66449446552141
+        }
+      ],
+      "collisionDetails": [],
+      "errorDetails": []
+    }
+  ]
+}
