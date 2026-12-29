@@ -1,3 +1,4 @@
+import {execFileSync} from 'node:child_process'
 import collection from './collections.cjs'
 import fs from 'node:fs'
 import {createRequire} from 'node:module'
@@ -6,7 +7,14 @@ import {models,generate} from '../src/scene.mjs'
 import {names,items} from '../src/catalog.mjs'
 const sharp=createRequire(import.meta.url)('sharp'),read=p=>fs.readFileSync(p,'utf8'),pack=v=>deflateSync(JSON.stringify(v)).toString('base64')
 const {world,stock,cast,props}=models(),catalog=[],files={},assets={},imgs={},thumbs={},todo=new Map()
-function art(f,label){if(!files[f]){if(!fs.existsSync(f))throw Error(f);files[f]='p'+Object.keys(files).length;todo.set(f,files[f])}return {id:files[f],label}}
+function art(f,label,source=f){
+ if(!files[f]){
+  if(!Buffer.isBuffer(source)&&!fs.existsSync(source))throw Error(f)
+  files[f]='p'+Object.keys(files).length
+  todo.set(source,files[f])
+ }
+ return {id:files[f],label}
+}
 const frame=n=>art('../../Roblox-реализм/images/'+String(n).padStart(2,'0')+'.png','Сцена '+String(n).padStart(2,'0'))
 const locate=(q,n)=>q.children&&q.name===n?q:q.children?.map(x=>locate(x,n)).find(Boolean)
 function scene(q){if(typeof q==='string')q=locate(world,q)||locate(props,q)||locate(cast,q);if(!q)throw Error('missing');return q}
@@ -128,8 +136,19 @@ const sheets=fs.readdirSync('../../Visitors2D/Sheets').sort()
 const sheet=i=>art('../../Visitors2D/Sheets/'+sheets[i],'4 ракурса')
 for(let [i,[id,t]] of Object.entries(names).entries())row(id,t,npc,i<10?[sheet(i),...(id==='Torn'?[4]:[])]:{Borin:8,Grik:8,Keeper:3,Elf:9,Mage:10}[id],id,'Образ из сцены Guild3D.',{yaw:Math.PI,sheet:i<10})
 row('quarter','Интендант короля',npc,sheet(10),null,'Лист персонажа из Visitors2D.',{sheet:true})
-row('hunter','Торн · охотник',npc,[sheet(2),art('../../Thorn3D/Reference.png','Референс'),4],null,'Отдельная версия Thorn3D.',{sheet:true,kind:'GLB',format:'thorn',uv:true,file:'Thorn3D/Thorn.glb'})
-let thorn=read('../../Thorn3D/Thorn.html')
+// The historic gallery uses the segmented Thorn viewer. R6 has its own gallery.
+function originalThorn(name) {
+ const file='../../Thorn3D/'+name
+ if(fs.existsSync(file))return fs.readFileSync(file)
+ const rev='1b9c57314535e603e4f9773b0fe28772a607d2ae'
+ try{
+  return execFileSync('git',['show',rev+':Roblox/Thorn3D/'+name],{maxBuffer:16*1024*1024,windowsHide:true})
+ }catch(cause){
+  throw new Error('Review needs the original Thorn sources. Use a full clone with Git history (git fetch --unshallow for shallow clones).',{cause})
+ }
+}
+row('hunter','Торн · охотник',npc,[sheet(2),art('../../Thorn3D/Reference.png','Референс',originalThorn('Reference.png')),4],null,'Отдельная версия Thorn3D.',{sheet:true,kind:'GLB',format:'thorn',uv:true,file:'Thorn3D/Thorn.glb'})
+const thorn=originalThorn('Thorn.html').toString('utf8')
 assets.hunter=pack({parts:JSON.parse(thorn.split('for(const part of ')[1].split('){')[0]),image:thorn.split('data:image/png;base64,')[1].split("'")[0]})
 const people=JSON.parse(read('../../GuildCast/Viewer.html').split('const people=')[1].split(', $=')[0])
 for(let p of people){
