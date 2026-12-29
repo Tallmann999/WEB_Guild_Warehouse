@@ -1,0 +1,59 @@
+{
+  "before": {
+    "file": "D:\\ROBLOX ProJect\\1 миллион чего то\\проект\\ильдя сортировки\\Guild3D\\HelmetStudy\\Helmet.glb",
+    "bytes": 1914688,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 1,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 940,
+    "meshes": [
+      {
+        "index": 0,
+        "name": null,
+        "triangles": 940,
+        "primitives": [
+          {
+            "triangles": 940,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Hammered steel",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 1885515
+      }
+    ]
+  }
+}

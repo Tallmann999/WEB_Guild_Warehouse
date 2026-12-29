@@ -1,0 +1,8 @@
+const fs=require('fs')
+let s=fs.readFileSync('make.mjs','utf8')
+s=s.replace('c*(181+26*f)+32*sn**4','c*(159+17*f)-47*sn**4').replace('if(t<148)sy=mix(914,958+8*c,e)','if(t<148)sy=mix(921,958+8*c,e)').replace('let q=read(z,sy)','let q=read(z,sy)').replace('if(b<.94)return p','if(b<.94)return p').replace('if(front)return blend(p,q,(b-.94)/.18)','if(front)return blend(p,q,(b-.94)/.135)').replace('let col=blend(p,q,(ang-.65)/.30)','let col=blend(p,q,(ang-.65)/.30)').replace('let p=read(314+sg*X,y)','let p=read(314+sg*X,y)').replace('max(153,X)','max(162,X)').replace('if(t>=148){let d','if(t>=148){let d').replace('if(d<20)p=read(450+d,405)','if(d<20)p=blend(p,read(450+d,405),(20-d)/4)')
+s=s.replace('let k=v.key','let k=v.key').replace('normal.get(k).add(n.clone().normalize())',"normal.get(k).add(n.clone().normalize())\n if(v.g==='dome')normal.set(k,new V(v.p[0],v.p[1]-90,v.p[2]/1.0816))")
+fs.writeFileSync('make.mjs',s)
+let h=fs.readFileSync('page.html','utf8')
+h=h.replace("$('#home').onclick", "$('#inside').onclick=()=>{reset();pitch=-1.24;yaw=.35;chosen=4;ui()};$('#home').onclick").replace("update('#wire',","update('#inside',chosen===4&&!flat&&!four);update('#wire',")
+fs.writeFileSync('page.html',h)

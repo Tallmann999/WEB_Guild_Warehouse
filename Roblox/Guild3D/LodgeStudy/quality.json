@@ -1,0 +1,28 @@
+{
+  "invalid": 0,
+  "triangles": 25840,
+  "vertices": 53982,
+  "roofStart": 64608,
+  "three": "179",
+  "uvIslands": 14071,
+  "texture": 2048,
+  "sections": {
+    "base": 216,
+    "walls": 9104,
+    "entry": 2076,
+    "guardians": 1808,
+    "props": 1236,
+    "hall": 1628,
+    "masonry": 2016,
+    "interior": 1968,
+    "gallery": 1484,
+    "roof": 3168,
+    "dormers": 688,
+    "chimney": 448
+  },
+  "size": [
+    61.17117500305176,
+    34.53845977783203,
+    37.923065185546875
+  ]
+}

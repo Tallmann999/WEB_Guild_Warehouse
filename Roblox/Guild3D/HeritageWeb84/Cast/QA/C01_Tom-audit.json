@@ -1,0 +1,442 @@
+{
+  "before": {
+    "file": "C01_Tom.glb",
+    "bytes": 415964,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 8304,
+    "meshes": [
+      {
+        "index": 2,
+        "name": "Head",
+        "triangles": 3156,
+        "primitives": [
+          {
+            "triangles": 3156,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "name": "UpperTorso",
+        "triangles": 2208,
+        "primitives": [
+          {
+            "triangles": 2208,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 0,
+        "name": "LowerTorso",
+        "triangles": 900,
+        "primitives": [
+          {
+            "triangles": 900,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "name": "RightLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "name": "LeftLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "RightUpperArm",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "name": "LeftUpperArm",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "name": "RightFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "name": "LeftFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "name": "RightHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "name": "LeftHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "name": "RightLowerArm",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "name": "LeftLowerArm",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "name": "RightUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "name": "LeftUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "C01_Tom",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 92763
+      }
+    ]
+  },
+  "after": {
+    "file": "dedup-prune/C01_Tom.glb",
+    "bytes": 414436,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 8304,
+    "meshes": [
+      {
+        "index": 2,
+        "name": "Head",
+        "triangles": 3156,
+        "primitives": [
+          {
+            "triangles": 3156,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "name": "UpperTorso",
+        "triangles": 2208,
+        "primitives": [
+          {
+            "triangles": 2208,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 0,
+        "name": "LowerTorso",
+        "triangles": 900,
+        "primitives": [
+          {
+            "triangles": 900,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "name": "RightLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "name": "LeftLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "RightUpperArm",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "name": "LeftUpperArm",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "name": "RightFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "name": "LeftFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "name": "RightHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "name": "LeftHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "name": "RightLowerArm",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "name": "LeftLowerArm",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "name": "RightUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "name": "LeftUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "C01_Tom",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 92763
+      }
+    ]
+  },
+  "delta": {
+    "bytes": -1528,
+    "meshTriangles": 0
+  }
+}

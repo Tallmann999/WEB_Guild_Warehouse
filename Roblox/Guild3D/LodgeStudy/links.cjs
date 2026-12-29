@@ -1,0 +1,25 @@
+const {chromium}=require('playwright')
+;(async()=>{
+let browser=await chromium.launch({channel:'msedge',args:['--enable-unsafe-swiftshader']})
+try{
+let page=await browser.newPage({viewport:{width:1440,height:875}}),errors=[]
+page.on('pageerror',e=>errors.push(e.message))
+await page.route('**/decisions',r=>r.request().method()==='GET'?r.continue():r.abort())
+await page.goto('http://127.0.0.1:48325/#house-v2')
+await page.waitForSelector('canvas[data-ready="house-v2"]',{timeout:14000})
+await page.waitForTimeout(500)
+await page.screenshot({path:'Library.jpg',quality:90})
+await page.click('#version button',{timeout:5000})
+await page.getByText('Вернуть крышу').waitFor({timeout:3000})
+await page.click('#version button')
+await page.selectOption('#view','6');await page.waitForTimeout(540)
+await page.screenshot({path:'Comparison.jpg',quality:94})
+await page.goto('http://127.0.0.1:48325/#house')
+await page.waitForSelector('canvas[data-ready="house"]',{timeout:8000})
+await page.goto('http://127.0.0.1:48327/')
+await page.waitForSelector('body[data-ready]')
+await page.waitForTimeout(500)
+await page.screenshot({path:'Lodge.jpg',quality:97})
+console.log('Both links served, old model OK',errors)
+}finally{await browser.close()}
+})()

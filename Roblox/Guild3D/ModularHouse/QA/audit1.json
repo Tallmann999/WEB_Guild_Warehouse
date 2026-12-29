@@ -1,0 +1,1048 @@
+{
+  "before": {
+    "file": "D:\\ROBLOX ProJect\\1 миллион чего то\\проект\\ильдя сортировки\\Guild3D\\ModularHouse\\House-1.glb",
+    "bytes": 4645744,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 8174,
+    "meshes": [
+      {
+        "index": 78,
+        "name": "Garden.Ivy",
+        "triangles": 590,
+        "primitives": [
+          {
+            "triangles": 590,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 24,
+        "name": "Entry.Vault",
+        "triangles": 512,
+        "primitives": [
+          {
+            "triangles": 512,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 27,
+        "name": "Entry.Owl-1",
+        "triangles": 486,
+        "primitives": [
+          {
+            "triangles": 486,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 30,
+        "name": "Entry.Owl1",
+        "triangles": 486,
+        "primitives": [
+          {
+            "triangles": 486,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "name": "West.Frame",
+        "triangles": 404,
+        "primitives": [
+          {
+            "triangles": 404,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "name": "Front.Left.Frame",
+        "triangles": 404,
+        "primitives": [
+          {
+            "triangles": 404,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "name": "North.Frame",
+        "triangles": 392,
+        "primitives": [
+          {
+            "triangles": 392,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "name": "Front.Right.Frame",
+        "triangles": 380,
+        "primitives": [
+          {
+            "triangles": 380,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "name": "Front.Joists",
+        "triangles": 360,
+        "primitives": [
+          {
+            "triangles": 360,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "name": "North.Timber",
+        "triangles": 324,
+        "primitives": [
+          {
+            "triangles": 324,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 77,
+        "name": "Garden.Pots",
+        "triangles": 260,
+        "primitives": [
+          {
+            "triangles": 260,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "name": "Entry.Door-1",
+        "triangles": 216,
+        "primitives": [
+          {
+            "triangles": 216,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 28,
+        "name": "Entry.Door1",
+        "triangles": 216,
+        "primitives": [
+          {
+            "triangles": 216,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "name": "West.Timber",
+        "triangles": 204,
+        "primitives": [
+          {
+            "triangles": 204,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "name": "East.Timber",
+        "triangles": 204,
+        "primitives": [
+          {
+            "triangles": 204,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 26,
+        "name": "Entry.Lamp-1",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 2,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 29,
+        "name": "Entry.Lamp1",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 2,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 75,
+        "name": "Freight.Crates",
+        "triangles": 168,
+        "primitives": [
+          {
+            "triangles": 168,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 31,
+        "name": "Gable.Porch",
+        "triangles": 167,
+        "primitives": [
+          {
+            "triangles": 167,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 37,
+        "name": "Ceiling.Joists",
+        "triangles": 108,
+        "primitives": [
+          {
+            "triangles": 108,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 82,
+        "name": "Slope.Splinters",
+        "triangles": 104,
+        "primitives": [
+          {
+            "triangles": 104,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 34,
+        "name": "Gable.Sign",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "name": "West.Bay",
+        "triangles": 92,
+        "primitives": [
+          {
+            "triangles": 92,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "name": "North.Bay",
+        "triangles": 92,
+        "primitives": [
+          {
+            "triangles": 92,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "name": "Front.Left.Bay",
+        "triangles": 92,
+        "primitives": [
+          {
+            "triangles": 92,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "name": "Front.Right.Bay",
+        "triangles": 92,
+        "primitives": [
+          {
+            "triangles": 92,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 76,
+        "name": "Freight.Sack",
+        "triangles": 81,
+        "primitives": [
+          {
+            "triangles": 81,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 35,
+        "name": "Gable.End-1",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 36,
+        "name": "Gable.End1",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 32,
+        "name": "Gable.Pennant",
+        "triangles": 76,
+        "primitives": [
+          {
+            "triangles": 76,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "name": "North.Boards",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "name": "Front.Right.Boards",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 74,
+        "name": "Chimney.Stack",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 79,
+        "name": "Verge.-1",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 80,
+        "name": "Verge.1",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 33,
+        "name": "Gable.Bracket",
+        "triangles": 36,
+        "primitives": [
+          {
+            "triangles": 36,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "Entry.Step0",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "Entry.Step1",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "name": "Entry.Step2",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 51,
+        "name": "Slope.Front.3",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 52,
+        "name": "Slope.Front.4",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 53,
+        "name": "Slope.Front.5",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 54,
+        "name": "Slope.Front.6",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "name": "West.Glass",
+        "triangles": 13,
+        "primitives": [
+          {
+            "triangles": 13,
+            "material": 1,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "name": "North.Glass",
+        "triangles": 13,
+        "primitives": [
+          {
+            "triangles": 13,
+            "material": 1,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "name": "Front.Left.Glass",
+        "triangles": 13,
+        "primitives": [
+          {
+            "triangles": 13,
+            "material": 1,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "name": "Front.Right.Glass",
+        "triangles": 13,
+        "primitives": [
+          {
+            "triangles": 13,
+            "material": 1,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 0,
+        "name": "Base.Foundation",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "name": "Base.Floor",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "name": "East.Bay",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 38,
+        "name": "Slope.Back.0",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 39,
+        "name": "Slope.Back.1",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 40,
+        "name": "Slope.Back.2",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 41,
+        "name": "Slope.Back.3",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 42,
+        "name": "Slope.Back.4",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 43,
+        "name": "Slope.Back.5",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 44,
+        "name": "Slope.Back.6",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 45,
+        "name": "Slope.Back.7",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 46,
+        "name": "Slope.Back.8",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 47,
+        "name": "Slope.Edge-1",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 48,
+        "name": "Slope.Front.0",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 49,
+        "name": "Slope.Front.1",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 50,
+        "name": "Slope.Front.2",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 55,
+        "name": "Slope.Front.7",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 56,
+        "name": "Slope.Front.8",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 57,
+        "name": "Slope.Edge1",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 58,
+        "name": "Slope.Ridge",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 59,
+        "name": "Porch.Roof-1.0",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 60,
+        "name": "Porch.Roof-1.1",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 61,
+        "name": "Porch.Roof-1.2",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 62,
+        "name": "Porch.Roof-1.3",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 63,
+        "name": "Porch.Roof-1.4",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 64,
+        "name": "Porch.Roof-1.5",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 65,
+        "name": "Porch.Roof-1.6",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 66,
+        "name": "Porch.Roof1.0",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 67,
+        "name": "Porch.Roof1.1",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 68,
+        "name": "Porch.Roof1.2",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 69,
+        "name": "Porch.Roof1.3",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 70,
+        "name": "Porch.Roof1.4",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 71,
+        "name": "Porch.Roof1.5",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 72,
+        "name": "Porch.Roof1.6",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 73,
+        "name": "Porch.Ridge",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 81,
+        "name": "Entry.Sill",
+        "triangles": 12,
+        "primitives": [
+          {
+            "triangles": 12,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Oak and stone",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      },
+      {
+        "index": 1,
+        "name": "Glass",
+        "alphaMode": "BLEND",
+        "extensions": []
+      },
+      {
+        "index": 2,
+        "name": "Lantern",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 3982687
+      }
+    ]
+  }
+}

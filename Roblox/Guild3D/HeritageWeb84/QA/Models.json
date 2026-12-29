@@ -1,0 +1,590 @@
+[
+  {
+    "id": 0,
+    "file": "Collection/Трофеи/Models/0.glb",
+    "triangles": 1000,
+    "sourceBytes": 1833316,
+    "packedBytes": 200061
+  },
+  {
+    "id": 1,
+    "file": "Collection/Трофеи/Models/1.glb",
+    "triangles": 1000,
+    "sourceBytes": 1699972,
+    "packedBytes": 180989
+  },
+  {
+    "id": 2,
+    "file": "Collection/Трофеи/Models/2.glb",
+    "triangles": 1000,
+    "sourceBytes": 1875696,
+    "packedBytes": 204333
+  },
+  {
+    "id": 3,
+    "file": "ScaleStudy/Scale.glb",
+    "triangles": 984,
+    "sourceBytes": 1321880,
+    "packedBytes": 155070
+  },
+  {
+    "id": 4,
+    "file": "Collection/Трофеи/Models/4.glb",
+    "triangles": 1000,
+    "sourceBytes": 1892624,
+    "packedBytes": 208021
+  },
+  {
+    "id": 5,
+    "file": "Collection/Трофеи/Models/5.glb",
+    "triangles": 1000,
+    "sourceBytes": 2094532,
+    "packedBytes": 236863
+  },
+  {
+    "id": 6,
+    "file": "Collection/Растения/Models/6.glb",
+    "triangles": 1000,
+    "sourceBytes": 1991912,
+    "packedBytes": 218626
+  },
+  {
+    "id": 7,
+    "file": "Collection/Растения/Models/7.glb",
+    "triangles": 1000,
+    "sourceBytes": 1964260,
+    "packedBytes": 207365
+  },
+  {
+    "id": 8,
+    "file": "Collection/Растения/Models/8.glb",
+    "triangles": 1000,
+    "sourceBytes": 2529388,
+    "packedBytes": 292472
+  },
+  {
+    "id": 9,
+    "file": "Collection/Растения/Models/9.glb",
+    "triangles": 1000,
+    "sourceBytes": 2440224,
+    "packedBytes": 285985
+  },
+  {
+    "id": 10,
+    "file": "Collection/Растения/Models/10.glb",
+    "triangles": 1000,
+    "sourceBytes": 2377736,
+    "packedBytes": 261962
+  },
+  {
+    "id": 11,
+    "file": "Collection/Растения/Models/11.glb",
+    "triangles": 1000,
+    "sourceBytes": 2453556,
+    "packedBytes": 290279
+  },
+  {
+    "id": 12,
+    "file": "Collection/Минералы/Models/12.glb",
+    "triangles": 1000,
+    "sourceBytes": 2192092,
+    "packedBytes": 326574
+  },
+  {
+    "id": 13,
+    "file": "Collection/Минералы/Models/13.glb",
+    "triangles": 1000,
+    "sourceBytes": 2333728,
+    "packedBytes": 350860
+  },
+  {
+    "id": 14,
+    "file": "Collection/Минералы/Models/14.glb",
+    "triangles": 1000,
+    "sourceBytes": 2785332,
+    "packedBytes": 389697
+  },
+  {
+    "id": 15,
+    "file": "Collection/Минералы/Models/15.glb",
+    "triangles": 1000,
+    "sourceBytes": 2234536,
+    "packedBytes": 324328
+  },
+  {
+    "id": 16,
+    "file": "Collection/Минералы/Models/16.glb",
+    "triangles": 1000,
+    "sourceBytes": 2103748,
+    "packedBytes": 313148
+  },
+  {
+    "id": 17,
+    "file": "Collection/Минералы/Models/17.glb",
+    "triangles": 1000,
+    "sourceBytes": 2283064,
+    "packedBytes": 325971
+  },
+  {
+    "id": 18,
+    "file": "Collection/Снаряжение/Models/18.glb",
+    "triangles": 1000,
+    "sourceBytes": 1594304,
+    "packedBytes": 161077
+  },
+  {
+    "id": 19,
+    "file": "Collection/Снаряжение/Models/19.glb",
+    "triangles": 1000,
+    "sourceBytes": 1689988,
+    "packedBytes": 173327
+  },
+  {
+    "id": 20,
+    "file": "Collection/Снаряжение/Models/20.glb",
+    "triangles": 1000,
+    "sourceBytes": 1850716,
+    "packedBytes": 200718
+  },
+  {
+    "id": 21,
+    "file": "Collection/Снаряжение/Models/21.glb",
+    "triangles": 1000,
+    "sourceBytes": 1725964,
+    "packedBytes": 182282
+  },
+  {
+    "id": 22,
+    "file": "Collection/Снаряжение/Models/22.glb",
+    "triangles": 1000,
+    "sourceBytes": 2205464,
+    "packedBytes": 232354
+  },
+  {
+    "id": 23,
+    "file": "Collection/Снаряжение/Models/23.glb",
+    "triangles": 1000,
+    "sourceBytes": 2314644,
+    "packedBytes": 254444
+  },
+  {
+    "id": 24,
+    "file": "HelmetStudy/Helmet.glb",
+    "triangles": 940,
+    "sourceBytes": 1914688,
+    "packedBytes": 157891
+  },
+  {
+    "id": 25,
+    "file": "Collection/Снаряжение/Models/25.glb",
+    "triangles": 1000,
+    "sourceBytes": 2321148,
+    "packedBytes": 267297
+  },
+  {
+    "id": 26,
+    "file": "Collection/Снаряжение/Models/26.glb",
+    "triangles": 1000,
+    "sourceBytes": 1934592,
+    "packedBytes": 217644
+  },
+  {
+    "id": 27,
+    "file": "Collection/Снаряжение/Models/27.glb",
+    "triangles": 1000,
+    "sourceBytes": 1948428,
+    "packedBytes": 212327
+  },
+  {
+    "id": 28,
+    "file": "Collection/Снаряжение/Models/28.glb",
+    "triangles": 1000,
+    "sourceBytes": 2286460,
+    "packedBytes": 266240
+  },
+  {
+    "id": 29,
+    "file": "Collection/Снаряжение/Models/29.glb",
+    "triangles": 1000,
+    "sourceBytes": 2314268,
+    "packedBytes": 259400
+  },
+  {
+    "id": 30,
+    "file": "Collection/Провизия/Models/30.glb",
+    "triangles": 1000,
+    "sourceBytes": 1666108,
+    "packedBytes": 165069
+  },
+  {
+    "id": 31,
+    "file": "Collection/Провизия/Models/31.glb",
+    "triangles": 1000,
+    "sourceBytes": 2177200,
+    "packedBytes": 244045
+  },
+  {
+    "id": 32,
+    "file": "Collection/Провизия/Models/32.glb",
+    "triangles": 1000,
+    "sourceBytes": 2081740,
+    "packedBytes": 248349
+  },
+  {
+    "id": 33,
+    "file": "Collection/Провизия/Models/33.glb",
+    "triangles": 1000,
+    "sourceBytes": 2147544,
+    "packedBytes": 240083
+  },
+  {
+    "id": 34,
+    "file": "Collection/Провизия/Models/34.glb",
+    "triangles": 1000,
+    "sourceBytes": 1921820,
+    "packedBytes": 210535
+  },
+  {
+    "id": 35,
+    "file": "Collection/Провизия/Models/35.glb",
+    "triangles": 1000,
+    "sourceBytes": 2166092,
+    "packedBytes": 239816
+  },
+  {
+    "id": 36,
+    "file": "Collection/Провизия/Models/36.glb",
+    "triangles": 1000,
+    "sourceBytes": 2189644,
+    "packedBytes": 235186
+  },
+  {
+    "id": 37,
+    "file": "Collection/Провизия/Models/37.glb",
+    "triangles": 1000,
+    "sourceBytes": 2042904,
+    "packedBytes": 221620
+  },
+  {
+    "id": 38,
+    "file": "Collection/Провизия/Models/38.glb",
+    "triangles": 1000,
+    "sourceBytes": 2216944,
+    "packedBytes": 253341
+  },
+  {
+    "id": 39,
+    "file": "Collection/Провизия/Models/39.glb",
+    "triangles": 1000,
+    "sourceBytes": 1781996,
+    "packedBytes": 190670
+  },
+  {
+    "id": 40,
+    "file": "Collection/Провизия/Models/40.glb",
+    "triangles": 1000,
+    "sourceBytes": 2168368,
+    "packedBytes": 242741
+  },
+  {
+    "id": 41,
+    "file": "Collection/Провизия/Models/41.glb",
+    "triangles": 1000,
+    "sourceBytes": 2118424,
+    "packedBytes": 239449
+  },
+  {
+    "id": 42,
+    "file": "Collection/Провизия/Models/42.glb",
+    "triangles": 1000,
+    "sourceBytes": 2225488,
+    "packedBytes": 255238
+  },
+  {
+    "id": 43,
+    "file": "Collection/Провизия/Models/43.glb",
+    "triangles": 1000,
+    "sourceBytes": 2275936,
+    "packedBytes": 260565
+  },
+  {
+    "id": 44,
+    "file": "Collection/Провизия/Models/44.glb",
+    "triangles": 1000,
+    "sourceBytes": 1868976,
+    "packedBytes": 200075
+  },
+  {
+    "id": 45,
+    "file": "Collection/Провизия/Models/45.glb",
+    "triangles": 1000,
+    "sourceBytes": 1899316,
+    "packedBytes": 202261
+  },
+  {
+    "id": 46,
+    "file": "Collection/Провизия/Models/46.glb",
+    "triangles": 1000,
+    "sourceBytes": 2313704,
+    "packedBytes": 256466
+  },
+  {
+    "id": 47,
+    "file": "Collection/Провизия/Models/47.glb",
+    "triangles": 1000,
+    "sourceBytes": 1588900,
+    "packedBytes": 158261
+  },
+  {
+    "id": 48,
+    "file": "Collection/Провизия/Models/48.glb",
+    "triangles": 1000,
+    "sourceBytes": 1282688,
+    "packedBytes": 135967
+  },
+  {
+    "id": 49,
+    "file": "Collection/Трофеи/Models/49.glb",
+    "triangles": 1000,
+    "sourceBytes": 2152468,
+    "packedBytes": 241666
+  },
+  {
+    "id": 50,
+    "file": "Collection/Трофеи/Models/50.glb",
+    "triangles": 1000,
+    "sourceBytes": 2069340,
+    "packedBytes": 233769
+  },
+  {
+    "id": 51,
+    "file": "Collection/Трофеи/Models/51.glb",
+    "triangles": 1000,
+    "sourceBytes": 2213472,
+    "packedBytes": 248567
+  },
+  {
+    "id": 52,
+    "file": "Collection/Трофеи/Models/52.glb",
+    "triangles": 1000,
+    "sourceBytes": 2605576,
+    "packedBytes": 313932
+  },
+  {
+    "id": 53,
+    "file": "Collection/Трофеи/Models/53.glb",
+    "triangles": 1000,
+    "sourceBytes": 2578580,
+    "packedBytes": 304941
+  },
+  {
+    "id": 54,
+    "file": "Collection/Трофеи/Models/54.glb",
+    "triangles": 1000,
+    "sourceBytes": 2481616,
+    "packedBytes": 263282
+  },
+  {
+    "id": 55,
+    "file": "Collection/Трофеи/Models/55.glb",
+    "triangles": 1000,
+    "sourceBytes": 1961248,
+    "packedBytes": 216255
+  },
+  {
+    "id": 56,
+    "file": "Collection/Трофеи/Models/56.glb",
+    "triangles": 1000,
+    "sourceBytes": 2250280,
+    "packedBytes": 254098
+  },
+  {
+    "id": 57,
+    "file": "Collection/Трофеи/Models/57.glb",
+    "triangles": 1000,
+    "sourceBytes": 2297364,
+    "packedBytes": 253477
+  },
+  {
+    "id": 58,
+    "file": "Collection/Трофеи/Models/58.glb",
+    "triangles": 1000,
+    "sourceBytes": 2292460,
+    "packedBytes": 268659
+  },
+  {
+    "id": 59,
+    "file": "Collection/Трофеи/Models/59.glb",
+    "triangles": 1000,
+    "sourceBytes": 2258184,
+    "packedBytes": 262378
+  },
+  {
+    "id": 60,
+    "file": "Collection/Трофеи/Models/60.glb",
+    "triangles": 1000,
+    "sourceBytes": 2221444,
+    "packedBytes": 246816
+  },
+  {
+    "id": 61,
+    "file": "Collection/Трофеи/Models/61.glb",
+    "triangles": 1000,
+    "sourceBytes": 2369868,
+    "packedBytes": 257939
+  },
+  {
+    "id": 62,
+    "file": "Collection/Трофеи/Models/62.glb",
+    "triangles": 1000,
+    "sourceBytes": 2098648,
+    "packedBytes": 230608
+  },
+  {
+    "id": 63,
+    "file": "Collection/Трофеи/Models/63.glb",
+    "triangles": 1000,
+    "sourceBytes": 2138128,
+    "packedBytes": 242283
+  },
+  {
+    "id": 64,
+    "file": "Collection/Трофеи/Models/64.glb",
+    "triangles": 1000,
+    "sourceBytes": 2314548,
+    "packedBytes": 264636
+  },
+  {
+    "id": 65,
+    "file": "Collection/Трофеи/Models/65.glb",
+    "triangles": 1000,
+    "sourceBytes": 1617436,
+    "packedBytes": 185047
+  },
+  {
+    "id": 66,
+    "file": "Collection/Провизия/Models/66.glb",
+    "triangles": 1000,
+    "sourceBytes": 1879936,
+    "packedBytes": 213674
+  },
+  {
+    "id": 67,
+    "file": "Collection/Трофеи/Models/67.glb",
+    "triangles": 1000,
+    "sourceBytes": 2060260,
+    "packedBytes": 230747
+  },
+  {
+    "id": 68,
+    "file": "Collection/Трофеи/Models/68.glb",
+    "triangles": 1000,
+    "sourceBytes": 2468920,
+    "packedBytes": 284380
+  },
+  {
+    "id": 69,
+    "file": "Collection/Провизия/Models/69.glb",
+    "triangles": 1000,
+    "sourceBytes": 2321212,
+    "packedBytes": 250623
+  },
+  {
+    "id": 70,
+    "file": "Collection/Трофеи/Models/70.glb",
+    "triangles": 1000,
+    "sourceBytes": 2644336,
+    "packedBytes": 297597
+  },
+  {
+    "id": 71,
+    "file": "Collection/Провизия/Models/71.glb",
+    "triangles": 1000,
+    "sourceBytes": 2222416,
+    "packedBytes": 235212
+  },
+  {
+    "id": 72,
+    "file": "Collection/Провизия/Models/72.glb",
+    "triangles": 1000,
+    "sourceBytes": 2252164,
+    "packedBytes": 255005
+  },
+  {
+    "id": 73,
+    "file": "Collection/Трофеи/Models/73.glb",
+    "triangles": 1000,
+    "sourceBytes": 2062020,
+    "packedBytes": 227011
+  },
+  {
+    "id": 74,
+    "file": "Collection/Трофеи/Models/74.glb",
+    "triangles": 1000,
+    "sourceBytes": 2089552,
+    "packedBytes": 253228
+  },
+  {
+    "id": 75,
+    "file": "Collection/Провизия/Models/75.glb",
+    "triangles": 1000,
+    "sourceBytes": 2204040,
+    "packedBytes": 255224
+  },
+  {
+    "id": 76,
+    "file": "Collection/Провизия/Models/76.glb",
+    "triangles": 1000,
+    "sourceBytes": 2309028,
+    "packedBytes": 252539
+  },
+  {
+    "id": 77,
+    "file": "Collection/Провизия/Models/77.glb",
+    "triangles": 1000,
+    "sourceBytes": 2220764,
+    "packedBytes": 244806
+  },
+  {
+    "id": 78,
+    "file": "Collection/Трофеи/Models/78.glb",
+    "triangles": 1000,
+    "sourceBytes": 2341196,
+    "packedBytes": 265562
+  },
+  {
+    "id": 79,
+    "file": "Collection/Трофеи/Models/79.glb",
+    "triangles": 1000,
+    "sourceBytes": 2702016,
+    "packedBytes": 318276
+  },
+  {
+    "id": 80,
+    "file": "Collection/Провизия/Models/80.glb",
+    "triangles": 1000,
+    "sourceBytes": 2276692,
+    "packedBytes": 248719
+  },
+  {
+    "id": 81,
+    "file": "Collection/Трофеи/Models/81.glb",
+    "triangles": 1000,
+    "sourceBytes": 1943788,
+    "packedBytes": 222710
+  },
+  {
+    "id": 82,
+    "file": "Collection/Трофеи/Models/82.glb",
+    "triangles": 1000,
+    "sourceBytes": 1732784,
+    "packedBytes": 185593
+  },
+  {
+    "id": 83,
+    "file": "Collection/Провизия/Models/83.glb",
+    "triangles": 1000,
+    "sourceBytes": 2482288,
+    "packedBytes": 280256
+  }
+]

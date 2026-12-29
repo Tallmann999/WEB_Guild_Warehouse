@@ -1,0 +1,143 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>Гильдия трофеев · Мастерская моделей</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#ffefcf;background:#10292c;font:16px 'Segoe UI',sans-serif}main{height:100dvh;display:flex;flex-direction:column}header,footer,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{padding:14px 2vw;justify-content:space-between}h1{font:normal clamp(22px,2.1vw,36px) Georgia;margin:0}small{color:#e4b571;font-size:12px;letter-spacing:2px;text-transform:uppercase}button,select{font:inherit;color:inherit;background:#203d40;border:1px solid #617576;padding:9px 13px;border-radius:6px;min-height:44px;cursor:pointer}button:hover,select:focus{border-color:#e4b571}#name{background:#f9edda;color:#1b3739;min-width:190px;max-width:290px}#stage{min-height:0;flex:1;background:#7798a9;position:relative;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none}#caption{position:absolute;bottom:15px;left:2vw;background:#0f2727e0;border-left:3px solid #dfb576;padding:10px 16px;pointer-events:none}#hint{font-size:14px;color:#c7cfca}#notice{position:absolute;top:15px;left:20px}
+@media(max-width:820px),(max-height:560px){header,footer,.row{gap:6px}header,footer{padding:6px}header h1,header small,#hint{display:none}header .row{width:100%;flex-wrap:nowrap}select{flex:1;min-width:0!important}button,select{font-size:14px;padding:4px 8px}#caption{font-size:13px;padding:5px 8px;bottom:6px}footer{justify-content:center}}
+</style>
+<main><header><div><small>Мастерская моделей · Three.js</small><h1>Гильдия трофеев</h1></div>
+<div class="row"><select id="type" aria-label="Раздел"></select><button id="prev" aria-label="Назад">←</button><select id="name" aria-label="Модель"></select><button id="next" aria-label="Далее">→</button></div></header>
+<div id="stage"><div id="notice">Открываем мастерскую…</div><div id="caption"></div></div>
+<footer><div class="row"><button id="front">Спереди</button><button id="side">Сбоку</button><button id="back">Сзади</button><button id="up">Сверху</button></div><div id="hint">Вращайте мышью или пальцем · Колесо меняет масштаб</div><div class="row"><button id="plus">+</button><button id="minus">−</button><button id="light">Ночь</button></div></footer></main>
+<script type="module">
+const $=s=>document.getElementById(s)
+window.addEventListener('error',e=>$('notice').textContent=e.message)
+window.addEventListener('unhandledrejection',e=>$('notice').textContent=String(e.reason))
+/*VENDOR*/
+/*DATA*/
+const stage=$('stage'),r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true})
+stage.appendChild(r.domElement);r.setPixelRatio(Math.min(window.devicePixelRatio,1.5))
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(47,1,.025,740),sun=new T.DirectionalLight(0xffecc8,2.3),sky=new T.HemisphereLight(0xfff9ec,0x89725e,1.87)
+scene.add(sun,sky);sun.position.set(45,76,45)
+const world=generate(T,spec.world),items3=generate(T,spec.stock),cast=generate(T,spec.cast),props=generate(T,spec.props)
+/*DETAILS*/
+const detailed=new Map()
+function detail(n){
+ if(detailed.has(n))return detailed.get(n)
+ let {v,f,p}=hd[n],g=new T.BufferGeometry()
+ const attr=(s,arr,k)=>g.setAttribute(s,new T.Float32BufferAttribute(arr,k))
+ attr('position',v.flatMap(x=>x.slice(0,3)),3);g.setIndex(f);g.computeVertexNormals()
+ let opts={roughness:.57,metalness:.036}
+ if(p)attr('normal',v.flatMap(x=>x.slice(-3)),3)
+ if(p){
+  attr('uv',v.flatMap(x=>[x[6],1-x[7]]),2)
+  const map=new T.TextureLoader().load('data:image/png;base64,'+p,()=>render())
+  map.colorSpace=T.SRGBColorSpace;opts.map=map
+ }else{attr('color',v.flatMap(x=>x.slice(3,6).map(y=>(y/255)**2.2)),3);opts.vertexColors=true}
+ const m=new T.Mesh(g,new T.MeshStandardMaterial(opts))
+ m.userData.detail=true;m.name='I'+n
+ detailed.set(n,m);return m
+}
+const target=new T.Vector3(),v=new T.Vector3()
+let yaw=0,pitch=0,radius=18,offset=0,base=12,day=true,tour=true,model,home,meshRoot,count=0
+const views=[
+ ['Лавка у моста',[15,10,64],[0,11,14]],
+ ['Вход и совы',[5,8,34],[1,6,18]],
+ ['Из дверей',[-3,8,20],[-23,9,66]],
+ ['Большой зал',[0,10,16],[0,6,-6]],
+ ['Прилавок',[.4,7.65,-1.7],[0,6.28,5.92]],
+ ['Сортировка',[3.1,15.8,-3.85],[10.96,5.5,-3.85]],
+ ['Шкаф артефактов',[-16.7,7,1],[-16.7,5.5,-15]],
+ ['Путь на холм',[-21,9,61],[-57,21,121]],
+ ['Башня',[-60,40,134],[-58,36,123]],
+ ['Каменный мост',[6,7,71],[16,5,94]],
+ ['Город с высоты',[78,91,157],[0,2,54]]]
+const propsList=[['Дом','Lodge'],['Крыльцо с окном','Porch'],['Страж','WestOwl'],['Прилавок','Reception'],['Стол','Workbench'],['Шкаф','Archive'],['Стеллаж','Rack'],['Оценка','Appraisal'],['Упаковка','Bindery'],['Тележка','Wagon'],['Башня','CopperTower'],['Карта','Expedition'],['Мешок','Sack'],['Посылка','Parcel'],...['Трофеи и еда','Растения','Минералы','Снаряжение'].map((x,i)=>[x,'Bin'+i])]
+const lists=[views,propsList,Object.entries(names).map(([k,v])=>[v,k]),...Array.from({length:6},(_,n)=>items.map((a,i)=>[a.name,'I'+i,a.cat]).filter(q=>q[2]===n))]
+;['Прогулка','Мебель и здания','Герои R15','Трофеи','Травы','Руда','Снаряжение','Ингредиенты','Реликвии и карта'].forEach((s,i)=>$('type').add(new Option(s,i)))
+const raw=g=>g.getObjectByName.bind(g)
+function setLight(){
+ const c=tour?(day?0x9ccce6:0x182b48):(day?0x91a6a1:0x223638)
+ scene.background=new T.Color(c);scene.fog=tour?new T.FogExp2(c,day?.0054:.008):null
+ sky.intensity=day?2:.98;sun.intensity=day?2.45:.73;sun.color.set(day?0xffebcc:0x859de9);$('light').textContent=day?'Ночь':'День'
+}
+function render(){
+ let x=radius*Math.cos(pitch);camera.position.set(x*Math.sin(yaw),radius*Math.sin(pitch),x*Math.cos(yaw)).add(target);camera.lookAt(target);r.render(scene,camera)
+}
+function resize(){camera.aspect=stage.clientWidth/stage.clientHeight;camera.updateProjectionMatrix();r.setSize(stage.clientWidth,stage.clientHeight,false);render()}
+function draw(node){
+ if(meshRoot){scene.remove(meshRoot);meshRoot.traverse(x=>{if(x.isInstancedMesh){x.dispose();x.material.dispose()}})}
+ meshRoot=new T.Group();scene.add(meshRoot)
+ node.updateMatrixWorld(true)
+ const batches=new Map();count=0
+ node.traverseVisible(x=>{
+ if(!x.isMesh||x.material.opacity===0)return
+ count++
+ if(x.userData.detail){let copy=x.clone();x.matrixWorld.decompose(copy.position,copy.quaternion,copy.scale);meshRoot.add(copy);return}
+ let s=x.userData.source,key=s.shape+':'+x.material.metalness+':'+s.transparency+':'+(s.mat==='Neon'?s.color:'')
+ if(!batches.has(key))batches.set(key,[])
+ batches.get(key).push(x)
+ })
+ for(const row of batches.values()){
+ let a=row[0],mat=a.material.clone();mat.color.set(0xffffff)
+ let batch=new T.InstancedMesh(a.geometry,mat,row.length)
+ row.forEach((g,i)=>{batch.setMatrixAt(i,g.matrixWorld);batch.setColorAt(i,g.material.color)})
+ meshRoot.add(batch)
+ }
+ render()
+}
+function place(from,id,x,y,z,angle=0,scale=1){
+ const obj=(from===items3?detail(+id.slice(1)):from.getObjectByName(id)).clone(true)
+ obj.position.set(x,y,z);obj.rotation.y=angle
+ if(from===items3&&[19,2,8].includes(+id.slice(1))){obj.rotation.order="YXZ";obj.rotation.x=-Math.PI*.5;const box=new T.Box3().setFromObject(obj);const center=box.getCenter(new T.Vector3());obj.position.set(x-(center.x-x)*scale,y+(y-box.min.y)*scale,z-(center.z-z)*scale)}
+ obj.scale.setScalar(scale);world.add(obj)
+ return obj
+}
+world.getObjectByName('Disrepair').visible=false
+place(cast,'Torn',-1.68,2,7.65)
+place(props,'Sack',0,5.11,4.27,Math.PI)
+place(cast,'Grik',4.5,2,-.25,-Math.PI/2)
+place(cast,'Borin',4.5,2,-9.6,-Math.PI/2)
+place(cast,'Elf',16,1,22.72,0)
+;[19,6,16,2,8,38,15,24].forEach((id,i)=>{
+ const [x,z,r]=[[-2.03,.34,-26],[.03,.02,14],[.18,-1.87,-19],[.94,1.76,37],[-1.43,-1.39,21],[2.01,.42,-13],[-.83,1.64,-31],[1.76,-1.23,9]][i]
+ place(items3,'I'+id,9.88-z,5.22,-3.85+x,(r-90)*Math.PI/180,1.13)
+})
+function change(){
+ const k=+$('type').value,n=+$('name').value,[label,id,look]=lists[k][n]
+ tour=k===0
+ if(tour){
+ model=world
+ target.set(...look);v.set(...id).sub(target)
+ radius=v.length()*Math.max(1,1.4/camera.aspect);yaw=Math.atan2(v.x,v.z);pitch=Math.asin(v.y/v.length());offset=yaw
+ }else{
+ model=(k===1?(world.getObjectByName(id)||props.getObjectByName(id)):k===2?cast.getObjectByName(id):detail(+id.slice(1))).clone(true)
+ model.position.set(0,0,0);model.rotation.set(0,0,0);model.updateMatrixWorld(true)
+ const bb=new T.Box3().setFromObject(model);bb.getCenter(target);bb.getSize(v)
+ radius=v.length()*.98*Math.max(1,1/camera.aspect)
+ offset=k===2?Math.PI:0;yaw=offset+.36;pitch=k===2?.095:k>=3&&k<8?.233:.28
+ }
+ base=radius;home=[yaw,pitch];setLight();draw(model);$('caption').textContent=label+'  ·  '+(k>=3?hd[+id.slice(1)].f.length/3+' треугольников':count+' деталей');$('notice').textContent=''
+}
+function choose(n=0){let l=lists[+$('type').value];$('name').replaceChildren();l.forEach((a,i)=>$('name').add(new Option(a[0],i)));$('name').value=n;change()}
+function step(d){let e=$('name');e.selectedIndex=(e.selectedIndex+d+e.length)%e.length;change()}
+$('name').onchange=change;$('type').onchange=()=>choose()
+$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1)
+$('light').onclick=()=>{day=!day;setLight();render()}
+for(let [n,a,b] of [['front',0,0],['back',Math.PI,0],['side',Math.PI/2,.08],['up',0,1.566]])$(n).onclick=()=>{yaw=offset+a;pitch=b;radius=base;if(tour&&n==='front')[yaw,pitch]=home;render()}
+function zoom(f){radius=T.MathUtils.clamp(radius*f,base*.22,base*4);render()}
+$('plus').onclick=()=>zoom(.8);$('minus').onclick=()=>zoom(1.25)
+let x,y,held=null
+r.domElement.onpointerdown=e=>{x=e.clientX;y=e.clientY;held=e.pointerId;r.domElement.setPointerCapture(held)}
+r.domElement.onpointermove=e=>{if(e.pointerId===held){yaw-=(e.clientX-x)*.009;pitch=T.MathUtils.clamp(pitch+.009*(e.clientY-y),-1.54,1.56);x=e.clientX;y=e.clientY;render()}}
+r.domElement.onlostpointercapture=()=>held=null
+r.domElement.onwheel=e=>{e.preventDefault();zoom(Math.sign(e.deltaY)>0?1.12:.9)}
+new ResizeObserver(resize).observe(stage);resize()
+function selectID(){
+ const id=location.hash.slice(1)||'I24'
+ const type=lists.findIndex((l,k)=>k>=3&&l.some(x=>x[1]===id))
+ $('type').value=String(type<3?6:type)
+ choose(type<3?0:lists[type].findIndex(x=>x[1]===id))
+}
+window.onhashchange=selectID;selectID()
+</script></html>

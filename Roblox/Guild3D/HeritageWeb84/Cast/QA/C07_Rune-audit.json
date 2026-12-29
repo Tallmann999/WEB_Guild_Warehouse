@@ -1,0 +1,442 @@
+{
+  "before": {
+    "file": "C07_Rune.glb",
+    "bytes": 593072,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 11676,
+    "meshes": [
+      {
+        "index": 1,
+        "name": "UpperTorso",
+        "triangles": 3676,
+        "primitives": [
+          {
+            "triangles": 3676,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "Head",
+        "triangles": 3292,
+        "primitives": [
+          {
+            "triangles": 3292,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 0,
+        "name": "LowerTorso",
+        "triangles": 1468,
+        "primitives": [
+          {
+            "triangles": 1468,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "RightUpperArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "name": "RightLowerArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "name": "LeftUpperArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "name": "LeftLowerArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "name": "RightLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "name": "LeftLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "name": "RightFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "name": "LeftFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "name": "RightHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "name": "LeftHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "name": "RightUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "name": "LeftUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "C07_Rune",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 105207
+      }
+    ]
+  },
+  "after": {
+    "file": "dedup-prune/C07_Rune.glb",
+    "bytes": 591536,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 11676,
+    "meshes": [
+      {
+        "index": 1,
+        "name": "UpperTorso",
+        "triangles": 3676,
+        "primitives": [
+          {
+            "triangles": 3676,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "Head",
+        "triangles": 3292,
+        "primitives": [
+          {
+            "triangles": 3292,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 0,
+        "name": "LowerTorso",
+        "triangles": 1468,
+        "primitives": [
+          {
+            "triangles": 1468,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "RightUpperArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "name": "RightLowerArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "name": "LeftUpperArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "name": "LeftLowerArm",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "name": "RightLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "name": "LeftLowerLeg",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "name": "RightFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "name": "LeftFoot",
+        "triangles": 180,
+        "primitives": [
+          {
+            "triangles": 180,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "name": "RightHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "name": "LeftHand",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "name": "RightUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "name": "LeftUpperLeg",
+        "triangles": 60,
+        "primitives": [
+          {
+            "triangles": 60,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "C07_Rune",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 105207
+      }
+    ]
+  },
+  "delta": {
+    "bytes": -1536,
+    "meshTriangles": 0
+  }
+}

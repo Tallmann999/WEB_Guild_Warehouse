@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "stage": 1,
+      "count": 83,
+      "note": "Entry.Owl1 · 486 треуг.",
+      "glbByteMatch": true
+    },
+    {
+      "stage": 2,
+      "count": 83,
+      "note": "Entry.Owl1 · 486 треуг.",
+      "glbByteMatch": true
+    },
+    {
+      "stage": 3,
+      "count": 12,
+      "note": "guardians · 1808 треуг.",
+      "glbByteMatch": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,29 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Книга находок · The Lootkeeper</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#091b23;color:#f8ecd5;font:16px/1.45 "Segoe UI",sans-serif}main{max-width:1530px;margin:auto;padding:32px 3.2vw}h1{font:normal clamp(27px,4vw,48px) Georgia;margin:5px 0 15px}header,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}small{font-size:13px;font-weight:600;letter-spacing:2px;color:#edc482}nav{justify-content:flex-start;border-block:1px solid #476165;padding:16px 0;margin-bottom:22px}button,a,input,select{font:600 16px "Segoe UI";background:#15333e;border:1px solid #496069;border-radius:8px;color:#ffe9be;padding:11px 15px;text-decoration:none}a:hover,button:hover,.on{background:#e5ba76;color:#122d33;cursor:pointer}select{max-width:95vw}#turn{width:100%;display:block;border-radius:10px}article{display:flex;align-items:center;gap:20px;margin-top:22px}#ref{width:108px;height:120px;object-fit:contain}p{color:#c3d6d4;max-width:770px;margin:6px 0}#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:7px;margin:15px 0}#list button{padding:8px 4px;font-size:12px;line-height:1.13}#list img{display:block;width:100%;height:64px;object-fit:contain;margin-bottom:6px}#links{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}#bar{margin-top:30px}@media(max-width:750px){article{flex-wrap:wrap}#ref{width:72px}article>div{flex:1;min-width:184px}#links{flex:auto}#turn{min-width:860px}#scroll{overflow:auto}main{padding-top:16px}}
+</style><main><header><div><small>THE LOOTKEEPER   /   84 МОДЕЛИ</small><h1>Книга находок</h1></div><a id="open" href="Atelier.html">Вращать в 3D ↗</a></header>
+<nav><button id="prev" aria-label="Предыдущий">←</button><select id="item"></select><button id="next" aria-label="Следующий">→</button><button id="design">Эскиз</button><button id="paint" class="on">С текстурой</button></nav>
+<div id="scroll"><img id="turn" alt="Вид спереди, справа, сзади и в три четверти"></div>
+<article><img id="ref" alt="Карточка оригинала"><div><small>ОРИГИНАЛ 2D  /  КОНСТРУКЦИЯ</small><p id="brief"></p></div><div id="links"><a id="model">GLB ↓</a><a id="color">Текстура ↗</a></div></article>
+<div class="row" id="bar"><small>КАТАЛОГ</small><input type="search" placeholder="Поиск находки" id="search"></div><div id="list"></div></main>
+<script>const catalog=PLACEHOLDER
+const $=s=>document.getElementById(s)
+let index=0,draft=false
+catalog.forEach(([id,title],i)=>{
+ $('item').add(new Option(String(id).padStart(2,'0')+'   '+title,i))
+ let b=document.createElement('button');b.innerHTML='<img loading="lazy" src="../mesh/originals/'+id+'.png">'+title
+ b.onclick=()=>{index=i;view();window.scrollTo(0,0)};$('list').appendChild(b)
+})
+function view(){
+ let [id,title,desc]=catalog[index]
+ $('turn').src='../proof/'+(draft?'Concepts':'Turns')+'/'+id+'.jpg';$('ref').src='../mesh/originals/'+id+'.png'
+ $('brief').textContent=desc;$('item').value=index;$('model').href='models/I'+id+'.glb';$('color').href='../mesh/built/'+id+'.png'
+ $('open').href='Atelier.html#I'+id
+ $('design').classList.toggle('on',draft);$('paint').classList.toggle('on',!draft)
+ Array.from($('list').children).forEach((b,j)=>b.classList.toggle('on',j===index))
+}
+$('design').onclick=()=>{draft=true;view()};$('paint').onclick=()=>{draft=false;view()}
+$('prev').onclick=()=>{index=(index+83)%84;view()};$('next').onclick=()=>{index=(index+1)%84;view()}
+$('item').onchange=e=>{index=+e.target.value;view()};$('search').oninput=e=>{Array.from($('list').children).forEach((b,i)=>b.hidden=!catalog[i].slice(0,2).join(' ').toLowerCase().includes(e.target.value.toLowerCase()))}
+view()</script></html>

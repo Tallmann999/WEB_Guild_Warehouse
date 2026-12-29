@@ -1,0 +1,674 @@
+[
+ {
+  "id": 0,
+  "title": "Коготь зверя",
+  "vertices": 501,
+  "triangles": 914,
+  "nonManifold": 0
+ },
+ {
+  "id": 1,
+  "title": "Пучок перьев",
+  "vertices": 444,
+  "triangles": 788,
+  "nonManifold": 0
+ },
+ {
+  "id": 2,
+  "title": "Клык вожака",
+  "vertices": 501,
+  "triangles": 914,
+  "nonManifold": 0
+ },
+ {
+  "id": 3,
+  "title": "Чешуя ящера",
+  "vertices": 559,
+  "triangles": 950,
+  "nonManifold": 0
+ },
+ {
+  "id": 4,
+  "title": "Череп зверя",
+  "vertices": 498,
+  "triangles": 920,
+  "nonManifold": 0
+ },
+ {
+  "id": 5,
+  "title": "Крыло мотылька",
+  "vertices": 528,
+  "triangles": 964,
+  "nonManifold": 0
+ },
+ {
+  "id": 6,
+  "title": "Красный гриб",
+  "vertices": 558,
+  "triangles": 928,
+  "nonManifold": 0
+ },
+ {
+  "id": 7,
+  "title": "Лунный гриб",
+  "vertices": 486,
+  "triangles": 804,
+  "nonManifold": 0
+ },
+ {
+  "id": 8,
+  "title": "Лечебный лист",
+  "vertices": 479,
+  "triangles": 774,
+  "nonManifold": 0
+ },
+ {
+  "id": 9,
+  "title": "Морозный цветок",
+  "vertices": 392,
+  "triangles": 632,
+  "nonManifold": 0
+ },
+ {
+  "id": 10,
+  "title": "Сухой корень",
+  "vertices": 522,
+  "triangles": 976,
+  "nonManifold": 0
+ },
+ {
+  "id": 11,
+  "title": "Солнечный цвет",
+  "vertices": 510,
+  "triangles": 776,
+  "nonManifold": 0
+ },
+ {
+  "id": 12,
+  "title": "Уголь",
+  "vertices": 476,
+  "triangles": 884,
+  "nonManifold": 0
+ },
+ {
+  "id": 13,
+  "title": "Серебряная руда",
+  "vertices": 476,
+  "triangles": 884,
+  "nonManifold": 0
+ },
+ {
+  "id": 14,
+  "title": "Золотая руда",
+  "vertices": 476,
+  "triangles": 884,
+  "nonManifold": 0
+ },
+ {
+  "id": 15,
+  "title": "Аметист",
+  "vertices": 502,
+  "triangles": 912,
+  "nonManifold": 0
+ },
+ {
+  "id": 16,
+  "title": "Ледяной кристалл",
+  "vertices": 502,
+  "triangles": 912,
+  "nonManifold": 0
+ },
+ {
+  "id": 17,
+  "title": "Кристальная жеода",
+  "vertices": 495,
+  "triangles": 902,
+  "nonManifold": 0
+ },
+ {
+  "id": 18,
+  "title": "Железный меч",
+  "vertices": 513,
+  "triangles": 962,
+  "nonManifold": 0
+ },
+ {
+  "id": 19,
+  "title": "Кинжал",
+  "vertices": 512,
+  "triangles": 964,
+  "nonManifold": 0
+ },
+ {
+  "id": 20,
+  "title": "Топор",
+  "vertices": 518,
+  "triangles": 984,
+  "nonManifold": 0
+ },
+ {
+  "id": 21,
+  "title": "Копьё",
+  "vertices": 514,
+  "triangles": 976,
+  "nonManifold": 0
+ },
+ {
+  "id": 22,
+  "title": "Охотничий лук",
+  "vertices": 513,
+  "triangles": 966,
+  "nonManifold": 0
+ },
+ {
+  "id": 23,
+  "title": "Арбалет",
+  "vertices": 494,
+  "triangles": 892,
+  "nonManifold": 0
+ },
+ {
+  "id": 24,
+  "title": "Шлем",
+  "vertices": 544,
+  "triangles": 984,
+  "nonManifold": 0
+ },
+ {
+  "id": 25,
+  "title": "Красный щит",
+  "vertices": 557,
+  "triangles": 990,
+  "nonManifold": 0
+ },
+ {
+  "id": 26,
+  "title": "Латная перчатка",
+  "vertices": 523,
+  "triangles": 978,
+  "nonManifold": 0
+ },
+ {
+  "id": 27,
+  "title": "Сапоги",
+  "vertices": 546,
+  "triangles": 996,
+  "nonManifold": 0
+ },
+ {
+  "id": 28,
+  "title": "Кольчуга",
+  "vertices": 472,
+  "triangles": 932,
+  "nonManifold": 0
+ },
+ {
+  "id": 29,
+  "title": "Верёвка",
+  "vertices": 459,
+  "triangles": 902,
+  "nonManifold": 0
+ },
+ {
+  "id": 30,
+  "title": "Стейк рогача",
+  "vertices": 490,
+  "triangles": 916,
+  "nonManifold": 0
+ },
+ {
+  "id": 31,
+  "title": "Рёбра зверя",
+  "vertices": 534,
+  "triangles": 988,
+  "nonManifold": 0
+ },
+ {
+  "id": 32,
+  "title": "Пряное мясо",
+  "vertices": 541,
+  "triangles": 994,
+  "nonManifold": 0
+ },
+ {
+  "id": 33,
+  "title": "Лапка грифона",
+  "vertices": 568,
+  "triangles": 992,
+  "nonManifold": 0
+ },
+ {
+  "id": 34,
+  "title": "Крыло грифона",
+  "vertices": 575,
+  "triangles": 994,
+  "nonManifold": 0
+ },
+ {
+  "id": 35,
+  "title": "Филе ящера",
+  "vertices": 531,
+  "triangles": 966,
+  "nonManifold": 0
+ },
+ {
+  "id": 36,
+  "title": "Жир ящера",
+  "vertices": 528,
+  "triangles": 964,
+  "nonManifold": 0
+ },
+ {
+  "id": 37,
+  "title": "Охотничьи колбаски",
+  "vertices": 542,
+  "triangles": 980,
+  "nonManifold": 0
+ },
+ {
+  "id": 38,
+  "title": "Кусочки мяса",
+  "vertices": 528,
+  "triangles": 968,
+  "nonManifold": 0
+ },
+ {
+  "id": 39,
+  "title": "Окорок зверя",
+  "vertices": 463,
+  "triangles": 870,
+  "nonManifold": 0
+ },
+ {
+  "id": 40,
+  "title": "Рёбра вожака",
+  "vertices": 516,
+  "triangles": 944,
+  "nonManifold": 0
+ },
+ {
+  "id": 41,
+  "title": "Хвост ящера",
+  "vertices": 516,
+  "triangles": 952,
+  "nonManifold": 0
+ },
+ {
+  "id": 42,
+  "title": "Мешочек бобов",
+  "vertices": 539,
+  "triangles": 974,
+  "nonManifold": 0
+ },
+ {
+  "id": 43,
+  "title": "Вяленое мясо",
+  "vertices": 510,
+  "triangles": 960,
+  "nonManifold": 0
+ },
+ {
+  "id": 44,
+  "title": "Грудинка зверя",
+  "vertices": 520,
+  "triangles": 988,
+  "nonManifold": 0
+ },
+ {
+  "id": 45,
+  "title": "Мозговая кость",
+  "vertices": 539,
+  "triangles": 994,
+  "nonManifold": 0
+ },
+ {
+  "id": 46,
+  "title": "Сердце зверя",
+  "vertices": 528,
+  "triangles": 984,
+  "nonManifold": 0
+ },
+ {
+  "id": 47,
+  "title": "Печень зверя",
+  "vertices": 480,
+  "triangles": 928,
+  "nonManifold": 0
+ },
+ {
+  "id": 48,
+  "title": "Язык зверя",
+  "vertices": 506,
+  "triangles": 912,
+  "nonManifold": 0
+ },
+ {
+  "id": 49,
+  "title": "Рога быка",
+  "vertices": 528,
+  "triangles": 964,
+  "nonManifold": 0
+ },
+ {
+  "id": 50,
+  "title": "Клыки кабана",
+  "vertices": 462,
+  "triangles": 844,
+  "nonManifold": 0
+ },
+ {
+  "id": 51,
+  "title": "Когти чудовища",
+  "vertices": 522,
+  "triangles": 940,
+  "nonManifold": 0
+ },
+ {
+  "id": 52,
+  "title": "Пятнистая шкура",
+  "vertices": 570,
+  "triangles": 996,
+  "nonManifold": 0
+ },
+ {
+  "id": 53,
+  "title": "Белый мех",
+  "vertices": 540,
+  "triangles": 992,
+  "nonManifold": 0
+ },
+ {
+  "id": 54,
+  "title": "Кожа ящера",
+  "vertices": 561,
+  "triangles": 978,
+  "nonManifold": 0
+ },
+ {
+  "id": 55,
+  "title": "Красная чешуя",
+  "vertices": 559,
+  "triangles": 950,
+  "nonManifold": 0
+ },
+ {
+  "id": 56,
+  "title": "Пёстрые перья",
+  "vertices": 554,
+  "triangles": 984,
+  "nonManifold": 0
+ },
+ {
+  "id": 57,
+  "title": "Лапа хищника",
+  "vertices": 522,
+  "triangles": 940,
+  "nonManifold": 0
+ },
+ {
+  "id": 58,
+  "title": "Кости зверя",
+  "vertices": 440,
+  "triangles": 816,
+  "nonManifold": 0
+ },
+ {
+  "id": 59,
+  "title": "Череп дракончика",
+  "vertices": 534,
+  "triangles": 984,
+  "nonManifold": 0
+ },
+ {
+  "id": 60,
+  "title": "Спинные шипы",
+  "vertices": 506,
+  "triangles": 912,
+  "nonManifold": 0
+ },
+ {
+  "id": 61,
+  "title": "Крыло летучей мыши",
+  "vertices": 530,
+  "triangles": 976,
+  "nonManifold": 0
+ },
+ {
+  "id": 62,
+  "title": "Выделанная кожа",
+  "vertices": 404,
+  "triangles": 780,
+  "nonManifold": 0
+ },
+ {
+  "id": 63,
+  "title": "Обломки костей",
+  "vertices": 426,
+  "triangles": 756,
+  "nonManifold": 0
+ },
+ {
+  "id": 64,
+  "title": "Панцирь чудовища",
+  "vertices": 500,
+  "triangles": 940,
+  "nonManifold": 0
+ },
+ {
+  "id": 65,
+  "title": "Золотые рога",
+  "vertices": 516,
+  "triangles": 960,
+  "nonManifold": 0
+ },
+ {
+  "id": 66,
+  "title": "Голубая слизь",
+  "vertices": 404,
+  "triangles": 748,
+  "nonManifold": 0
+ },
+ {
+  "id": 67,
+  "title": "Болотная слизь",
+  "vertices": 373,
+  "triangles": 698,
+  "nonManifold": 0
+ },
+ {
+  "id": 68,
+  "title": "Ядовитая железа",
+  "vertices": 369,
+  "triangles": 686,
+  "nonManifold": 0
+ },
+ {
+  "id": 69,
+  "title": "Глаза чудовища",
+  "vertices": 536,
+  "triangles": 980,
+  "nonManifold": 0
+ },
+ {
+  "id": 70,
+  "title": "Магическое ядро",
+  "vertices": 323,
+  "triangles": 614,
+  "nonManifold": 0
+ },
+ {
+  "id": 71,
+  "title": "Огненная печень",
+  "vertices": 393,
+  "triangles": 746,
+  "nonManifold": 0
+ },
+ {
+  "id": 72,
+  "title": "Сердце чудовища",
+  "vertices": 431,
+  "triangles": 798,
+  "nonManifold": 0
+ },
+ {
+  "id": 73,
+  "title": "Ядовитый клык",
+  "vertices": 507,
+  "triangles": 906,
+  "nonManifold": 0
+ },
+ {
+  "id": 74,
+  "title": "Паучий шёлк",
+  "vertices": 466,
+  "triangles": 900,
+  "nonManifold": 0
+ },
+ {
+  "id": 75,
+  "title": "Яйцо дракончика",
+  "vertices": 529,
+  "triangles": 930,
+  "nonManifold": 0
+ },
+ {
+  "id": 76,
+  "title": "Кристальная кость",
+  "vertices": 358,
+  "triangles": 676,
+  "nonManifold": 0
+ },
+ {
+  "id": 77,
+  "title": "Кровь чудовища",
+  "vertices": 374,
+  "triangles": 700,
+  "nonManifold": 0
+ },
+ {
+  "id": 78,
+  "title": "Ледяные перья",
+  "vertices": 554,
+  "triangles": 984,
+  "nonManifold": 0
+ },
+ {
+  "id": 79,
+  "title": "Ледяная железа",
+  "vertices": 379,
+  "triangles": 694,
+  "nonManifold": 0
+ },
+ {
+  "id": 80,
+  "title": "Огненная плоть",
+  "vertices": 448,
+  "triangles": 856,
+  "nonManifold": 0
+ },
+ {
+  "id": 81,
+  "title": "Теневой рог",
+  "vertices": 491,
+  "triangles": 894,
+  "nonManifold": 0
+ },
+ {
+  "id": 82,
+  "title": "Синяя чешуя",
+  "vertices": 559,
+  "triangles": 950,
+  "nonManifold": 0
+ },
+ {
+  "id": 83,
+  "title": "Золотой жир",
+  "vertices": 390,
+  "triangles": 720,
+  "nonManifold": 0
+ },
+ {
+  "id": 84,
+  "title": "I84",
+  "vertices": 1303,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 85,
+  "title": "I85",
+  "vertices": 1293,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 86,
+  "title": "I86",
+  "vertices": 1293,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 87,
+  "title": "I87",
+  "vertices": 1291,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 88,
+  "title": "I88",
+  "vertices": 1307,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 89,
+  "title": "I89",
+  "vertices": 1323,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 90,
+  "title": "I90",
+  "vertices": 1327,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 91,
+  "title": "I91",
+  "vertices": 1327,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 92,
+  "title": "I92",
+  "vertices": 1327,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 93,
+  "title": "I93",
+  "vertices": 1339,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 94,
+  "title": "I94",
+  "vertices": 1309,
+  "triangles": 2550,
+  "nonManifold": 0
+ },
+ {
+  "id": 95,
+  "title": "I95",
+  "vertices": 1337,
+  "triangles": 2550,
+  "nonManifold": 0
+ }
+]

@@ -1,0 +1,97 @@
+﻿ID;Предмет;Карточка;Модель;Вершины;Треугольники;Ошибки рёбер;Вырожденные грани
+0;Коготь зверя;dist/assets/s6_7.png;I0.glb;501;914;0;0
+1;Пучок перьев;dist/assets/s6_4.png;I1.glb;444;788;0;0
+2;Клык вожака;dist/assets/s6_5.png;I2.glb;501;914;0;0
+3;Чешуя ящера;dist/assets/s6_14.png;I3.glb;559;950;0;0
+4;Череп зверя;dist/assets/s6_10.png;I4.glb;498;920;0;0
+5;Крыло мотылька;dist/assets/s6_12.png;I5.glb;528;964;0;0
+6;Красный гриб;dist/assets/s7_0.png;I6.glb;558;928;0;0
+7;Лунный гриб;dist/assets/s7_1.png;I7.glb;486;804;0;0
+8;Лечебный лист;dist/assets/s7_2.png;I8.glb;479;774;0;0
+9;Морозный цветок;dist/assets/s7_3.png;I9.glb;392;632;0;0
+10;Сухой корень;dist/assets/s7_5.png;I10.glb;522;976;0;0
+11;Солнечный цвет;dist/assets/s7_6.png;I11.glb;510;776;0;0
+12;Уголь;dist/assets/s8_0.png;I12.glb;476;884;0;0
+13;Серебряная руда;dist/assets/s8_1.png;I13.glb;476;884;0;0
+14;Золотая руда;dist/assets/s8_2.png;I14.glb;476;884;0;0
+15;Аметист;dist/assets/s8_3.png;I15.glb;502;912;0;0
+16;Ледяной кристалл;dist/assets/s8_4.png;I16.glb;502;912;0;0
+17;Кристальная жеода;dist/assets/s8_5.png;I17.glb;495;902;0;0
+18;Железный меч;dist/assets/s9_0.png;I18.glb;513;962;0;0
+19;Кинжал;dist/assets/s9_1.png;I19.glb;512;964;0;0
+20;Топор;dist/assets/s9_2.png;I20.glb;518;984;0;0
+21;Копьё;dist/assets/s9_3.png;I21.glb;514;976;0;0
+22;Охотничий лук;dist/assets/s9_4.png;I22.glb;513;966;0;0
+23;Арбалет;dist/assets/s9_5.png;I23.glb;494;892;0;0
+24;Шлем;dist/assets/s9_6.png;I24.glb;544;984;0;0
+25;Красный щит;dist/assets/s9_7.png;I25.glb;557;990;0;0
+26;Латная перчатка;dist/assets/s9_8.png;I26.glb;523;978;0;0
+27;Сапоги;dist/assets/s9_9.png;I27.glb;546;996;0;0
+28;Кольчуга;dist/assets/s9_10.png;I28.glb;472;932;0;0
+29;Верёвка;dist/assets/s9_14.png;I29.glb;459;902;0;0
+30;Стейк рогача;dist/assets/ingredients/item5-0.png;I30.glb;490;916;0;0
+31;Рёбра зверя;dist/assets/ingredients/item5-1.png;I31.glb;534;988;0;0
+32;Пряное мясо;dist/assets/ingredients/item5-2.png;I32.glb;541;994;0;0
+33;Лапка грифона;dist/assets/ingredients/item5-3.png;I33.glb;568;992;0;0
+34;Крыло грифона;dist/assets/ingredients/item5-4.png;I34.glb;575;994;0;0
+35;Филе ящера;dist/assets/ingredients/item5-5.png;I35.glb;531;966;0;0
+36;Жир ящера;dist/assets/ingredients/item5-6.png;I36.glb;528;964;0;0
+37;Охотничьи колбаски;dist/assets/ingredients/item5-7.png;I37.glb;542;980;0;0
+38;Кусочки мяса;dist/assets/ingredients/item5-8.png;I38.glb;528;968;0;0
+39;Окорок зверя;dist/assets/ingredients/item5-9.png;I39.glb;463;870;0;0
+40;Рёбра вожака;dist/assets/ingredients/item5-10.png;I40.glb;516;944;0;0
+41;Хвост ящера;dist/assets/ingredients/item5-11.png;I41.glb;516;952;0;0
+42;Мешочек бобов;dist/assets/ingredients/item5-12.png;I42.glb;539;974;0;0
+43;Вяленое мясо;dist/assets/ingredients/item5-13.png;I43.glb;510;960;0;0
+44;Грудинка зверя;dist/assets/ingredients/item5-14.png;I44.glb;520;988;0;0
+45;Мозговая кость;dist/assets/ingredients/item5-15.png;I45.glb;539;994;0;0
+46;Сердце зверя;dist/assets/ingredients/item5-16.png;I46.glb;528;984;0;0
+47;Печень зверя;dist/assets/ingredients/item5-17.png;I47.glb;480;928;0;0
+48;Язык зверя;dist/assets/ingredients/item5-18.png;I48.glb;506;912;0;0
+49;Рога быка;dist/assets/ingredients/item6-0.png;I49.glb;528;964;0;0
+50;Клыки кабана;dist/assets/ingredients/item6-1.png;I50.glb;462;844;0;0
+51;Когти чудовища;dist/assets/ingredients/item6-2.png;I51.glb;522;940;0;0
+52;Пятнистая шкура;dist/assets/ingredients/item6-3.png;I52.glb;570;996;0;0
+53;Белый мех;dist/assets/ingredients/item6-4.png;I53.glb;540;992;0;0
+54;Кожа ящера;dist/assets/ingredients/item6-5.png;I54.glb;561;978;0;0
+55;Красная чешуя;dist/assets/ingredients/item6-6.png;I55.glb;559;950;0;0
+56;Пёстрые перья;dist/assets/ingredients/item6-7.png;I56.glb;554;984;0;0
+57;Лапа хищника;dist/assets/ingredients/item6-8.png;I57.glb;522;940;0;0
+58;Кости зверя;dist/assets/ingredients/item6-9.png;I58.glb;440;816;0;0
+59;Череп дракончика;dist/assets/ingredients/item6-10.png;I59.glb;534;984;0;0
+60;Спинные шипы;dist/assets/ingredients/item6-11.png;I60.glb;506;912;0;0
+61;Крыло летучей мыши;dist/assets/ingredients/item6-12.png;I61.glb;530;976;0;0
+62;Выделанная кожа;dist/assets/ingredients/item6-13.png;I62.glb;404;780;0;0
+63;Обломки костей;dist/assets/ingredients/item6-14.png;I63.glb;426;756;0;0
+64;Панцирь чудовища;dist/assets/ingredients/item6-15.png;I64.glb;500;940;0;0
+65;Золотые рога;dist/assets/ingredients/item6-16.png;I65.glb;516;960;0;0
+66;Голубая слизь;dist/assets/ingredients/item7-0.png;I66.glb;404;748;0;0
+67;Болотная слизь;dist/assets/ingredients/item7-1.png;I67.glb;373;698;0;0
+68;Ядовитая железа;dist/assets/ingredients/item7-2.png;I68.glb;369;686;0;0
+69;Глаза чудовища;dist/assets/ingredients/item7-3.png;I69.glb;536;980;0;0
+70;Магическое ядро;dist/assets/ingredients/item7-4.png;I70.glb;323;614;0;0
+71;Огненная печень;dist/assets/ingredients/item7-5.png;I71.glb;393;746;0;0
+72;Сердце чудовища;dist/assets/ingredients/item7-6.png;I72.glb;431;798;0;0
+73;Ядовитый клык;dist/assets/ingredients/item7-7.png;I73.glb;507;906;0;0
+74;Паучий шёлк;dist/assets/ingredients/item7-8.png;I74.glb;466;900;0;0
+75;Яйцо дракончика;dist/assets/ingredients/item7-9.png;I75.glb;529;930;0;0
+76;Кристальная кость;dist/assets/ingredients/item7-10.png;I76.glb;358;676;0;0
+77;Кровь чудовища;dist/assets/ingredients/item7-11.png;I77.glb;374;700;0;0
+78;Ледяные перья;dist/assets/ingredients/item7-12.png;I78.glb;554;984;0;0
+79;Ледяная железа;dist/assets/ingredients/item7-13.png;I79.glb;379;694;0;0
+80;Огненная плоть;dist/assets/ingredients/item7-14.png;I80.glb;448;856;0;0
+81;Теневой рог;dist/assets/ingredients/item7-15.png;I81.glb;491;894;0;0
+82;Синяя чешуя;dist/assets/ingredients/item7-16.png;I82.glb;559;950;0;0
+83;Золотой жир;dist/assets/ingredients/item7-17.png;I83.glb;390;720;0;0
+84;Луковица;original addition;I84.glb;1303;2550;0;0
+85;Морковь;original addition;I85.glb;1293;2550;0;0
+86;Соус;original addition;I86.glb;1293;2550;0;0
+87;Хлеб;original addition;I87.glb;1291;2550;0;0
+88;Монета;original addition;I88.glb;1307;2550;0;0
+89;Рунная плита;original addition;I89.glb;1323;2550;0;0
+90;Амулет;original addition;I90.glb;1327;2550;0;0
+91;Гримуар;original addition;I91.glb;1327;2550;0;0
+92;Сердце;original addition;I92.glb;1327;2550;0;0
+93;Портальный ключ;original addition;I93.glb;1339;2550;0;0
+94;Слизень;original addition;I94.glb;1309;2550;0;0
+95;Кабан;original addition;I95.glb;1337;2550;0;0

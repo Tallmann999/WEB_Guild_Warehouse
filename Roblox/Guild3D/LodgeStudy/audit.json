@@ -1,0 +1,52 @@
+{
+  "before": {
+    "file": "D:\\ROBLOX ProJect\\1 миллион чего то\\проект\\ильдя сортировки\\Guild3D\\LodgeStudy\\Lodge.glb",
+    "bytes": 7354964,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 25840,
+    "meshes": [
+      {
+        "index": 0,
+        "name": null,
+        "triangles": 25840,
+        "primitives": [
+          {
+            "triangles": 25840,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Walnut and slate",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 5471239
+      }
+    ]
+  }
+}
