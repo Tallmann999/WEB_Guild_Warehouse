@@ -1,0 +1,87 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Дом гильдии · Мастерская</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#253533;background:#f6f3eb;font:15px/1.48 "Segoe UI",sans-serif}button,input,textarea,select{font:inherit;color:inherit;padding:8px 12px;border:1px solid #d5d4cb;border-radius:7px;background:transparent}button,select{cursor:pointer}button:hover,select:hover{border-color:#b59351}button.active{background:#1e514e;color:white;border-color:#1e514e}button:disabled{opacity:.35}header{background:#123433;color:#fcf6e8;display:flex;align-items:center;padding:13px 2vw;gap:12px;flex-wrap:wrap}header button{border-color:#58736b}header strong{font:24px Georgia;color:#fed697}header svg{width:48px}#count{margin-left:auto;color:#ddd9c8;font-size:14px}#export{color:#172e2c;background:#f3cc89;border-color:#f3cc89}
+section{display:grid;grid-template-columns:282px 1fr;height:calc(100dvh - 70px)}aside{border-right:1px solid #d6d4ca;overflow:auto;padding:17px 14px;background:#eeeee6}aside input,aside select{width:100%;margin-bottom:8px;background:#faf9f5}aside button{display:block;width:100%;text-align:left;border:0;padding:7px 10px;font-size:14px}aside button:hover{background:#dce4da;color:#193936}small,.over{font-size:11px;letter-spacing:1.55px;font-weight:650;text-transform:uppercase;color:#69756b}aside small{display:block;margin:20px 10px 6px}aside i{float:right;font-style:normal}main{overflow:auto;padding:20px clamp(14px,3vw,60px) 55px}main>div,article{max-width:1450px;margin:auto}.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.push{margin-left:auto}h1,h2{font:normal clamp(26px,3vw,42px)/1.07 Georgia;margin:7px 0 14px}h2{font-size:25px;margin-top:27px}.mar{margin:14px 0}.over{color:#936534}.gold{color:#a67632}#viewer{margin:12px 0;border-radius:12px;background:#fff5e6;border:1px solid #e5dfd4;overflow:hidden;cursor:zoom-in;display:grid;place-items:center;min-height:130px}canvas{width:100%;height:auto;max-height:60dvh;object-fit:contain;display:block}#viewer.single canvas{max-height:49dvh;width:auto;max-width:100%}.sub{color:#61716a;font-size:14px}.line button{padding:7px 12px;font-size:14px}.card{padding:17px 19px;border:1px solid #dbdacf;border-radius:10px;background:#fffdf8}.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:16px}textarea{width:100%;resize:vertical;margin-top:10px;padding:8px;background:#fbfaf7;display:block}.note{font-size:13px;color:#72776a;margin-top:7px}p{margin:.65em 0;max-width:96ch}article{max-width:970px;line-height:1.65;overflow-wrap:anywhere}code{color:#685239;font-size:13px}.chip{display:inline-flex;gap:6px;align-items:center;font-size:13px;margin:6px 12px 4px 0}.dot{display:inline-block;width:17px;height:17px;border-radius:50%;border:1px solid #0002;vertical-align:middle}#votes button.active[data-v="2"]{background:#b0792c}#votes button.active[data-v="3"]{background:#a44c3f}dialog{border:none;background:#142726;color:white;max-width:100vw;max-height:100dvh;width:100vw;height:100dvh;margin:0;padding:12px}dialog canvas{max-height:calc(100dvh - 90px);width:100%;margin:auto}#zoom{overflow:auto;height:calc(100dvh - 75px);display:grid;align-items:center}#zoom.big{display:block}#zoom.big canvas{width:max(1550px,160vw);max-height:none}#menu{display:none}#stage{display:flex;gap:5px;flex-wrap:wrap}#stage button{padding:7px 12px}#next,#prev{font-size:18px;padding:4px 14px}a{color:#1e605a}
+@media(max-width:980px){section{grid-template-columns:225px 1fr}.grid{grid-template-columns:1fr}#count{display:none}#guide{margin-left:auto}header{gap:6px}header strong{font-size:20px}}
+@media(max-width:760px){#menu{display:inline-block}body{font-size:14px}section{display:block;height:auto}main{overflow:visible;padding:14px 12px 45px}aside{display:none;max-height:62dvh;border-bottom:1px solid #ccc}aside.open{display:block}header{padding:9px}header svg,header strong{display:none}header button{font-size:13px;padding:8px}#stage button,.line button{font-size:13px;padding:7px 9px}.line{gap:5px}#stage{width:100%}#viewer{min-height:0}#viewer.single canvas{max-height:40dvh}.card{padding:13px}#count{display:block;order:5;width:100%;font-size:12px}h1{font-size:29px}textarea{font-size:16px}}
+</style>
+<header><svg viewBox="0 0 64 48" fill="none" stroke="#f1bc64" stroke-width="2.5"><path d="M3 24Q32 -5 61 24Q32 53 3 24ZM32 0V10M32 38V48"/><path fill="#f1bc64" d="M32 16Q40 24 32 32Q24 24 32 16"/></svg><strong>Дом гильдии</strong><button id="menu">Каталог</button><span id="count"></span><button id="guide">ТЗ</button><button id="import">Импорт</button><button id="export">Экспорт</button><input id="upload" type="file" accept=".json" hidden></header>
+<section><aside><input type="search" id="search" placeholder="Поиск по деталям" aria-label="Поиск"><select id="filter" aria-label="Решение"><option>Все решения</option><option>Готово</option><option>Переделать</option><option>Удалить</option><option>Без решения</option><option>С заметкой</option></select><select id="byStage" aria-label="Этап"><option>Все этапы</option><option>I · Наследство</option><option>II · После ремонта</option><option>III · Гильдия</option></select><div id="list"></div></aside><main></main></section>
+<dialog><div class="line"><button id="less">←</button><button id="more">→</button><button id="bigger">Масштаб</button><button class="push" id="exit">Закрыть ×</button></div><div id="zoom"><canvas></canvas></div></dialog>
+<script>
+const D=/*DATA*/, $=s=>document.querySelector(s), cards=D.cards, key='guild.art.review.1',names=['','Готово','Переделать','Удалить'],mark=['','✓','↻','×'], roman=['','I','II','III'],stage=c=>[...c.stage].map(k=>roman[k]).join(' · ')
+let log={},cached='',img,cur,side=0,pool=cards,seq=0,persist=true
+try{log=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(log))}catch{persist=false}stats();if(!persist&&$('#note'))$('#note').textContent='Хранилище недоступно. Сохраните решения через экспорт.'}
+function stats(){$('#count').textContent='Отмечено '+cards.filter(c=>log[c.id]?.v).length+' из '+cards.length}
+function list(){
+ const q=$('#search').value.toLowerCase(),f=$('#filter').selectedIndex,s=$('#byStage').selectedIndex
+ pool=cards.filter(c=>(!s||c.stage.includes(s))&&(!f||(f===5?log[c.id]?.text:(log[c.id]?.v||0)===f%4))&&[c.title,c.tip,c.slot,c.group,c.id].join(' ').toLowerCase().includes(q))
+ let h='',last=''
+ for(let c of pool){
+ let g=c.group==='Дома'?stage(c)+' · '+D.stages[c.stage-1]:c.group
+ if(g!==last){last=g;h+='<small>'+g+'</small>'}
+ h+='<button data-id="'+c.id+'" class="'+(c===cur?'active':'')+'"><i>'+(mark[log[c.id]?.v]||'')+'</i>'+c.title+'</button>'
+ }
+ $('#list').innerHTML=h||'<p>Совпадений нет</p>'
+}
+function go(id){$('aside').classList.remove('open');if(location.hash==='#'+id)render();else location.hash=id}
+function step(n){if(!pool.length)return;let i=pool.indexOf(cur);go(pool[(i<0?(n>0?0:pool.length-1):i+n+pool.length)%pool.length].id)}
+$('#list').onclick=e=>{let b=e.target.closest('button');if(b)go(b.dataset.id)}
+for(let el of ['#filter','#byStage','#search'])$(el).oninput=list
+$('#menu').onclick=()=>$('aside').classList.toggle('open')
+$('#guide').onclick=()=>go('guide')
+function draw(canvas,rect){
+ if(!img||!img.complete||!img.naturalWidth||!canvas)return
+ let [x,y,w,h]=rect||[0,0,img.width,img.height]
+ canvas.width=Math.round(w);canvas.height=Math.round(h);canvas.getContext('2d').drawImage(img,x,y,w,h,0,0,canvas.width,canvas.height)
+}
+function paint(){
+ const rect=side>0?cur.cells[side-1]:side<0?null:cur.rect
+ draw($('#viewer canvas'),rect);draw($('#zoom canvas'),rect)
+ $('#viewer').classList.toggle('single',side>0&&cur.kind===12)
+ document.querySelectorAll('[data-side]').forEach(b=>b.classList.toggle('active',+b.dataset.side===side))
+ $('#zoom').scrollTo(0,0)
+}
+function rotate(n){if(cur?.cells){side=((Math.max(side,0)+n+5)%5);paint()}}
+$('#viewer')
+$('#less').onclick=()=>rotate(-1);$('#more').onclick=()=>rotate(1);$('#exit').onclick=()=>$('dialog').close()
+$('#bigger').onclick=()=>$('#zoom').classList.toggle('big')
+function mat(k,full=false){const [hex,title,r,m,t]=D.materials[k];return '<span class="chip"><i class="dot" style="background:#'+hex+'"></i>'+title+' · #'+hex+'</span>'+(full?'<div class="sub">Шероховатость '+r+' · Металличность '+m+'</div>'+t:'')}
+function book(){
+ let h=D.guide.split('\n').map(l=>l.startsWith('# ')?'<h1>'+l.slice(2)+'</h1>':l.startsWith('## ')?'<h2>'+l.slice(3)+'</h2>':l.startsWith('https:')?'<p><a href="'+l+'" target="_blank">'+l.split('/').pop()+'</a></p>':'<p>'+l+'</p>').join('')
+ $('main').innerHTML='<article><button onclick="go(last)">← В альбом</button>'+h+'<h2>Материалы</h2>'+D.samples+Object.keys(D.materials).map(k=>'<div class="card mar">'+mat(k,true)+'</div>').join('')+'</article>'
+}
+let last='h1-0'
+function render(){
+ let id=location.hash.slice(1);$('main').scrollTop=0;window.scrollTo(0,0);stats()
+ if(id==='guide'){book();return}
+ cur=cards.find(c=>c.id===id)||cards[0];last=cur.id;list();side=0
+ let c=cur,house=c.group==='Дома',n=cards.indexOf(c),v=log[c.id]||{},tabs=house?D.stages.map((s,i)=>'<button data-house="'+(i+1)+'" class="'+(c.stage==i+1?'active':'')+'">'+roman[i+1]+' · '+s+'</button>').join(''):'<button data-house="1">⌂ Дома</button>'
+ let views=c.kind===12?['Все четыре','1','2','3','4']:c.group==='Переходы'?['Все кадры','1','2','3','4']:c.pic>=50?['Весь лист','К окну','К двери','Влево','Вправо']:['Весь лист','Фасад','Сзади','Слева','Справа']
+ $('main').innerHTML='<div><div class="line"><div id="stage">'+tabs+'</div><span class="push sub">'+(n+1)+' / '+cards.length+'</span><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Далее">→</button></div><div class="over mar">'+c.group+' &nbsp; / &nbsp; '+stage(c)+' &nbsp; / &nbsp; '+c.tag+'</div><h1>'+c.title+'</h1>'+
+ (house?'<div class="line">'+cards.filter(t=>t.stage===c.stage&&t.group===c.group).map(t=>'<button data-nav="'+t.id+'" class="'+(c===t?'active':'')+'">'+t.title+'</button>').join('')+'</div>':'')+
+ '<div id="viewer" tabindex="0" role="button" aria-label="Увеличить"><canvas></canvas></div><div class="line">'+(c.cells?views.map((s,i)=>'<button data-side="'+i+'">'+s+'</button>').join(''):'')+(c.row!=null?'<button data-side="-1">Лист целиком</button>':'')+'<button class="push" id="full">Увеличить ⤢</button><button id="download">Скачать</button></div>'+
+ '<div class="grid"><div class="card"><small>'+(c.slot?'Сборка · '+c.id:'Ориентиры')+'</small>'+(c.slot?'<p><b>'+c.size+' studs</b> &nbsp; <code>'+c.slot+'</code></p>':'')+'<p>'+c.tip+'</p>'+(c.action?'<p>'+c.action+'</p><details><summary>Материалы и фактура</summary>'+c.m.map(k=>'<p>'+mat(k,true)+'</p>').join('')+'</details>':'')+'</div>'+
+ '<div class="card"><div class="line" id="votes">'+names.slice(1).map((s,i)=>'<button data-v="'+(i+1)+'">'+s+'</button>').join('')+'</div><textarea rows="3" placeholder="Что изменить и на каком ракурсе?" aria-label="Заметка"></textarea><div id="note" class="note">Повторное нажатие снимает отметку. Файлы остаются на месте. Решения хранятся в этом браузере.</div></div></div></div>'
+ const ticket=++seq
+ if(cached!==c.pic){cached=c.pic;img=new Image();img.src=D.pics[c.pic].src}
+ img.decode().then(()=>{if(ticket===seq&&location.hash!=='#guide')paint()})
+ $('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1)
+ for(let el of document.querySelectorAll('[data-house]'))el.onclick=()=>go('h'+el.dataset.house+'-'+(house?c.id.slice(-1):'0'))
+ for(let el of document.querySelectorAll('[data-nav]'))el.onclick=()=>go(el.dataset.nav)
+ for(let el of document.querySelectorAll('[data-side]'))el.onclick=()=>{side=+el.dataset.side;paint()}
+ function votes(){for(let b of document.querySelectorAll('[data-v]')){b.classList.toggle('active',v.v==b.dataset.v);b.onclick=()=>{v.v=v.v==b.dataset.v?0:+b.dataset.v;log[c.id]=v;save();votes();list()}}}
+ votes();$('textarea').value=v.text||'';$('textarea').oninput=e=>{v.text=e.target.value;log[c.id]=v;save();list()}
+ $('#viewer').onclick=$('#full').onclick=()=>{$('#zoom').classList.remove('big');$('dialog').showModal();paint()}
+ $('#viewer').onkeydown=e=>{if(e.key==='Enter')$('#full').click()}
+ $('#download').onclick=()=>$('#viewer canvas').toBlob(b=>download(b,c.id+'-'+side+'.png'))
+ let el=$('aside .active');if(el&&(!$('#search').value||pool.includes(c))){let a=$('aside');if(el.offsetTop<a.scrollTop+60||el.offsetTop>a.scrollTop+a.clientHeight-20)a.scrollTop=el.offsetTop-a.clientHeight/2}
+}
+function download(b,name){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('#export').onclick=()=>download(new Blob([JSON.stringify({version:1,items:cards.map(c=>({id:c.id,title:c.title,choice:names[log[c.id]?.v]||'',...log[c.id]}))},null,2)],{type:'application/json'}),'Guild-review.json')
+$('#import').onclick=()=>$('#upload').click()
+$('#upload').onchange=async e=>{try{let f=JSON.parse(await e.target.files[0].text());if(f.version!==1||!Array.isArray(f.items))throw Error();let next={...log};for(let a of f.items){if(cards.some(c=>c.id===a.id)&&(a.v||a.text))next[a.id]={v:[1,2,3].includes(a.v)?a.v:0,text:String(a.text||'')}}log=next;save();render()}catch{alert('Нужен файл Guild-review.json из этого альбома.')}e.target.value=''}
+window.onkeydown=e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||!['ArrowRight','ArrowLeft'].includes(e.key))return;let n=e.key==='ArrowRight'?1:-1;$('dialog').open?rotate(n):step(n)}
+window.onhashchange=render;list();render()
+</script></html>

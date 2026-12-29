@@ -1,0 +1,339 @@
+{
+  "before": {
+    "file": "D:\\ROBLOX ProJect\\1 миллион чего то\\проект\\ильдя сортировки\\Guild3D\\InteriorKit\\Interior-1.glb",
+    "bytes": 2990304,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 5214,
+    "meshes": [
+      {
+        "index": 3,
+        "name": "Bag",
+        "triangles": 468,
+        "primitives": [
+          {
+            "triangles": 468,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "name": "Wilted",
+        "triangles": 420,
+        "primitives": [
+          {
+            "triangles": 420,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "name": "Shards",
+        "triangles": 416,
+        "primitives": [
+          {
+            "triangles": 416,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "name": "Bell",
+        "triangles": 414,
+        "primitives": [
+          {
+            "triangles": 414,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "name": "Rubble",
+        "triangles": 388,
+        "primitives": [
+          {
+            "triangles": 388,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "name": "Mushroom",
+        "triangles": 288,
+        "primitives": [
+          {
+            "triangles": 288,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "name": "Lantern",
+        "triangles": 278,
+        "primitives": [
+          {
+            "triangles": 278,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "name": "Knife",
+        "triangles": 278,
+        "primitives": [
+          {
+            "triangles": 278,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "name": "Web",
+        "triangles": 276,
+        "primitives": [
+          {
+            "triangles": 276,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 0,
+        "name": "Counter1",
+        "triangles": 244,
+        "primitives": [
+          {
+            "triangles": 244,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "name": "Parcel",
+        "triangles": 244,
+        "primitives": [
+          {
+            "triangles": 244,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "name": "Bench1",
+        "triangles": 228,
+        "primitives": [
+          {
+            "triangles": 228,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "name": "Scroll",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "Shelf1",
+        "triangles": 164,
+        "primitives": [
+          {
+            "triangles": 164,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "name": "BrokenLibrary",
+        "triangles": 156,
+        "primitives": [
+          {
+            "triangles": 156,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "name": "Splinter",
+        "triangles": 116,
+        "primitives": [
+          {
+            "triangles": 116,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "name": "Ledger",
+        "triangles": 108,
+        "primitives": [
+          {
+            "triangles": 108,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "name": "FrayedRug",
+        "triangles": 100,
+        "primitives": [
+          {
+            "triangles": 100,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "name": "Sprig",
+        "triangles": 100,
+        "primitives": [
+          {
+            "triangles": 100,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "name": "Crystal",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "name": "Seal",
+        "triangles": 92,
+        "primitives": [
+          {
+            "triangles": 92,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "name": "Bin",
+        "triangles": 84,
+        "primitives": [
+          {
+            "triangles": 84,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "name": "Volumes",
+        "triangles": 36,
+        "primitives": [
+          {
+            "triangles": 36,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "name": "Handle",
+        "triangles": 28,
+        "primitives": [
+          {
+            "triangles": 28,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Guild",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 2710590
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 17852
+      }
+    ]
+  }
+}

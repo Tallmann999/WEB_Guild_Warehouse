@@ -1,0 +1,422 @@
+[
+  {
+    "path": "Items/Counter1.glb",
+    "peak": 244,
+    "count": 244,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Counter2.glb",
+    "peak": 268,
+    "count": 268,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Counter3.glb",
+    "peak": 232,
+    "count": 232,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/EyePanel.glb",
+    "peak": 76,
+    "count": 76,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Bench1.glb",
+    "peak": 228,
+    "count": 228,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Bench2.glb",
+    "peak": 204,
+    "count": 204,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Felt.glb",
+    "peak": 28,
+    "count": 28,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Shelf1.glb",
+    "peak": 164,
+    "count": 164,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Shelf2.glb",
+    "peak": 120,
+    "count": 120,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Bin.glb",
+    "peak": 84,
+    "count": 84,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Handle.glb",
+    "peak": 28,
+    "count": 28,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Ledger.glb",
+    "peak": 108,
+    "count": 108,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Bell.glb",
+    "peak": 414,
+    "count": 414,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Bag.glb",
+    "peak": 468,
+    "count": 468,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Parcel.glb",
+    "peak": 244,
+    "count": 244,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Seal.glb",
+    "peak": 92,
+    "count": 92,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Scroll.glb",
+    "peak": 192,
+    "count": 192,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Sprig.glb",
+    "peak": 100,
+    "count": 100,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Knife.glb",
+    "peak": 278,
+    "count": 278,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Mushroom.glb",
+    "peak": 288,
+    "count": 288,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Crystal.glb",
+    "peak": 96,
+    "count": 96,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/BrokenLibrary.glb",
+    "peak": 156,
+    "count": 156,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Library.glb",
+    "peak": 252,
+    "count": 252,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Volumes.glb",
+    "peak": 36,
+    "count": 36,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Chair.glb",
+    "peak": 228,
+    "count": 228,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Pillow.glb",
+    "peak": 156,
+    "count": 156,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/TeaTable.glb",
+    "peak": 412,
+    "count": 412,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Clock.glb",
+    "peak": 252,
+    "count": 252,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Cage.glb",
+    "peak": 430,
+    "count": 430,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Orrery.glb",
+    "peak": 440,
+    "count": 440,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/FrayedRug.glb",
+    "peak": 100,
+    "count": 100,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Runner.glb",
+    "peak": 28,
+    "count": 28,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/LoungeRug.glb",
+    "peak": 28,
+    "count": 28,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Lantern.glb",
+    "peak": 278,
+    "count": 278,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Banner.glb",
+    "peak": 148,
+    "count": 148,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Wilted.glb",
+    "peak": 420,
+    "count": 420,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Palm.glb",
+    "peak": 316,
+    "count": 316,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Ivy.glb",
+    "peak": 262,
+    "count": 262,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Shards.glb",
+    "peak": 416,
+    "count": 416,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/GreenVial.glb",
+    "peak": 312,
+    "count": 312,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/AmberVial.glb",
+    "peak": 312,
+    "count": 312,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Web.glb",
+    "peak": 276,
+    "count": 276,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Rubble.glb",
+    "peak": 388,
+    "count": 388,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Splinter.glb",
+    "peak": 116,
+    "count": 116,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Crate.glb",
+    "peak": 156,
+    "count": 156,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Canary.glb",
+    "peak": 398,
+    "count": 398,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Candle.glb",
+    "peak": 446,
+    "count": 446,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Corner.glb",
+    "peak": 24,
+    "count": 24,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Chandelier.glb",
+    "peak": 426,
+    "count": 426,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Window1.glb",
+    "peak": 318,
+    "count": 318,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Window2.glb",
+    "peak": 252,
+    "count": 252,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Pillar.glb",
+    "peak": 36,
+    "count": 36,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Wall1.glb",
+    "peak": 48,
+    "count": 48,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Wall2.glb",
+    "peak": 48,
+    "count": 48,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Tile.glb",
+    "peak": 108,
+    "count": 108,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Ceiling1.glb",
+    "peak": 108,
+    "count": 108,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Items/Ceiling2.glb",
+    "peak": 108,
+    "count": 108,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Interior-1.glb",
+    "peak": 468,
+    "count": 9372,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Interior-2.glb",
+    "peak": 468,
+    "count": 5972,
+    "geo": 0,
+    "uv": 0
+  },
+  {
+    "path": "Interior-3.glb",
+    "peak": 468,
+    "count": 11950,
+    "geo": 0,
+    "uv": 0
+  }
+]

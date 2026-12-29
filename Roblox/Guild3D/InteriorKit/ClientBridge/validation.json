@@ -1,0 +1,50 @@
+[
+  {
+    "file": "Interior-1.glb",
+    "nodes": 38,
+    "triangles": 6306,
+    "bytes": 2917472,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "file": "Shop-1.glb",
+    "nodes": 121,
+    "triangles": 14480,
+    "bytes": 7565080,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "file": "Interior-2.glb",
+    "nodes": 26,
+    "triangles": 2906,
+    "bytes": 2103752,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "file": "Shop-2.glb",
+    "nodes": 109,
+    "triangles": 10905,
+    "bytes": 6625080,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "file": "Interior-3.glb",
+    "nodes": 54,
+    "triangles": 8884,
+    "bytes": 3883796,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "file": "Shop-3.glb",
+    "nodes": 66,
+    "triangles": 31248,
+    "bytes": 11222296,
+    "errors": 0,
+    "warnings": 0
+  }
+]

@@ -1,0 +1,46 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Гильдия трофеев · План лавки</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d2222;color:#fff4db;font:15px system-ui;display:flex;flex-direction:column;height:100dvh}header,nav,footer{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:9px}header{background:#16322f;border-bottom:1px solid #45635e}h1{font:23px Georgia;margin:2px 20px 2px 4px;color:#edca85}button,select{color:inherit;background:#183c38;font:inherit;border:1px solid #51736a;border-radius:8px;padding:8px 13px;cursor:pointer}button.active,#save{background:#f0ca82;color:#152924;border-color:#fccb7e}div{flex:1;min-height:0;display:grid;place-items:center;overflow:hidden}canvas{touch-action:none;cursor:crosshair;display:block}footer{font-size:13px;color:#c5d6cd;padding:8px}#colors{display:flex;gap:5px}.dot{background:var(--c);padding:0;width:30px;height:30px;border-radius:50%;border:3px solid #0d2222}.dot.pick{outline:2px solid #edca85}button:disabled{opacity:.5}#phase[hidden]{display:none}@media(max-width:750px){body{font-size:12px}h1{font-size:18px}button,select{padding:7px}footer{font-size:11px}}
+</style>
+<header><h1>План лавки</h1><select id="scene" aria-label="Ракурс"><option>Вид сверху</option><option>Общий вид</option><option>Прилавок</option><option>Сортировка и упаковка</option><option>Хранение</option><option>Книжный уголок</option><option>Разрушенная · Сверху</option><option>Разрушенная · От входа</option><option>Высокий стеллаж · Сверху</option><option>Высокий стеллаж · От входа</option><option>Угол 90° · Сверху</option><option>Угол 90° · От входа</option></select><select id="phase" aria-label="Состояние" hidden><option>1 · Наследство</option><option>2 · После уборки</option><option>3 · Гильдия</option></select><button id="save">Скачать PNG</button></header>
+<nav><span id="colors"></span><button class="active" id="pen">Карандаш</button><button id="arrow">Стрелка</button><button id="undo">Отменить</button><button id="redo">Вернуть</button></nav>
+<div><canvas></canvas></div><footer id="info"></footer>
+<script>
+const sources=IMAGES, $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d'),scene=$('#scene'),phase=$('#phase')
+let ink='#ff493f',tool='pen',img,key,path,strokes=[],redo=[],idx=0,row=0
+for(let [color,name] of [['#ff493f','Красный'],['#31eeed','Бирюзовый'],['#fff23d','Жёлтый'],['#ffffff','Белый'],['#121819','Чёрный']]){
+ let b=document.createElement('button');b.style.setProperty('--c',color);b.className='dot'+(ink===color?' pick':'');b.title=name;b.onclick=()=>{$('.pick').classList.remove('pick');ink=color;b.classList.add('pick')};$('#colors').append(b)
+}
+function resize(){let p=c.parentElement,k=Math.min(p.clientWidth/c.width,p.clientHeight/c.height);c.style.width=k*c.width+'px';c.style.height=k*c.height+'px'}
+new ResizeObserver(resize).observe(c.parentElement)
+function draw(){
+ if(!img?.naturalWidth)return
+ ctx.drawImage(img,0,row*c.height,c.width,c.height,0,0,c.width,c.height)
+ for(let s of strokes){
+ let pts=s.pts,a=pts[0],b=pts.at(-1),t=Math.atan2(b[1]-a[1],b[0]-a[0])
+ ctx.lineCap=ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(...a)
+ if(s.tool==='arrow'){ctx.lineTo(...b);for(let z of [-.47,.47]){ctx.moveTo(...b);ctx.lineTo(b[0]-23*Math.cos(t+z),b[1]-23*Math.sin(t+z))}}
+ else for(let v of pts)ctx.lineTo(...v)
+ ctx.lineWidth=8;ctx.strokeStyle='#131c2188';ctx.stroke();ctx.lineWidth=5;ctx.strokeStyle=s.ink;ctx.stroke()
+ }
+ $('#undo').disabled=!strokes.length;$('#redo').disabled=!redo.length
+}
+function persist(){try{localStorage.setItem(key,JSON.stringify(strokes))}catch{}draw()}
+function load(){
+ idx=scene.selectedIndex;const strip=idx>0&&idx<6;row=strip?phase.selectedIndex:0;phase.hidden=!strip;path=null;key='shop-plan-v1-'+idx+'-'+row;redo=[];strokes=[]
+ try{strokes=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
+ img=new Image();img.onload=()=>{c.width=img.width;c.height=img.height/(strip?3:1);resize();draw()};img.src=sources[idx]
+ $('#info').textContent=idx>=6?'Дедова лавка до уборки · Нарисуйте правки и сохраните PNG.':idx?'Эскиз для сравнения отделки. Расстановку уточняем на виде сверху.':'Вход снизу. Нарисуйте правки мышью или пальцем и сохраните PNG.'
+}
+scene.onchange=phase.onchange=load
+function follow(){scene.selectedIndex=location.hash==='#corner-entry'?11:location.hash==='#corner-top'?10:location.hash==='#tall-entry'?9:location.hash==='#tall-top'?8:location.hash==='#entry'?7:location.hash==='#ruins'?6:0;load()}
+window.onhashchange=follow;follow()
+for(let id of ['arrow','pen'])$('#'+id).onclick=()=>{$('.active').classList.remove('active');$('#'+id).classList.add('active');tool=id}
+function point(e){let r=c.getBoundingClientRect();return [Math.round((e.clientX-r.left)*c.width/r.width),Math.round((e.clientY-r.top)*c.height/r.height)]}
+c.onpointerdown=e=>{if(path||e.button!==0)return;c.setPointerCapture(e.pointerId);path={ink,tool,pts:[point(e)],id:e.pointerId};strokes.push(path);redo=[];draw()}
+c.onpointermove=e=>{if(path?.id===e.pointerId){path.pts.push(point(e));draw()}}
+c.onlostpointercapture=e=>{if(path?.id===e.pointerId){path=null;persist()}}
+$('#undo').onclick=()=>{if(strokes.length)redo.push(strokes.pop());persist()}
+$('#redo').onclick=()=>{if(redo.length)strokes.push(redo.pop());persist()}
+$('#save').onclick=()=>{let a=document.createElement('a');a.download=key+'.png';a.href=c.toDataURL();a.click()}
+</script></html>

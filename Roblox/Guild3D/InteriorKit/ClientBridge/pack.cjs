@@ -1,0 +1,9 @@
+const fs=require('fs'),text=f=>fs.readFileSync(f,'utf8'),read=f=>text('../../ModularHouse/'+f)
+let show=read('show.js')
+let setup=show.slice(0,show.indexOf('if(i===2&&!interior)'))+'piece(a.name||"part"+n,g,p,a.extras||{},M)\n }\n'+show.slice(show.indexOf(' for(let q of a.children'),show.indexOf('function setIndex('))
+setup=setup.replace('if(interior&&i===2)group.position.y=.8/13;','').replace('Uint8Array.from(atob(s),x=>x.charCodeAt(0))','Uint8Array.fromBase64?Uint8Array.fromBase64(s):Uint8Array.from(atob(s),x=>x.charCodeAt(0))')
+const transition=show.slice(show.indexOf('function transition('),show.indexOf('function update()'))
+let template=read('template.html').replace('Лавка гильдии · Три дома','Три этапа · Сборка для игры').replace('Лавка гильдии','Гильдия трофеев').replace(/<button id="wire">.*?<button id="save">↓ GLB/,'<button id="save">Скачать дом GLB').replace(/<select aria-label="Изолировать модуль".*?<\/section>/,'<button id="desk">Сортировка</button><button id="counter">Прилавок</button></section>').replace('max="10.8"','max="15"').replace('Вращение мышью · Колесо для приближения','15 с · Перетащите ползунок для просмотра')
+const js='const core=URL.createObjectURL(new Blob(['+JSON.stringify(text('../../vendor/three.core.min.js'))+'],{type:"text/javascript"}));const mod='+JSON.stringify(text('../../vendor/three.module.min.js'))+';const T=await import(URL.createObjectURL(new Blob([mod.replaceAll("./three.core.min.js",core)],{type:"text/javascript"})));'
+const docs=require('./validation.json').filter(a=>a.file.startsWith('Shop')).map(a=>({...a,bin:fs.readFileSync(a.file).toString('base64')}))
+fs.writeFileSync('Ремонт.html',template.replace('/*CODE*/',()=>js+'\nconst docs='+JSON.stringify(docs)+'\n'+setup+transition+text('client.js')).replace('/*LICENSE*/',()=>text('../../vendor/LICENSE')))
