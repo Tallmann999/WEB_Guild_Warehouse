@@ -1,0 +1,52 @@
+{
+  "id": 83,
+  "title": "Золотой жир",
+  "bytes": 2482288,
+  "triangles": 1000,
+  "vertices": 945,
+  "charts": 71,
+  "coverage": 49.4,
+  "overlap": 0,
+  "parts": [
+    [
+      "Twist",
+      388
+    ],
+    [
+      "Collar",
+      100
+    ],
+    [
+      "tip",
+      30
+    ],
+    [
+      "tip",
+      30
+    ],
+    [
+      "tip",
+      30
+    ],
+    [
+      "tip",
+      30
+    ],
+    [
+      "tip",
+      30
+    ],
+    [
+      "Gold",
+      180
+    ],
+    [
+      "Gold_small",
+      110
+    ],
+    [
+      "Gold_back",
+      72
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 72,
+  "title": "Сердце чудовища",
+  "bytes": 2252164,
+  "triangles": 1000,
+  "vertices": 967,
+  "charts": 83,
+  "coverage": 55.5,
+  "overlap": 0,
+  "parts": [
+    [
+      "Muscle",
+      310
+    ],
+    [
+      "Vessel_0",
+      98
+    ],
+    [
+      "Vessel_1",
+      98
+    ],
+    [
+      "Vessel_2",
+      98
+    ],
+    [
+      "Vessel_3",
+      98
+    ],
+    [
+      "Vessel_4",
+      98
+    ],
+    [
+      "Vessel_5",
+      100
+    ],
+    [
+      "Branch_L",
+      50
+    ],
+    [
+      "Branch_R",
+      50
+    ]
+  ]
+}

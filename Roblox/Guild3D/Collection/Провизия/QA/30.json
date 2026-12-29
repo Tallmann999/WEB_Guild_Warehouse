@@ -1,0 +1,16 @@
+{
+  "id": 30,
+  "title": "Стейк рогача",
+  "bytes": 1666108,
+  "triangles": 1000,
+  "vertices": 628,
+  "charts": 6,
+  "coverage": 65.5,
+  "overlap": 0,
+  "parts": [
+    [
+      "Steak",
+      1000
+    ]
+  ]
+}

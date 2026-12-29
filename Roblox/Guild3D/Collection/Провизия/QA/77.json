@@ -1,0 +1,44 @@
+{
+  "id": 77,
+  "title": "Кровь чудовища",
+  "bytes": 2220764,
+  "triangles": 1000,
+  "vertices": 818,
+  "charts": 40,
+  "coverage": 56.8,
+  "overlap": 0,
+  "parts": [
+    [
+      "Bottle",
+      384
+    ],
+    [
+      "Cork",
+      120
+    ],
+    [
+      "binding",
+      112
+    ],
+    [
+      "binding",
+      112
+    ],
+    [
+      "Knot",
+      60
+    ],
+    [
+      "Fang",
+      112
+    ],
+    [
+      "Tassel_0",
+      50
+    ],
+    [
+      "Tassel_1",
+      50
+    ]
+  ]
+}

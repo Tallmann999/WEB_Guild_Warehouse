@@ -1,0 +1,32 @@
+{
+  "id": 71,
+  "title": "Огненная печень",
+  "bytes": 2222416,
+  "triangles": 1000,
+  "vertices": 771,
+  "charts": 28,
+  "coverage": 64.2,
+  "overlap": 0,
+  "parts": [
+    [
+      "Liver",
+      614
+    ],
+    [
+      "Left_lobe",
+      170
+    ],
+    [
+      "Ember_0",
+      72
+    ],
+    [
+      "Ember_1",
+      72
+    ],
+    [
+      "Ember_2",
+      72
+    ]
+  ]
+}
