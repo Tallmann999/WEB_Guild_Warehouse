@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лица гильдии · 3D</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#19393a;font:16px 'Segoe UI',sans-serif;--gold:#ffce7e;--ink:#112f32;--paper:#f5ecd9}
+body{margin:0;display:grid;grid-template-columns:clamp(245px,23vw,370px) 1fr;height:100dvh;background:var(--paper)}
+aside{background:var(--ink);color:var(--paper);overflow:auto;padding:28px 16px 18px;scrollbar-color:#466565 transparent;scrollbar-width:thin}
+header{margin:0 12px 25px;font:bold 24px Georgia;display:flex;align-items:center;gap:12px}
+h2{font-size:11px;text-transform:uppercase;letter-spacing:1.75px;color:var(--gold);margin:22px 12px 7px}
+button,select{cursor:pointer;background:transparent;font:inherit;color:inherit;border:0;border-radius:5px}
+button:hover,select:hover{background:#bd924c25}
+aside button{text-align:left;display:flex;gap:12px;padding:8px 12px;width:100%;align-items:center;font-size:15px}
+aside button b{font:12px Consolas;color:#99b2aa}
+aside button[aria-current=true]{background:#285656;color:#ffdea1}
+aside button[aria-current=true] b{color:#ffcf77}
+main{min-width:0;position:relative;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#fffdf4,#efe0c2)}
+.top,.tools{margin:0 5%;display:flex;align-items:center;gap:24px;padding:23px 0}
+.top{border-bottom:1px solid #caaf7e;justify-content:space-between}
+.small{font-weight:bold;font-size:12px;letter-spacing:1.7px;color:#946134;text-transform:uppercase}
+h1{font: bold clamp(32px,3.8vw,60px) Georgia;margin:4px 0 2px}
+#role{font:normal 19px Georgia}
+#count{font-variant-numeric:tabular-nums;font-weight:bold}
+.arrow{border:1px solid #ab946e;border-radius:50%;width:43px;height:43px;font-size:21px}
+.tools{border-top:1px solid #caaf7e;justify-content:center;flex-wrap:wrap;gap:7px}
+.tools button,select{padding:10px 16px;background:#fffcf67a;border:1px solid #ae936a80;font-weight:600;font-size:14px}
+.tools button:hover,.tools button[aria-pressed=true]{color:white;background:#225054}
+#paper{position:relative;width:100%;height:100%;min-height:0}
+canvas{touch-action:none;width:100%;height:100%;cursor:grab;position:relative}
+canvas:active{cursor:grabbing}
+#shade{position:absolute;bottom:3%;left:29%;width:42%;height:9%;background:radial-gradient(ellipse,#61472c49,transparent 71%)}
+#specs{position:absolute;bottom:14px;left:5%;font-size:14px;line-height:1.6;color:#535d4d;pointer-events:none}
+#tip{position:absolute;right:5%;bottom:16px;text-align:right;max-width:22%;font-size:13px;color:#796042;pointer-events:none}
+nav{display:flex;align-items:center;gap:13px}
+select,#error{display:none}
+#error{background:var(--paper);position:absolute;inset:30px;text-align:center;padding:35px}
+@media(max-width:850px){body{display:block}main{height:100dvh}aside,#tip{display:none}select{display:block;max-width:86vw}.tools,.top{padding:12px 0}.tools{gap:4px}.tools button,select{padding:8px 9px;font-size:13px}#specs{font-size:11px;bottom:3px}.small{font-size:10px}nav{gap:6px}.arrow{width:34px;height:34px}#role{font-size:15px}}
+</style></head>
+<body><aside><header><svg width="40" height="40" viewBox="-20 -20 40 40"><path d="M-19 0Q0 -17 19 0Q0 17 -19 0M0 11V17 M0 -11V-17" stroke="#f4bd6a" stroke-width="2" fill="none"/><ellipse rx="3" ry="7" fill="#f4bd6a"/></svg>Лица гильдии</header><div id="list"></div></aside>
+<main><div class="top"><div><div id="group" class="small"></div><h1 id="name"></h1><div id="role"></div></div><nav><button id="prev" class="arrow" aria-label="Предыдущий">←</button><span id="count"></span><button id="next" class="arrow" aria-label="Следующий">→</button></nav></div>
+<div id="paper"><div id="shade"></div><canvas id="view"></canvas><div id="specs"></div><div id="tip">Потяните для поворота · Колёсико меняет масштаб</div><div id="error">Для просмотра нужен WebGL 2. Все ракурсы доступны в каталоге GuildCast.pdf.</div></div>
+<div class="tools"><select id="mobile" aria-label="Список персонажей"></select><button id="front">Спереди</button><button id="rear">Со спины</button><button id="closeup">Портрет</button><button id="turn">Вращать</button><button id="reset">Сбросить</button></div></main>
+<script>
+const people=__DATA__, $=id=>document.getElementById(id)
+const idx=i=>i<8?0:i<10?1:2, group=['Авантюристы','Помощники','Получатели посылок']
+const cn=$('view'),gl=cn.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true})
+if(!gl){$('error').style.display='block';throw Error('WebGL 2')}
+const prog=gl.createProgram()
+function shader(type,src){
+const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh)
+if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh))
+gl.attachShader(prog,sh)}
+shader(gl.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 pos;
+layout(location=1) in vec3 normal;
+layout(location=2) in vec2 uv;
+uniform vec4 ctrl;
+uniform float aspect;
+out vec3 N;
+out vec2 st;
+vec3 camera(vec3 a){
+float c=cos(ctrl.x),s=sin(ctrl.x),t=cos(ctrl.y),d=sin(ctrl.y);
+vec2 p=mat2(c,s,-s,c)*a.xy;
+return vec3(p.x,t*a.z+d*p.y,t*p.y-d*a.z);}
+void main(){
+vec3 p=camera(pos-vec3(0.,0.,ctrl.z));
+gl_Position=vec4(p.x*ctrl.w/aspect,p.y*ctrl.w,p.z*.12,1.);
+N=camera(normal);st=uv;}`)
+shader(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;
+in vec3 N;in vec2 st;
+uniform sampler2D col;
+out vec4 color;
+void main(){
+vec3 n=normalize(N);
+vec3 tex=texture(col,st).rgb;
+float a=max(dot(n,normalize(vec3(-.6,.83,-.63))),0.);
+float b=max(dot(n,normalize(vec3(.8,.33,.32))),0.);
+vec3 lit=vec3(.76,.777,.8)+a*vec3(.39,.347,.267)+b*vec3(.33,.31,.31);
+float rim=pow(1.-abs(n.z),4.);
+color=vec4(tex*lit+rim*.067*vec3(1.,.79,.52),1.);
+}`)
+gl.linkProgram(prog)
+if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error('link')
+gl.useProgram(prog);gl.enable(gl.DEPTH_TEST)
+const vertex=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vertex)
+for(const [attr,len,off] of [[0,3,0],[1,3,12],[2,2,24]]){gl.enableVertexAttribArray(attr);gl.vertexAttribPointer(attr,len,gl.FLOAT,false,32,off)}
+const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex)
+gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true)
+gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
+let yaw=-.235,pitch=.135,z=1,spin=false,target=0,active=-1,ticket=0,verts=0
+const ctrl=gl.getUniformLocation(prog,'ctrl'),asp=gl.getUniformLocation(prog,'aspect')
+function draw(){
+ if(!verts)return
+ const ratio=cn.width/cn.height
+ const factor=Math.min(1,ratio*1.50)
+ gl.viewport(0,0,cn.width,cn.height)
+ gl.uniform4f(ctrl,yaw,pitch,target,z*factor*1.76/Math.max(people[active].h,5.6))
+ gl.uniform1f(asp,ratio)
+ gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ gl.drawArrays(gl.TRIANGLES,0,verts)
+ $('shade').style.opacity=z>1.17||pitch>.55||pitch<-.23?'0':'1'
+}
+function resize(){const s=Math.min(devicePixelRatio,2);cn.width=cn.clientWidth*s;cn.height=cn.clientHeight*s;draw()}
+new ResizeObserver(resize).observe($('paper'))
+
+const btns=people.map((p,i)=>{
+ if([0,8,10].includes(i)){const h=document.createElement('h2');h.textContent=group[idx(i)];$('list').appendChild(h)}
+ const b=document.createElement('button');b.innerHTML='<b>'+p.id.slice(0,3)+'</b>'+p.name;b.onclick=()=>load(i)
+ $('list').appendChild(b)
+ $('mobile').appendChild(new Option(p.id.slice(0,3)+'   '+p.name,i))
+ return b
+})
+function toggle(auto){spin=auto;$('turn').setAttribute('aria-pressed',String(auto))}
+function reset(y=-.235){yaw=y;pitch=.135;target=people[active].h*.485;z=1;toggle(false);draw()}
+async function load(i){
+ const serial=++ticket
+ active=(i+people.length)%people.length
+ const p=people[active]
+ $('mobile').value=active
+ btns.forEach((b,j)=>b.setAttribute('aria-current',String(j===active)))
+ btns[active].scrollIntoView({block:'nearest'})
+ $('name').textContent=p.name;$('role').textContent=p.role;$('group').textContent=group[idx(active)]+'   /   '+p.id.slice(0,3)
+ $('count').textContent=(active+1)+' / 18'
+ $('specs').innerHTML=p.id+'.fbx<br>'+p.tris.toLocaleString('ru')+' треуг. · '+p.h.toFixed(2).replace('.',',')+' ед.'
+ verts=0;reset()
+ const bytes=Uint8Array.from(atob(p.data),ch=>ch.charCodeAt(0))
+ const src=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate'))
+ const img=new Image()
+ img.src='data:image/png;base64,'+p.image
+ const [buffer]=await Promise.all([new Response(src).arrayBuffer(),img.decode()])
+ if(ticket!==serial)return
+ const packed=new Int16Array(buffer),arr=new Float32Array(packed.length)
+ for(let j=0;j<arr.length;j++)arr[j]=packed[j]/(j%8<3?4096:32766)
+ gl.bufferData(gl.ARRAY_BUFFER,arr,gl.STATIC_DRAW)
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img)
+ gl.generateMipmap(gl.TEXTURE_2D);verts=arr.length/8
+ draw()
+}
+$('next').onclick=()=>load(active+1);$('prev').onclick=()=>load(active-1)
+$('mobile').onchange=e=>load(Number(e.target.value))
+$('turn').onclick=()=>toggle(!spin)
+$('front').onclick=()=>reset(0);$('rear').onclick=()=>reset(Math.PI-.24)
+$('reset').onclick=()=>reset()
+$('closeup').onclick=()=>{reset(0);z=1.84;pitch=.044;target=people[active].eye-.02;draw()}
+document.onkeydown=e=>{
+ if(e.target.tagName==='SELECT')return
+ if(e.key==='ArrowRight')load(active+1);if(e.key==='ArrowLeft')load(active-1)
+}
+cn.onpointerdown=e=>{toggle(false);cn.setPointerCapture(e.pointerId)}
+cn.onpointermove=e=>{if(cn.hasPointerCapture(e.pointerId)){
+ yaw-=e.movementX*.01;pitch=Math.max(-1.5,Math.min(1.5,pitch+e.movementY*.01));draw()}}
+cn.onwheel=e=>{e.preventDefault();z=Math.max(.56,Math.min(2.6,z*Math.exp(-.001*e.deltaY)));draw()}
+function tick(t){if(spin){yaw+=.012;draw()}requestAnimationFrame(tick)}
+resize();load(Math.max(0,people.findIndex(p=>p.id===location.hash.slice(1))));tick(0)
+</script></body></html>

@@ -1,0 +1,1028 @@
+{
+  "A01_Finn": {
+    "bytes": 515500,
+    "tris": 10488,
+    "dimensions": [
+      3.55438,
+      2.42213,
+      5.85689
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.316,
+        384,
+        6e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.531,
+        288,
+        5e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.712,
+        320,
+        4e-07
+      ],
+      "Head": [
+        26,
+        1810,
+        1.0,
+        1810,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "A02_Thorn": {
+    "bytes": 611084,
+    "tris": 12100,
+    "dimensions": [
+      3.98999,
+      2.35474,
+      5.89848
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        512,
+        2.359,
+        512,
+        7e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.558,
+        288,
+        9e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.732,
+        320,
+        5e-07
+      ],
+      "Head": [
+        26,
+        1810,
+        0.799,
+        1810,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "A03_Eira": {
+    "bytes": 549836,
+    "tris": 10916,
+    "dimensions": [
+      3.39117,
+      2.25748,
+      5.70654
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.313,
+        384,
+        8e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.531,
+        288,
+        6e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.712,
+        320,
+        3e-07
+      ],
+      "Head": [
+        26,
+        1970,
+        0.798,
+        1970,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "A04_Nox": {
+    "bytes": 520652,
+    "tris": 10680,
+    "dimensions": [
+      3.63098,
+      2.38553,
+      6.59344
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.337,
+        384,
+        8e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.543,
+        288,
+        8e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.725,
+        320,
+        3e-07
+      ],
+      "Head": [
+        26,
+        1928,
+        1.235,
+        1928,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "A05_Pip": {
+    "bytes": 539884,
+    "tris": 11478,
+    "dimensions": [
+      3.62692,
+      2.34148,
+      5.3449
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.245,
+        384,
+        7e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.487,
+        288,
+        7e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.665,
+        320,
+        3e-07
+      ],
+      "Head": [
+        26,
+        2319,
+        0.704,
+        2319,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "A06_Mara": {
+    "bytes": 541852,
+    "tris": 11410,
+    "dimensions": [
+      3.51811,
+      2.52238,
+      5.83445
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        512,
+        2.315,
+        512,
+        8e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.531,
+        288,
+        1e-06
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.712,
+        320,
+        4e-07
+      ],
+      "Head": [
+        26,
+        2019,
+        1.091,
+        2019,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "A07_Ulf": {
+    "bytes": 643708,
+    "tris": 13850,
+    "dimensions": [
+      4.31374,
+      2.34148,
+      5.98166
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        512,
+        2.376,
+        512,
+        1e-06
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.571,
+        288,
+        7e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        384,
+        1.739,
+        384,
+        3e-07
+      ],
+      "Head": [
+        26,
+        2855,
+        0.884,
+        2856,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "A08_Sol": {
+    "bytes": 558012,
+    "tris": 11402,
+    "dimensions": [
+      3.51811,
+      2.31398,
+      5.73218
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.282,
+        384,
+        1e-06
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.512,
+        288,
+        7e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.692,
+        320,
+        4e-07
+      ],
+      "Head": [
+        26,
+        2103,
+        1.031,
+        2103,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "H01_Borin": {
+    "bytes": 484092,
+    "tris": 10024,
+    "dimensions": [
+      4.02588,
+      1.73842,
+      5.01168
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        260,
+        2.002,
+        260,
+        1.1e-06
+      ],
+      "LeftLowerArm": [
+        80,
+        164,
+        1.347,
+        164,
+        5e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.502,
+        320,
+        2e-07
+      ],
+      "Head": [
+        26,
+        2611,
+        0.764,
+        2612,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "H02_Grik": {
+    "bytes": 426396,
+    "tris": 8128,
+    "dimensions": [
+      3.26423,
+      1.73842,
+      4.99924
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        192,
+        2.066,
+        192,
+        7e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        96,
+        1.397,
+        96,
+        7e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.567,
+        320,
+        2e-07
+      ],
+      "Head": [
+        26,
+        1580,
+        0.829,
+        1580,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C01_Tom": {
+    "bytes": 404988,
+    "tris": 8304,
+    "dimensions": [
+      3.86267,
+      1.88086,
+      5.96707
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        192,
+        2.267,
+        192,
+        1e-06
+      ],
+      "LeftLowerArm": [
+        80,
+        96,
+        1.501,
+        96,
+        1e-06
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.672,
+        320,
+        3e-07
+      ],
+      "Head": [
+        26,
+        1642,
+        0.965,
+        1642,
+        1.5e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C02_Mira": {
+    "bytes": 580588,
+    "tris": 12164,
+    "dimensions": [
+      3.51811,
+      2.47544,
+      6.55484
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.315,
+        384,
+        8e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.531,
+        288,
+        1e-06
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.712,
+        320,
+        4e-07
+      ],
+      "Head": [
+        26,
+        2568,
+        1.238,
+        2568,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C03_Lev": {
+    "bytes": 526924,
+    "tris": 11088,
+    "dimensions": [
+      3.86267,
+      2.35784,
+      6.27691
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        512,
+        2.367,
+        512,
+        9e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.564,
+        288,
+        7e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        384,
+        1.735,
+        384,
+        3e-07
+      ],
+      "Head": [
+        26,
+        1640,
+        1.022,
+        1640,
+        1.5e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C04_Tess": {
+    "bytes": 501756,
+    "tris": 11096,
+    "dimensions": [
+      4.07096,
+      1.875,
+      5.5296
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        388,
+        2.239,
+        388,
+        7e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        164,
+        1.481,
+        164,
+        6e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        384,
+        1.658,
+        384,
+        2e-07
+      ],
+      "Head": [
+        26,
+        2592,
+        0.786,
+        2592,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C05_Remi": {
+    "bytes": 499436,
+    "tris": 10222,
+    "dimensions": [
+      3.62692,
+      1.92177,
+      6.13355
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.32,
+        384,
+        1e-06
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.53,
+        288,
+        9e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.712,
+        320,
+        4e-07
+      ],
+      "Head": [
+        26,
+        1865,
+        1.032,
+        1865,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C06_Agnes": {
+    "bytes": 597132,
+    "tris": 12776,
+    "dimensions": [
+      3.44558,
+      2.3845,
+      5.83765
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.29,
+        384,
+        1e-06
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.519,
+        288,
+        5e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.698,
+        320,
+        3e-07
+      ],
+      "Head": [
+        26,
+        2262,
+        0.917,
+        2262,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C07_Rune": {
+    "bytes": 537596,
+    "tris": 11676,
+    "dimensions": [
+      3.57563,
+      2.54648,
+      5.5052
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        512,
+        2.36,
+        512,
+        1e-06
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.555,
+        288,
+        6e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.739,
+        320,
+        3e-07
+      ],
+      "Head": [
+        26,
+        1720,
+        0.678,
+        1720,
+        5e-07
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  },
+  "C08_Bee": {
+    "bytes": 524956,
+    "tris": 10734,
+    "dimensions": [
+      3.33677,
+      2.68005,
+      5.23669
+    ],
+    "bones": 17,
+    "materials": 1,
+    "pose": {
+      "RightUpperArm": [
+        70,
+        384,
+        2.177,
+        384,
+        7e-07
+      ],
+      "LeftLowerArm": [
+        80,
+        288,
+        1.458,
+        288,
+        7e-07
+      ],
+      "RightLowerLeg": [
+        85,
+        320,
+        1.632,
+        320,
+        2e-07
+      ],
+      "Head": [
+        26,
+        1999,
+        0.817,
+        1999,
+        1e-06
+      ]
+    },
+    "checks": {
+      "shape": true,
+      "floor": true,
+      "topology": true,
+      "uv_bounds": true,
+      "embedded": true,
+      "texture": true,
+      "bones": true,
+      "one_weight": true,
+      "scale": true,
+      "RightUpperArm": true,
+      "LeftLowerArm": true,
+      "RightLowerLeg": true,
+      "Head": true,
+      "pose_reset": true
+    }
+  }
+}

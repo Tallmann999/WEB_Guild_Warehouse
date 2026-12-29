@@ -1,3 +1,10 @@
+# Preserve the bytes of supplied files and generated viewers across platforms.
+* -text
 *.rbxlx filter=lfs diff=lfs merge=lfs -text
-bundle.json filter=lfs diff=lfs merge=lfs -text
-Collection.html filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+Guild3D/Heritage84/bundle.json filter=lfs diff=lfs merge=lfs -text
+Guild3D/Review/Library.html filter=lfs diff=lfs merge=lfs -text
+Guild3D/Review/resources.js filter=lfs diff=lfs merge=lfs -text
+Guild3D/Collection/Collection.html filter=lfs diff=lfs merge=lfs -text
+Guild3D/Collection/*/Preview.html filter=lfs diff=lfs merge=lfs -text
+Guild3D/HeritageWeb84/*.html filter=lfs diff=lfs merge=lfs -text

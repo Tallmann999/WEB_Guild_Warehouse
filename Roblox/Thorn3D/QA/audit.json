@@ -1,0 +1,856 @@
+{
+  "before": {
+    "file": "D:\\ROBLOX ProJect\\1 миллион чего то\\проект\\ильдя сортировки\\Thorn3D\\Thorn.glb",
+    "bytes": 6238144,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "meshTriangles": 9592,
+    "meshes": [
+      {
+        "index": 16,
+        "name": "Head",
+        "triangles": 384,
+        "primitives": [
+          {
+            "triangles": 384,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 30,
+        "name": "Mantle_1",
+        "triangles": 382,
+        "primitives": [
+          {
+            "triangles": 382,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 31,
+        "name": "Mantle_2",
+        "triangles": 382,
+        "primitives": [
+          {
+            "triangles": 382,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 32,
+        "name": "Mantle_3",
+        "triangles": 382,
+        "primitives": [
+          {
+            "triangles": 382,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 33,
+        "name": "Mantle_4",
+        "triangles": 382,
+        "primitives": [
+          {
+            "triangles": 382,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 67,
+        "name": "WolfPelt",
+        "triangles": 360,
+        "primitives": [
+          {
+            "triangles": 360,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "name": "HuntingPack",
+        "triangles": 308,
+        "primitives": [
+          {
+            "triangles": 308,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "name": "Beard",
+        "triangles": 280,
+        "primitives": [
+          {
+            "triangles": 280,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 64,
+        "name": "WolfHead",
+        "triangles": 280,
+        "primitives": [
+          {
+            "triangles": 280,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 61,
+        "name": "WolfBib",
+        "triangles": 240,
+        "primitives": [
+          {
+            "triangles": 240,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 59,
+        "name": "Tunic",
+        "triangles": 224,
+        "primitives": [
+          {
+            "triangles": 224,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "name": "Hair",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "name": "LeftFoot",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 26,
+        "name": "LeftLowerLeg",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 39,
+        "name": "RightFoot",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 42,
+        "name": "RightLowerLeg",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 43,
+        "name": "RightUpperArm",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 60,
+        "name": "UpperTorso",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 65,
+        "name": "WolfMuzzle",
+        "triangles": 192,
+        "primitives": [
+          {
+            "triangles": 192,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 49,
+        "name": "ShoulderFur_R",
+        "triangles": 176,
+        "primitives": [
+          {
+            "triangles": 176,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 41,
+        "name": "RightLowerArm",
+        "triangles": 168,
+        "primitives": [
+          {
+            "triangles": 168,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "name": "Belt",
+        "triangles": 160,
+        "primitives": [
+          {
+            "triangles": 160,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 20,
+        "name": "Knot",
+        "triangles": 160,
+        "primitives": [
+          {
+            "triangles": 160,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 40,
+        "name": "RightHand",
+        "triangles": 160,
+        "primitives": [
+          {
+            "triangles": 160,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 50,
+        "name": "Skull_1",
+        "triangles": 144,
+        "primitives": [
+          {
+            "triangles": 144,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 51,
+        "name": "Skull_2",
+        "triangles": 144,
+        "primitives": [
+          {
+            "triangles": 144,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 45,
+        "name": "Sash",
+        "triangles": 128,
+        "primitives": [
+          {
+            "triangles": 128,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 57,
+        "name": "Trophy_1",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 58,
+        "name": "Trophy_2",
+        "triangles": 120,
+        "primitives": [
+          {
+            "triangles": 120,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 24,
+        "name": "LeftHand",
+        "triangles": 112,
+        "primitives": [
+          {
+            "triangles": 112,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 66,
+        "name": "WolfNose",
+        "triangles": 100,
+        "primitives": [
+          {
+            "triangles": 100,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "name": "BootFur_Left",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "name": "BootFur_Right",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "name": "Clasp",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 25,
+        "name": "LeftLowerArm",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 27,
+        "name": "LeftUpperArm",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 28,
+        "name": "LeftUpperLeg",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 36,
+        "name": "Pouch_1",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 37,
+        "name": "Pouch_2",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 38,
+        "name": "Pouch_3",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 44,
+        "name": "RightUpperLeg",
+        "triangles": 96,
+        "primitives": [
+          {
+            "triangles": 96,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 0,
+        "name": "Antler",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "AntlerTine1",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "name": "Baldric",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "name": "Ear_L",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "name": "Ear_R",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 34,
+        "name": "PackRibbon",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 35,
+        "name": "PackRibbonBack",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 54,
+        "name": "Spear_1",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 55,
+        "name": "Spear_2",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 56,
+        "name": "Spear_3",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 62,
+        "name": "WolfEar_L",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 63,
+        "name": "WolfEar_R",
+        "triangles": 80,
+        "primitives": [
+          {
+            "triangles": 80,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "name": "HairTie",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 29,
+        "name": "LowerTorso",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 52,
+        "name": "Sole_Left",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 53,
+        "name": "Sole_Right",
+        "triangles": 72,
+        "primitives": [
+          {
+            "triangles": 72,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "AntlerTine2",
+        "triangles": 64,
+        "primitives": [
+          {
+            "triangles": 64,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "name": "HornRear",
+        "triangles": 64,
+        "primitives": [
+          {
+            "triangles": 64,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "name": "HornRearTine",
+        "triangles": 64,
+        "primitives": [
+          {
+            "triangles": 64,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 46,
+        "name": "Shaft_1",
+        "triangles": 64,
+        "primitives": [
+          {
+            "triangles": 64,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 47,
+        "name": "Shaft_2",
+        "triangles": 64,
+        "primitives": [
+          {
+            "triangles": 64,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 48,
+        "name": "Shaft_3",
+        "triangles": 64,
+        "primitives": [
+          {
+            "triangles": 64,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "name": "AntlerRoot",
+        "triangles": 48,
+        "primitives": [
+          {
+            "triangles": 48,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "name": "Cord_1",
+        "triangles": 36,
+        "primitives": [
+          {
+            "triangles": 36,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "name": "Cord_2",
+        "triangles": 36,
+        "primitives": [
+          {
+            "triangles": 36,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 21,
+        "name": "Lace_1",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "name": "Lace_2",
+        "triangles": 24,
+        "primitives": [
+          {
+            "triangles": 24,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Thorn_LeatherAndPelt",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": "Thorn_BaseColor",
+        "mimeType": "image/png",
+        "embeddedBytes": 5704218
+      }
+    ]
+  }
+}

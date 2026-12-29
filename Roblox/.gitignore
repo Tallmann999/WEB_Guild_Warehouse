@@ -1,0 +1,8 @@
+node_modules/
+.tools/
+.codex-cache/
+__pycache__/
+*.blend1
+*.lock
+*.log
+*.pyc

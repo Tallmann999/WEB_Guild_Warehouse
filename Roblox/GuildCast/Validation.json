@@ -1,0 +1,1442 @@
+{
+  "A01_Finn": {
+    "name": "Финн",
+    "role": "Следопыт",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A01_Finn: ~97.07% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A01_Finn": {
+          "verts": 5558,
+          "faces": 10488,
+          "tris": 10488,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 157,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 97.07,
+          "uv_coverage_pct": 31.8
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A01_Finn": {
+          "verts": 5558,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.5544,
+      2.4221,
+      5.8569
+    ],
+    "eyes": 4.478,
+    "min_y_below_counter": -0.924
+  },
+  "A02_Thorn": {
+    "name": "Торн",
+    "role": "Охотник на чудовищ",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A02_Thorn: ~94.76% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A02_Thorn": {
+          "verts": 6444,
+          "faces": 12100,
+          "tris": 12100,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 197,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 94.76,
+          "uv_coverage_pct": 41.0
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A02_Thorn": {
+          "verts": 6444,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.99,
+      2.3547,
+      5.8985
+    ],
+    "eyes": 4.5359,
+    "min_y_below_counter": -0.924
+  },
+  "A03_Eira": {
+    "name": "Эйра",
+    "role": "Эльфийка-лучница",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A03_Eira: ~94.32% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A03_Eira": {
+          "verts": 5814,
+          "faces": 10916,
+          "tris": 10916,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 178,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 94.32,
+          "uv_coverage_pct": 37.0
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A03_Eira": {
+          "verts": 5814,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.3912,
+      2.2575,
+      5.7065
+    ],
+    "eyes": 4.478,
+    "min_y_below_counter": -0.924
+  },
+  "A04_Nox": {
+    "name": "Нокс",
+    "role": "Звездочёт",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A04_Nox: ~96.93% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A04_Nox": {
+          "verts": 5654,
+          "faces": 10680,
+          "tris": 10680,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 157,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.93,
+          "uv_coverage_pct": 28.7
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A04_Nox": {
+          "verts": 5654,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.631,
+      2.3855,
+      6.5934
+    ],
+    "eyes": 4.5166,
+    "min_y_below_counter": -0.924
+  },
+  "A05_Pip": {
+    "name": "Пип",
+    "role": "Воздухоплаватель",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A05_Pip: ~94.86% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A05_Pip": {
+          "verts": 6067,
+          "faces": 11478,
+          "tris": 11478,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 164,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 94.86,
+          "uv_coverage_pct": 33.7
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A05_Pip": {
+          "verts": 6067,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.6269,
+      2.3415,
+      5.3449
+    ],
+    "eyes": 4.3429,
+    "min_y_below_counter": -0.924
+  },
+  "A06_Mara": {
+    "name": "Мара",
+    "role": "Корсар",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A06_Mara: ~95.09% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A06_Mara": {
+          "verts": 6055,
+          "faces": 11410,
+          "tris": 11410,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 175,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 95.09,
+          "uv_coverage_pct": 30.7
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A06_Mara": {
+          "verts": 6055,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.5181,
+      2.5224,
+      5.8345
+    ],
+    "eyes": 4.478,
+    "min_y_below_counter": -0.924
+  },
+  "A07_Ulf": {
+    "name": "Ульф",
+    "role": "Ледолаз",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A07_Ulf: ~96.09% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A07_Ulf": {
+          "verts": 7351,
+          "faces": 13850,
+          "tris": 13850,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 213,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.09,
+          "uv_coverage_pct": 39.8
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A07_Ulf": {
+          "verts": 7351,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      4.3137,
+      2.3415,
+      5.9817
+    ],
+    "eyes": 4.5552,
+    "min_y_below_counter": -0.924
+  },
+  "A08_Sol": {
+    "name": "Соль",
+    "role": "Бард",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "A08_Sol: ~96.16% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "A08_Sol": {
+          "verts": 6055,
+          "faces": 11402,
+          "tris": 11402,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 177,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.16,
+          "uv_coverage_pct": 34.7
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "A08_Sol": {
+          "verts": 6055,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.5181,
+      2.314,
+      5.7322
+    ],
+    "eyes": 4.4201,
+    "min_y_below_counter": -0.924
+  },
+  "H01_Borin": {
+    "name": "Борин",
+    "role": "Гном · сортировка",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "H01_Borin: ~95.94% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "H01_Borin": {
+          "verts": 5316,
+          "faces": 10024,
+          "tris": 10024,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 152,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 95.94,
+          "uv_coverage_pct": 29.0
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "H01_Borin": {
+          "verts": 5316,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      4.0259,
+      1.7384,
+      5.0117
+    ],
+    "eyes": 3.8419,
+    "min_y_below_counter": -0.9568
+  },
+  "H02_Grik": {
+    "name": "Грик",
+    "role": "Гоблин · упаковка",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "H02_Grik: ~94.72% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "H02_Grik": {
+          "verts": 4312,
+          "faces": 8128,
+          "tris": 8128,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 124,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 94.72,
+          "uv_coverage_pct": 28.8
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "H02_Grik": {
+          "verts": 4312,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.2642,
+      1.7384,
+      4.9992
+    ],
+    "eyes": 4.0349,
+    "min_y_below_counter": -0.9568
+  },
+  "C01_Tom": {
+    "name": "Повар Том",
+    "role": "Кухня",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C01_Tom: ~94.74% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C01_Tom": {
+          "verts": 4382,
+          "faces": 8304,
+          "tris": 8304,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 115,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 94.74,
+          "uv_coverage_pct": 26.2
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C01_Tom": {
+          "verts": 4382,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.8627,
+      1.8809,
+      5.9671
+    ],
+    "eyes": 4.3622,
+    "min_y_below_counter": -0.924
+  },
+  "C02_Mira": {
+    "name": "Мира",
+    "role": "Алхимик",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C02_Mira: ~96.37% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C02_Mira": {
+          "verts": 6424,
+          "faces": 12164,
+          "tris": 12164,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 171,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.37,
+          "uv_coverage_pct": 31.8
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C02_Mira": {
+          "verts": 6424,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.5181,
+      2.4754,
+      6.5548
+    ],
+    "eyes": 4.478,
+    "min_y_below_counter": -0.924
+  },
+  "C03_Lev": {
+    "name": "Сэр Лев",
+    "role": "Оружейная",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C03_Lev: ~96.95% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C03_Lev": {
+          "verts": 5868,
+          "faces": 11088,
+          "tris": 11088,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 162,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.95,
+          "uv_coverage_pct": 32.9
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C03_Lev": {
+          "verts": 5868,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.8627,
+      2.3578,
+      6.2769
+    ],
+    "eyes": 4.5436,
+    "min_y_below_counter": -0.924
+  },
+  "C04_Tess": {
+    "name": "Тесс",
+    "role": "Каменщица",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C04_Tess: ~96.74% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C04_Tess": {
+          "verts": 5880,
+          "faces": 11096,
+          "tris": 11096,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 166,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.74,
+          "uv_coverage_pct": 29.6
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C04_Tess": {
+          "verts": 5880,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      4.071,
+      1.875,
+      5.5296
+    ],
+    "eyes": 4.3236,
+    "min_y_below_counter": -0.9296
+  },
+  "C05_Remi": {
+    "name": "Реми",
+    "role": "Коллекционер",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C05_Remi: ~95.78% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C05_Remi": {
+          "verts": 5413,
+          "faces": 10222,
+          "tris": 10222,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 151,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 95.78,
+          "uv_coverage_pct": 29.2
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C05_Remi": {
+          "verts": 5413,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.6269,
+      1.9218,
+      6.1335
+    ],
+    "eyes": 4.478,
+    "min_y_below_counter": -0.924
+  },
+  "C06_Agnes": {
+    "name": "Агнес",
+    "role": "Архивариус",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C06_Agnes: ~96.01% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C06_Agnes": {
+          "verts": 6758,
+          "faces": 12776,
+          "tris": 12776,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 185,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.01,
+          "uv_coverage_pct": 33.6
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C06_Agnes": {
+          "verts": 6758,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.4456,
+      2.3845,
+      5.8376
+    ],
+    "eyes": 4.4394,
+    "min_y_below_counter": -0.924
+  },
+  "C07_Rune": {
+    "name": "Рун",
+    "role": "Проводник",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C07_Rune: ~97.41% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C07_Rune": {
+          "verts": 6176,
+          "faces": 11676,
+          "tris": 11676,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 169,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 97.41,
+          "uv_coverage_pct": 31.8
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C07_Rune": {
+          "verts": 6176,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.5756,
+      2.5465,
+      5.5052
+    ],
+    "eyes": 4.5552,
+    "min_y_below_counter": -0.924
+  },
+  "C08_Bee": {
+    "name": "Би",
+    "role": "Курьер гильдии",
+    "mesh": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "C08_Bee: ~96.78% UV overlap (ok only if mirrored/stacked on purpose; bakes break)"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "C08_Bee": {
+          "verts": 5699,
+          "faces": 10734,
+          "tris": 10734,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 166,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "unweighted_verts": 0,
+          "verts_over_4_influences": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 96.78,
+          "uv_coverage_pct": 33.8
+        }
+      }
+    },
+    "rig": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "bones": 17,
+      "deform_bones": 17,
+      "profile": {
+        "r15_missing": []
+      },
+      "skin": {
+        "C08_Bee": {
+          "verts": 5699,
+          "unweighted": 0,
+          "over_4": 0,
+          "not_normalized": 0,
+          "weights_on_root": 0,
+          "weights_on_nondeform": 0,
+          "groups_without_bone": [],
+          "asymmetric_verts_sampled": 0,
+          "deform_bones_without_group": 2
+        }
+      },
+      "fixed": false
+    },
+    "size": [
+      3.3368,
+      2.6801,
+      5.2367
+    ],
+    "eyes": 4.2464,
+    "min_y_below_counter": -0.9568
+  }
+}
