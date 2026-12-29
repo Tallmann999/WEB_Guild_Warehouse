@@ -1,0 +1,188 @@
+{
+  "before": {
+    "file": "Models/63.glb",
+    "bytes": 2138128,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Обломки костей",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Обломки костей",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 991562
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 795925
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 304404
+      }
+    ]
+  },
+  "after": {
+    "file": "dedup-prune/63.glb",
+    "bytes": 2138096,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Обломки костей",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Обломки костей",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 991562
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 795925
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 304404
+      }
+    ]
+  },
+  "delta": {
+    "bytes": -32,
+    "meshTriangles": 0
+  }
+}

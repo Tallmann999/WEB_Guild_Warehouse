@@ -1,0 +1,504 @@
+[
+  {
+    "id": 73,
+    "triangles": 1000,
+    "components": 23,
+    "parts": [
+      [
+        "Venom_fang",
+        288
+      ],
+      [
+        "Root",
+        96
+      ],
+      [
+        "Scale_0_0",
+        18
+      ],
+      [
+        "Scale_0_1",
+        18
+      ],
+      [
+        "Scale_0_2",
+        18
+      ],
+      [
+        "Scale_0_3",
+        18
+      ],
+      [
+        "Scale_0_4",
+        18
+      ],
+      [
+        "Scale_0_5",
+        18
+      ],
+      [
+        "Scale_0_6",
+        18
+      ],
+      [
+        "Scale_0_7",
+        18
+      ],
+      [
+        "Scale_1_0",
+        18
+      ],
+      [
+        "Scale_1_1",
+        18
+      ],
+      [
+        "Scale_1_2",
+        18
+      ],
+      [
+        "Scale_1_3",
+        18
+      ],
+      [
+        "Scale_1_4",
+        18
+      ],
+      [
+        "Scale_1_5",
+        18
+      ],
+      [
+        "Scale_1_6",
+        18
+      ],
+      [
+        "Scale_1_7",
+        18
+      ],
+      [
+        "Binding_19",
+        88
+      ],
+      [
+        "Binding_20",
+        88
+      ],
+      [
+        "Binding_21",
+        88
+      ],
+      [
+        "Tie_short",
+        32
+      ],
+      [
+        "Tie_long",
+        32
+      ]
+    ],
+    "rings": [
+      {
+        "ring": 0,
+        "radius": 1.4,
+        "minOverMax": 1
+      },
+      {
+        "ring": 1,
+        "radius": 7,
+        "minOverMax": 1
+      },
+      {
+        "ring": 2,
+        "radius": 15,
+        "minOverMax": 1
+      },
+      {
+        "ring": 3,
+        "radius": 21,
+        "minOverMax": 1
+      },
+      {
+        "ring": 4,
+        "radius": 26,
+        "minOverMax": 1
+      },
+      {
+        "ring": 5,
+        "radius": 31,
+        "minOverMax": 1
+      },
+      {
+        "ring": 6,
+        "radius": 36,
+        "minOverMax": 1
+      },
+      {
+        "ring": 7,
+        "radius": 41,
+        "minOverMax": 1
+      },
+      {
+        "ring": 8,
+        "radius": 44,
+        "minOverMax": 1
+      },
+      {
+        "ring": 9,
+        "radius": 48,
+        "minOverMax": 1
+      },
+      {
+        "ring": 10,
+        "radius": 47,
+        "minOverMax": 1
+      },
+      {
+        "ring": 11,
+        "radius": 39,
+        "minOverMax": 1
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "triangles": 1000,
+    "components": 6,
+    "parts": [
+      [
+        "Silk_case",
+        416
+      ],
+      [
+        "Strand_0",
+        144
+      ],
+      [
+        "Strand_1",
+        120
+      ],
+      [
+        "Strand_2",
+        120
+      ],
+      [
+        "Strand_3",
+        104
+      ],
+      [
+        "Strand_4",
+        96
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "triangles": 1000,
+    "components": 19,
+    "parts": [
+      [
+        "Plume_0",
+        90
+      ],
+      [
+        "Plume_1",
+        80
+      ],
+      [
+        "Plume_2",
+        70
+      ],
+      [
+        "Plume_3",
+        70
+      ],
+      [
+        "Plume_4",
+        70
+      ],
+      [
+        "Plume_5",
+        60
+      ],
+      [
+        "Plume_6",
+        60
+      ],
+      [
+        "Plume_7",
+        50
+      ],
+      [
+        "Plume_8",
+        50
+      ],
+      [
+        "Plume_9",
+        40
+      ],
+      [
+        "Plume_10",
+        40
+      ],
+      [
+        "Plume_11",
+        40
+      ],
+      [
+        "Quill_0",
+        16
+      ],
+      [
+        "Quill_1",
+        16
+      ],
+      [
+        "Quill_2",
+        16
+      ],
+      [
+        "Quill_3",
+        16
+      ],
+      [
+        "Binding_17",
+        72
+      ],
+      [
+        "Binding_18",
+        72
+      ],
+      [
+        "Binding_19",
+        72
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "triangles": 1000,
+    "components": 18,
+    "parts": [
+      [
+        "Sac",
+        160
+      ],
+      [
+        "Duct",
+        260
+      ],
+      [
+        "Vesicle_0",
+        60
+      ],
+      [
+        "Vesicle_1",
+        60
+      ],
+      [
+        "Vesicle_2",
+        60
+      ],
+      [
+        "Ice_0",
+        30
+      ],
+      [
+        "Ice_1",
+        30
+      ],
+      [
+        "Ice_2",
+        30
+      ],
+      [
+        "Ice_3",
+        30
+      ],
+      [
+        "Ice_4",
+        30
+      ],
+      [
+        "Ice_5",
+        30
+      ],
+      [
+        "Ice_6",
+        30
+      ],
+      [
+        "Ice_7",
+        30
+      ],
+      [
+        "Icicle_0",
+        32
+      ],
+      [
+        "Icicle_1",
+        32
+      ],
+      [
+        "Icicle_2",
+        32
+      ],
+      [
+        "Icicle_3",
+        32
+      ],
+      [
+        "Icicle_4",
+        32
+      ]
+    ],
+    "rings": [
+      {
+        "ring": 0,
+        "radius": 19,
+        "minOverMax": 1
+      },
+      {
+        "ring": 1,
+        "radius": 38,
+        "minOverMax": 1
+      },
+      {
+        "ring": 2,
+        "radius": 49,
+        "minOverMax": 1
+      },
+      {
+        "ring": 3,
+        "radius": 51,
+        "minOverMax": 1
+      },
+      {
+        "ring": 4,
+        "radius": 48,
+        "minOverMax": 1
+      },
+      {
+        "ring": 5,
+        "radius": 48,
+        "minOverMax": 1
+      },
+      {
+        "ring": 6,
+        "radius": 48,
+        "minOverMax": 1
+      },
+      {
+        "ring": 7,
+        "radius": 42,
+        "minOverMax": 1
+      },
+      {
+        "ring": 8,
+        "radius": 45,
+        "minOverMax": 1
+      },
+      {
+        "ring": 9,
+        "radius": 46,
+        "minOverMax": 1
+      },
+      {
+        "ring": 10,
+        "radius": 40,
+        "minOverMax": 1
+      },
+      {
+        "ring": 11,
+        "radius": 31,
+        "minOverMax": 1
+      },
+      {
+        "ring": 12,
+        "radius": 26,
+        "minOverMax": 1
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "triangles": 1000,
+    "components": 8,
+    "parts": [
+      [
+        "Shadow_horn",
+        504
+      ],
+      [
+        "Pitch_0",
+        48
+      ],
+      [
+        "Pitch_1",
+        48
+      ],
+      [
+        "Pitch_2",
+        48
+      ],
+      [
+        "Wisp_0",
+        104
+      ],
+      [
+        "Wisp_1",
+        88
+      ],
+      [
+        "Wisp_2",
+        104
+      ],
+      [
+        "Wisp_3",
+        56
+      ]
+    ],
+    "rings": [
+      {
+        "ring": 0,
+        "radius": 1.3,
+        "minOverMax": 0.9487
+      },
+      {
+        "ring": 1,
+        "radius": 10.09,
+        "minOverMax": 0.94902
+      },
+      {
+        "ring": 2,
+        "radius": 20.33,
+        "minOverMax": 0.94988
+      },
+      {
+        "ring": 3,
+        "radius": 30.68,
+        "minOverMax": 0.94889
+      },
+      {
+        "ring": 4,
+        "radius": 38.99,
+        "minOverMax": 0.94871
+      },
+      {
+        "ring": 5,
+        "radius": 45.18,
+        "minOverMax": 0.94927
+      },
+      {
+        "ring": 6,
+        "radius": 53.29,
+        "minOverMax": 0.9495
+      },
+      {
+        "ring": 7,
+        "radius": 58.14,
+        "minOverMax": 0.94883
+      }
+    ]
+  }
+]

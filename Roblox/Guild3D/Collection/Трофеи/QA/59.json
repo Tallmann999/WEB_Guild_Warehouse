@@ -1,0 +1,44 @@
+{
+  "id": 59,
+  "title": "Череп дракончика",
+  "bytes": 2258184,
+  "triangles": 1000,
+  "vertices": 980,
+  "charts": 80,
+  "coverage": 55.4,
+  "overlap": 0,
+  "parts": [
+    [
+      "Cranium",
+      628
+    ],
+    [
+      "Occipital",
+      84
+    ],
+    [
+      "Fang_0",
+      48
+    ],
+    [
+      "Fang_1",
+      48
+    ],
+    [
+      "Fang_2",
+      48
+    ],
+    [
+      "Fang_3",
+      48
+    ],
+    [
+      "Fang_4",
+      48
+    ],
+    [
+      "Fang_5",
+      48
+    ]
+  ]
+}

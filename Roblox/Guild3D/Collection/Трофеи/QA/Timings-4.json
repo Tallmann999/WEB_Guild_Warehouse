@@ -1,0 +1,27 @@
+[
+  {
+    "id": 59,
+    "clickToReadyMs": 2687,
+    "framesBeforeCapture": 2
+  },
+  {
+    "id": 60,
+    "clickToReadyMs": 2864,
+    "framesBeforeCapture": 2
+  },
+  {
+    "id": 61,
+    "clickToReadyMs": 3712,
+    "framesBeforeCapture": 2
+  },
+  {
+    "id": 62,
+    "clickToReadyMs": 1566,
+    "framesBeforeCapture": 2
+  },
+  {
+    "id": 63,
+    "clickToReadyMs": 3096,
+    "framesBeforeCapture": 2
+  }
+]

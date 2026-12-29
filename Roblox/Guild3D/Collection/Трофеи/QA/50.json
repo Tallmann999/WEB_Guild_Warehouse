@@ -1,0 +1,52 @@
+{
+  "id": 50,
+  "title": "Клыки кабана",
+  "bytes": 2069340,
+  "triangles": 1000,
+  "vertices": 767,
+  "charts": 33,
+  "coverage": 51.1,
+  "overlap": 0,
+  "parts": [
+    [
+      "Short_tusk",
+      164
+    ],
+    [
+      "Long_tusk",
+      164
+    ],
+    [
+      "Binding_3",
+      64
+    ],
+    [
+      "Binding_4",
+      64
+    ],
+    [
+      "Binding_5",
+      64
+    ],
+    [
+      "Binding_6",
+      64
+    ],
+    [
+      "Binding_7",
+      64
+    ],
+    [
+      "Binding_8",
+      64
+    ],
+    [
+      "Underfur_8",
+      146
+    ],
+    [
+      "Underfur_9",
+      142
+    ]
+  ]
+}

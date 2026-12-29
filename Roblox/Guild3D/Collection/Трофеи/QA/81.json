@@ -1,0 +1,44 @@
+{
+  "id": 81,
+  "title": "Теневой рог",
+  "bytes": 1943788,
+  "triangles": 1000,
+  "vertices": 918,
+  "charts": 57,
+  "coverage": 54.4,
+  "overlap": 0,
+  "parts": [
+    [
+      "Shadow_horn",
+      504
+    ],
+    [
+      "Pitch_0",
+      48
+    ],
+    [
+      "Pitch_1",
+      48
+    ],
+    [
+      "Pitch_2",
+      48
+    ],
+    [
+      "Wisp_0",
+      104
+    ],
+    [
+      "Wisp_1",
+      88
+    ],
+    [
+      "Wisp_2",
+      104
+    ],
+    [
+      "Wisp_3",
+      56
+    ]
+  ]
+}

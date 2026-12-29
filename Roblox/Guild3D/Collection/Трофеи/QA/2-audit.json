@@ -1,0 +1,188 @@
+{
+  "before": {
+    "file": "Models/2.glb",
+    "bytes": 1875696,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Клык вожака",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Клык вожака",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 863218
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 691054
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 272664
+      }
+    ]
+  },
+  "after": {
+    "file": "dedup-prune/2.glb",
+    "bytes": 1875656,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Клык вожака",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Клык вожака",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 863218
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 691054
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 272664
+      }
+    ]
+  },
+  "delta": {
+    "bytes": -40,
+    "meshTriangles": 0
+  }
+}

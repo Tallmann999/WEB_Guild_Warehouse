@@ -1,0 +1,32 @@
+{
+  "id": 64,
+  "title": "Панцирь чудовища",
+  "bytes": 2314548,
+  "triangles": 1000,
+  "vertices": 818,
+  "charts": 46,
+  "coverage": 57.1,
+  "overlap": 0,
+  "parts": [
+    [
+      "Scute_0",
+      200
+    ],
+    [
+      "Scute_1",
+      200
+    ],
+    [
+      "Scute_2",
+      200
+    ],
+    [
+      "Scute_3",
+      200
+    ],
+    [
+      "Scute_4",
+      200
+    ]
+  ]
+}

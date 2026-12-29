@@ -1,0 +1,64 @@
+{
+  "id": 60,
+  "title": "Спинные шипы",
+  "bytes": 2221444,
+  "triangles": 1000,
+  "vertices": 997,
+  "charts": 96,
+  "coverage": 50.1,
+  "overlap": 0,
+  "parts": [
+    [
+      "Ridge",
+      216
+    ],
+    [
+      "Spine_0",
+      96
+    ],
+    [
+      "Socket_0",
+      48
+    ],
+    [
+      "Spine_1",
+      96
+    ],
+    [
+      "Socket_1",
+      48
+    ],
+    [
+      "Spine_2",
+      96
+    ],
+    [
+      "Socket_2",
+      48
+    ],
+    [
+      "Spine_3",
+      96
+    ],
+    [
+      "Socket_3",
+      48
+    ],
+    [
+      "Spine_4",
+      96
+    ],
+    [
+      "Socket_4",
+      48
+    ],
+    [
+      "Spine_5",
+      32
+    ],
+    [
+      "Spine_6",
+      32
+    ]
+  ]
+}

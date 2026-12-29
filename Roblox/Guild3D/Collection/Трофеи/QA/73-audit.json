@@ -1,0 +1,188 @@
+{
+  "before": {
+    "file": "Models/73.glb",
+    "bytes": 2062020,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Ядовитый клык",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Ядовитый клык",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 972846
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 720192
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 315042
+      }
+    ]
+  },
+  "after": {
+    "file": "dedup-prune/73.glb",
+    "bytes": 2061980,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Ядовитый клык",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Ядовитый клык",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 972846
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 720192
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 315042
+      }
+    ]
+  },
+  "delta": {
+    "bytes": -40,
+    "meshTriangles": 0
+  }
+}

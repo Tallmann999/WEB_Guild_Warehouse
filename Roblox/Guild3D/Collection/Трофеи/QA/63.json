@@ -1,0 +1,28 @@
+{
+  "id": 63,
+  "title": "Обломки костей",
+  "bytes": 2138128,
+  "triangles": 1000,
+  "vertices": 798,
+  "charts": 48,
+  "coverage": 55.9,
+  "overlap": 0,
+  "parts": [
+    [
+      "Shard_0",
+      412
+    ],
+    [
+      "Shard_1",
+      232
+    ],
+    [
+      "Shard_2",
+      196
+    ],
+    [
+      "Shard_3",
+      160
+    ]
+  ]
+}

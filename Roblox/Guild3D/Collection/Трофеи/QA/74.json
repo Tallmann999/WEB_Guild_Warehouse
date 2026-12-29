@@ -1,0 +1,36 @@
+{
+  "id": 74,
+  "title": "Паучий шёлк",
+  "bytes": 2089552,
+  "triangles": 1000,
+  "vertices": 906,
+  "charts": 51,
+  "coverage": 37.6,
+  "overlap": 0,
+  "parts": [
+    [
+      "Silk_case",
+      416
+    ],
+    [
+      "Strand_0",
+      144
+    ],
+    [
+      "Strand_1",
+      120
+    ],
+    [
+      "Strand_2",
+      120
+    ],
+    [
+      "Strand_3",
+      104
+    ],
+    [
+      "Strand_4",
+      96
+    ]
+  ]
+}
