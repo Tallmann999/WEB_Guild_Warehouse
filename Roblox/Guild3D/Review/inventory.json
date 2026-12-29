@@ -1,0 +1,4759 @@
+[
+  {
+    "id": "house-v2",
+    "title": "Дом гильдии",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p0",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "Новая модель · Арочный вход, витрины и крытая выдача. Снимите крышу, чтобы рассмотреть зал.",
+    "kind": "GLB",
+    "roofStart": 64608,
+    "sheet": true,
+    "format": "glb",
+    "uv": true,
+    "file": "LodgeStudy/Lodge.glb",
+    "uvPic": "p1"
+  },
+  {
+    "id": "house",
+    "title": "Дом · прежняя версия",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p0",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "Уровень III · Задний и боковые фасады на листе — художественная версия.",
+    "kind": "Сцена",
+    "sheet": true
+  },
+  {
+    "id": "house1",
+    "title": "Дом до ремонта",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "Уровень I · Пыль и заколоченные окна.",
+    "kind": "Сцена"
+  },
+  {
+    "id": "house2",
+    "title": "Дом после уборки",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "Уровень II · Знамёна и латунные накладки.",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Lodge",
+    "title": "Фасад и стены",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "Корпус без мебели",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Porch",
+    "title": "Окно выдачи",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      },
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "WestOwl",
+    "title": "Западная сова",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      },
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "EastOwl",
+    "title": "Восточная сова",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Window",
+    "title": "Арочное окно",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Conservatory",
+    "title": "Стеклянная галерея",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Door",
+    "title": "Створка двери",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "SideRoof",
+    "title": "Боковой скат",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Pitch",
+    "title": "Кровля зала",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Disrepair",
+    "title": "Заколоченные окна",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Repaired",
+    "title": "Отделка после ремонта",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Renowned",
+    "title": "Отделка гильдии",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "sign",
+    "title": "Подвесная вывеска",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "steps",
+    "title": "Крыльцо",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "chimney",
+    "title": "Каминная труба",
+    "cat": "Лавка",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Interior",
+    "title": "Торговый зал",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      },
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Reception",
+    "title": "Прилавок",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      },
+      {
+        "id": "p7",
+        "label": "Сцена 04"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Workbench",
+    "title": "Стол сортировки",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Appraisal",
+    "title": "Стол оценки",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p9",
+        "label": "Сцена 07"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Bindery",
+    "title": "Упаковочный стол",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Books0",
+    "title": "Книжный стеллаж",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      },
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Perch",
+    "title": "Стол с клеткой",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p7",
+        "label": "Сцена 04"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Songbird",
+    "title": "Канарейка",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p7",
+        "label": "Сцена 04"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "PairRune",
+    "title": "Руны заказов",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Crest",
+    "title": "Герб гильдии",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "DeskGold",
+    "title": "Окантовка стола",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "stairs",
+    "title": "Лестница на галерею",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "На общем макете зала. Отдельной модели в сцене нет.",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "Archive",
+    "title": "Шкаф артефактов",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Stock0",
+    "title": "Стеллаж с сундуками",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Rack",
+    "title": "Полка сортировки",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      },
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "В действующей сцене четыре ящика.",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Bin0",
+    "title": "Трофеи и еда",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "Общий ящик в рабочей версии.",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Bin1",
+    "title": "Корзина растений",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Bin2",
+    "title": "Ящик минералов",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Bin3",
+    "title": "Ящик снаряжения",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Vault",
+    "title": "Большой сундук",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/Vault.glb",
+    "uv": false
+  },
+  {
+    "id": "Bin4",
+    "title": "Пятый ящик · хлеб",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/Bin4.glb",
+    "uv": false
+  },
+  {
+    "id": "Packing",
+    "title": "Стол сборки",
+    "cat": "Интерьер",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/Packing.glb",
+    "uv": false
+  },
+  {
+    "id": "I84",
+    "title": "Луковица",
+    "cat": "Дополнения",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I84.glb",
+    "uv": false
+  },
+  {
+    "id": "I85",
+    "title": "Морковь",
+    "cat": "Дополнения",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I85.glb",
+    "uv": false
+  },
+  {
+    "id": "I86",
+    "title": "Соус",
+    "cat": "Дополнения",
+    "pics": [],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I86.glb",
+    "uv": false
+  },
+  {
+    "id": "I87",
+    "title": "Хлеб",
+    "cat": "Дополнения",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I87.glb",
+    "uv": false
+  },
+  {
+    "id": "I88",
+    "title": "Монета",
+    "cat": "Дополнения",
+    "pics": [],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I88.glb",
+    "uv": false
+  },
+  {
+    "id": "I89",
+    "title": "Рунная плита",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I89.glb",
+    "uv": false
+  },
+  {
+    "id": "I90",
+    "title": "Амулет с драконом",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p9",
+        "label": "Сцена 07"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I90.glb",
+    "uv": false
+  },
+  {
+    "id": "I91",
+    "title": "Гримуар",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I91.glb",
+    "uv": false
+  },
+  {
+    "id": "I92",
+    "title": "Янтарное сердце",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I92.glb",
+    "uv": false
+  },
+  {
+    "id": "I93",
+    "title": "Портальный ключ",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I93.glb",
+    "uv": false
+  },
+  {
+    "id": "I94",
+    "title": "Слизень",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I94.glb",
+    "uv": false
+  },
+  {
+    "id": "I95",
+    "title": "Кабан",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "Отдельный экспорт из dist/models.",
+    "kind": "GLB",
+    "format": "glb",
+    "file": "dist/models/I95.glb",
+    "uv": false
+  },
+  {
+    "id": "basket",
+    "title": "Плетёная корзина с ручками",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "Вариант из макета для растений.",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "fang",
+    "title": "Резной сундук для клыков",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p8",
+        "label": "Сцена 05"
+      }
+    ],
+    "desc": "Отдельное хранение трофеев по макету.",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "stockChest",
+    "title": "Сундук с полки",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Drawer1",
+    "title": "Ящик шкафа № 1",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Relic1",
+    "title": "Рунная плита · витрина",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Drawer2",
+    "title": "Ящик шкафа № 2",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Relic2",
+    "title": "Амулет с драконом · витрина",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Drawer3",
+    "title": "Ящик шкафа № 3",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Relic3",
+    "title": "Гримуар · витрина",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Drawer4",
+    "title": "Ящик шкафа № 4",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Relic4",
+    "title": "Янтарное сердце · витрина",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Drawer5",
+    "title": "Ящик шкафа № 5",
+    "cat": "Хранение",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Relic5",
+    "title": "Портальный ключ · витрина",
+    "cat": "Артефакты",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Sack",
+    "title": "Мешок добычи",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p7",
+        "label": "Сцена 04"
+      },
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Parcel",
+    "title": "Посылка",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      },
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Seal",
+    "title": "Восковая печать",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Stamp",
+    "title": "Пресс",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Pendant",
+    "title": "Футляр и кулон",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p9",
+        "label": "Сцена 07"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Locket",
+    "title": "Медальон",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      },
+      {
+        "id": "p9",
+        "label": "Сцена 07"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Wagon",
+    "title": "Телега",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      },
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Wheel",
+    "title": "Колесо телеги",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "lens",
+    "title": "Лупа",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p9",
+        "label": "Сцена 07"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "bell",
+    "title": "Звонок",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "ledger",
+    "title": "Журнал",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "scales",
+    "title": "Весы",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "board",
+    "title": "Доска объявлений",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "books",
+    "title": "Книги",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p10",
+        "label": "Сцена 06"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "roll",
+    "title": "Рулон бумаги",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "jars",
+    "title": "Банки с ингредиентами",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "barrel",
+    "title": "Бочка",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "cart",
+    "title": "Ручная тележка",
+    "cat": "Реквизит",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "basketSauce",
+    "title": "Корзина с соусом",
+    "cat": "Реквизит",
+    "pics": [],
+    "desc": "",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "CopperTower",
+    "title": "Башня гильдии",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "GraniteOutcrop",
+    "title": "Скала под башней",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "RoundKeep",
+    "title": "Основание башни",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "ObservatoryEntrance",
+    "title": "Вход в обсерваторию",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "ArcadedObservatory",
+    "title": "Обсерватория",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      },
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Banner",
+    "title": "Знамя башни",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "RoundArch",
+    "title": "Каменная арка",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Balustrade",
+    "title": "Ограждение башни",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Expedition",
+    "title": "Карта охоты",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Armillary",
+    "title": "Армиллярная сфера",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Slime",
+    "title": "Слизень на карте",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Boar",
+    "title": "Кабан на карте",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "scope",
+    "title": "Подзорная труба",
+    "cat": "Башня",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "Terraces",
+    "title": "Берега и террасы",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Roads",
+    "title": "Дорожная сеть",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Forecourt",
+    "title": "Площадь у входа",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "StarWay",
+    "title": "Тропа к башне",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "TownWay",
+    "title": "Дорога в город",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "MarketLane",
+    "title": "Рыночная улица",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "GardenLane",
+    "title": "Садовая дорожка",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Wayfinder",
+    "title": "Указатель",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Waylight",
+    "title": "Фонарь у дороги",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Lamp",
+    "title": "Подвесной фонарь",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "SplitRail",
+    "title": "Изгородь",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "River",
+    "title": "Река и мост",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "StoneBridge",
+    "title": "Каменный мост",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "SnowPeaks",
+    "title": "Снежные горы",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "HighCourt",
+    "title": "Королевский замок",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      },
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "BorderFort",
+    "title": "Пограничная крепость",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "SilverFalls",
+    "title": "Водопад",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "HamletHouse",
+    "title": "Дом в деревне",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Woods",
+    "title": "Лес",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "AppleTree",
+    "title": "Яблоня",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Spruce",
+    "title": "Ель",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "ForestLine",
+    "title": "Дальние деревья",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "Wildflowers",
+    "title": "Полевые цветы",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "",
+    "kind": "Сцена"
+  },
+  {
+    "id": "world",
+    "title": "Долина целиком",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      },
+      {
+        "id": "p2",
+        "label": "Сцена 01"
+      }
+    ],
+    "desc": "Общая сборка сцены с деталями всех уровней.",
+    "kind": "Сцена"
+  },
+  {
+    "id": "sky",
+    "title": "Небо и облака",
+    "cat": "Долина",
+    "pics": [
+      {
+        "id": "p5",
+        "label": "Сцена 02"
+      }
+    ],
+    "desc": "Освещение и время суток задаёт движок.",
+    "kind": "Нет модели"
+  },
+  {
+    "id": "Rowan",
+    "title": "Роуэн",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p12",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Bran",
+    "title": "Бран",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p13",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Torn",
+    "title": "Торн",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p14",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p7",
+        "label": "Сцена 04"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Mirra",
+    "title": "Мирра",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p15",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Finn",
+    "title": "Финн",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p16",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Elmir",
+    "title": "Эльмир",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p17",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Hald",
+    "title": "Хальд",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p18",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Lyra",
+    "title": "Лира",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p19",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Taven",
+    "title": "Тавен",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p20",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Gaston",
+    "title": "Гастон",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p21",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": true
+  },
+  {
+    "id": "Borin",
+    "title": "Борин",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": false
+  },
+  {
+    "id": "Grik",
+    "title": "Грик",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": false
+  },
+  {
+    "id": "Keeper",
+    "title": "Хранительница",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p3",
+        "label": "Сцена 03"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": false
+  },
+  {
+    "id": "Elf",
+    "title": "Курьер",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": false
+  },
+  {
+    "id": "Mage",
+    "title": "Маг башни",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p11",
+        "label": "Сцена 10"
+      }
+    ],
+    "desc": "Образ из сцены Guild3D.",
+    "kind": "Сцена",
+    "yaw": 3.141592653589793,
+    "sheet": false
+  },
+  {
+    "id": "quarter",
+    "title": "Интендант короля",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p22",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Лист персонажа из Visitors2D.",
+    "kind": "Нет модели",
+    "sheet": true
+  },
+  {
+    "id": "hunter",
+    "title": "Торн · охотник",
+    "cat": "Персонажи",
+    "pics": [
+      {
+        "id": "p14",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p23",
+        "label": "Референс"
+      },
+      {
+        "id": "p7",
+        "label": "Сцена 04"
+      }
+    ],
+    "desc": "Отдельная версия Thorn3D.",
+    "kind": "GLB",
+    "sheet": true,
+    "format": "thorn",
+    "uv": true,
+    "file": "Thorn3D/Thorn.glb"
+  },
+  {
+    "id": "A01_Finn",
+    "title": "Финн · A01",
+    "cat": "GuildCast",
+    "pics": [
+      {
+        "id": "p16",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Следопыт · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": true,
+    "format": "cast",
+    "uv": true,
+    "file": "A01_Finn.fbx"
+  },
+  {
+    "id": "A02_Thorn",
+    "title": "Торн · A02",
+    "cat": "GuildCast",
+    "pics": [
+      {
+        "id": "p14",
+        "label": "4 ракурса"
+      }
+    ],
+    "desc": "Охотник на чудовищ · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": true,
+    "format": "cast",
+    "uv": true,
+    "file": "A02_Thorn.fbx"
+  },
+  {
+    "id": "A03_Eira",
+    "title": "Эйра · A03",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Эльфийка-лучница · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "A03_Eira.fbx"
+  },
+  {
+    "id": "A04_Nox",
+    "title": "Нокс · A04",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Звездочёт · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "A04_Nox.fbx"
+  },
+  {
+    "id": "A05_Pip",
+    "title": "Пип · A05",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Воздухоплаватель · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "A05_Pip.fbx"
+  },
+  {
+    "id": "A06_Mara",
+    "title": "Мара · A06",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Корсар · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "A06_Mara.fbx"
+  },
+  {
+    "id": "A07_Ulf",
+    "title": "Ульф · A07",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Ледолаз · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "A07_Ulf.fbx"
+  },
+  {
+    "id": "A08_Sol",
+    "title": "Соль · A08",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Бард · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "A08_Sol.fbx"
+  },
+  {
+    "id": "H01_Borin",
+    "title": "Борин · H01",
+    "cat": "GuildCast",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "Гном · сортировка · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "H01_Borin.fbx"
+  },
+  {
+    "id": "H02_Grik",
+    "title": "Грик · H02",
+    "cat": "GuildCast",
+    "pics": [
+      {
+        "id": "p6",
+        "label": "Сцена 08"
+      }
+    ],
+    "desc": "Гоблин · упаковка · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "H02_Grik.fbx"
+  },
+  {
+    "id": "C01_Tom",
+    "title": "Повар Том · C01",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Кухня · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C01_Tom.fbx"
+  },
+  {
+    "id": "C02_Mira",
+    "title": "Мира · C02",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Алхимик · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C02_Mira.fbx"
+  },
+  {
+    "id": "C03_Lev",
+    "title": "Сэр Лев · C03",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Оружейная · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C03_Lev.fbx"
+  },
+  {
+    "id": "C04_Tess",
+    "title": "Тесс · C04",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Каменщица · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C04_Tess.fbx"
+  },
+  {
+    "id": "C05_Remi",
+    "title": "Реми · C05",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Коллекционер · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C05_Remi.fbx"
+  },
+  {
+    "id": "C06_Agnes",
+    "title": "Агнес · C06",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Архивариус · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C06_Agnes.fbx"
+  },
+  {
+    "id": "C07_Rune",
+    "title": "Рун · C07",
+    "cat": "GuildCast",
+    "pics": [],
+    "desc": "Проводник · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C07_Rune.fbx"
+  },
+  {
+    "id": "C08_Bee",
+    "title": "Би · C08",
+    "cat": "GuildCast",
+    "pics": [
+      {
+        "id": "p4",
+        "label": "Сцена 09"
+      }
+    ],
+    "desc": "Курьер гильдии · Предпросмотр из GuildCast.",
+    "kind": "FBX",
+    "sheet": false,
+    "format": "cast",
+    "uv": true,
+    "file": "C08_Bee.fbx"
+  },
+  {
+    "id": "item24",
+    "title": "Шлем",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p24",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p25",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Полый шлем со сферическим куполом.",
+    "kind": "GLB",
+    "num": 24,
+    "sheet": true,
+    "draft": true,
+    "format": "glb",
+    "uv": true,
+    "file": "HelmetStudy/Helmet.glb",
+    "uvPic": "p26"
+  },
+  {
+    "id": "item3",
+    "title": "Чешуя ящера",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p27",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p28",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Чешуя из 26 отдельных пластин.",
+    "kind": "GLB",
+    "num": 3,
+    "sheet": true,
+    "draft": true,
+    "format": "glb",
+    "uv": true,
+    "file": "ScaleStudy/Scale.glb",
+    "uvPic": "p29"
+  },
+  {
+    "id": "item19",
+    "title": "Кинжал",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p30",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p31",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Кинжал с зазубринами, кожаной обмоткой и сквозным кольцом",
+    "kind": "GLB",
+    "num": 19,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p31",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/19.glb",
+    "uvPic": "p32",
+    "camera": [
+      -0.25,
+      0.04
+    ],
+    "collection": true
+  },
+  {
+    "id": "item0",
+    "title": "Коготь зверя",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p34",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p33",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Изогнутый коготь со сколотым основанием и двумя витками шнура",
+    "kind": "GLB",
+    "num": 0,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p33",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/0.glb",
+    "uvPic": "p35",
+    "camera": [
+      -0.24,
+      0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item1",
+    "title": "Пучок перьев",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p37",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p36",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пять отдельных перьев, три очина и золотистая перевязь",
+    "kind": "GLB",
+    "num": 1,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p36",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/1.glb",
+    "uvPic": "p38",
+    "camera": [
+      -0.19,
+      0.06
+    ],
+    "collection": true
+  },
+  {
+    "id": "item2",
+    "title": "Клык вожака",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p40",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p39",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Клык с зазубренным изломом и тремя витками шнура",
+    "kind": "GLB",
+    "num": 2,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p39",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/2.glb",
+    "uvPic": "p41",
+    "camera": [
+      -0.23,
+      0.085
+    ],
+    "collection": true
+  },
+  {
+    "id": "item4",
+    "title": "Череп зверя",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p43",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p42",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Костяной обломок с углублённой глазницей и острым клювом",
+    "kind": "GLB",
+    "num": 4,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p42",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/4.glb",
+    "uvPic": "p44",
+    "camera": [
+      -0.24,
+      0.105
+    ],
+    "collection": true
+  },
+  {
+    "id": "item5",
+    "title": "Крыло мотылька",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p46",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p45",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Выгнутая перепонка с выступающими жилками",
+    "kind": "GLB",
+    "num": 5,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p45",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/5.glb",
+    "uvPic": "p47",
+    "camera": [
+      -0.23,
+      0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item6",
+    "title": "Красный гриб",
+    "cat": "Растения",
+    "pics": [
+      {
+        "id": "p49",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p48",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Четыре гриба с крапчатыми шляпками и рельефными ножками",
+    "kind": "GLB",
+    "num": 6,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p48",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Растения/Models/6.glb",
+    "uvPic": "p50",
+    "camera": [
+      -0.14,
+      0.045
+    ],
+    "collection": true
+  },
+  {
+    "id": "item7",
+    "title": "Лунный гриб",
+    "cat": "Растения",
+    "pics": [
+      {
+        "id": "p52",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p51",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Три гриба с подвёрнутыми лиловыми шляпками и золотистыми пятнами",
+    "kind": "GLB",
+    "num": 7,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p51",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Растения/Models/7.glb",
+    "uvPic": "p53",
+    "camera": [
+      -0.13,
+      0.025
+    ],
+    "collection": true
+  },
+  {
+    "id": "item8",
+    "title": "Лечебный лист",
+    "cat": "Растения",
+    "pics": [
+      {
+        "id": "p55",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p54",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "10 листьев, три цветка и пучок разветвлённых корней",
+    "kind": "GLB",
+    "num": 8,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p54",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Растения/Models/8.glb",
+    "uvPic": "p56",
+    "camera": [
+      -0.165,
+      0.045
+    ],
+    "collection": true
+  },
+  {
+    "id": "item9",
+    "title": "Морозный цветок",
+    "cat": "Растения",
+    "pics": [
+      {
+        "id": "p58",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p57",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "12 ледяных листьев, две белые звёздочки и открытые корни",
+    "kind": "GLB",
+    "num": 9,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p57",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Растения/Models/9.glb",
+    "uvPic": "p59",
+    "camera": [
+      -0.17,
+      0.038
+    ],
+    "collection": true
+  },
+  {
+    "id": "item10",
+    "title": "Сухой корень",
+    "cat": "Растения",
+    "pics": [
+      {
+        "id": "p61",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p60",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "13 скрученных древесных отростков с продольными бороздами",
+    "kind": "GLB",
+    "num": 10,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p60",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Растения/Models/10.glb",
+    "uvPic": "p62",
+    "camera": [
+      -0.175,
+      0.04
+    ],
+    "collection": true
+  },
+  {
+    "id": "item11",
+    "title": "Солнечный цвет",
+    "cat": "Растения",
+    "pics": [
+      {
+        "id": "p64",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p63",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Букет золотистых цветов с перевязью и открытыми корнями",
+    "kind": "GLB",
+    "num": 11,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p63",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Растения/Models/11.glb",
+    "uvPic": "p65",
+    "camera": [
+      -0.18,
+      0.07
+    ],
+    "collection": true
+  },
+  {
+    "id": "item12",
+    "title": "Уголь",
+    "cat": "Минералы",
+    "pics": [
+      {
+        "id": "p67",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p66",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Горка угля с осколками и холодными гранями",
+    "kind": "GLB",
+    "num": 12,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p66",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Минералы/Models/12.glb",
+    "uvPic": "p68",
+    "camera": [
+      -0.26,
+      0.22
+    ],
+    "collection": true
+  },
+  {
+    "id": "item13",
+    "title": "Серебряная руда",
+    "cat": "Минералы",
+    "pics": [
+      {
+        "id": "p70",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p69",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Крупные серебряные самородки с россыпью осколков",
+    "kind": "GLB",
+    "num": 13,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p69",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Минералы/Models/13.glb",
+    "uvPic": "p71",
+    "camera": [
+      -0.26,
+      0.22
+    ],
+    "collection": true
+  },
+  {
+    "id": "item14",
+    "title": "Золотая руда",
+    "cat": "Минералы",
+    "pics": [
+      {
+        "id": "p73",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p72",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Две глыбы золота и мелкие самородки",
+    "kind": "GLB",
+    "num": 14,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p72",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Минералы/Models/14.glb",
+    "uvPic": "p74",
+    "camera": [
+      -0.26,
+      0.21
+    ],
+    "collection": true
+  },
+  {
+    "id": "item15",
+    "title": "Аметист",
+    "cat": "Минералы",
+    "pics": [
+      {
+        "id": "p76",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p75",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Фиолетовые призмы на каменном основании",
+    "kind": "GLB",
+    "num": 15,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p75",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Минералы/Models/15.glb",
+    "uvPic": "p77",
+    "camera": [
+      -0.16,
+      0.12
+    ],
+    "collection": true
+  },
+  {
+    "id": "item16",
+    "title": "Ледяной кристалл",
+    "cat": "Минералы",
+    "pics": [
+      {
+        "id": "p79",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p78",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Веер кристаллов с инеем у основания",
+    "kind": "GLB",
+    "num": 16,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p78",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Минералы/Models/16.glb",
+    "uvPic": "p80",
+    "camera": [
+      -0.16,
+      0.1
+    ],
+    "collection": true
+  },
+  {
+    "id": "item17",
+    "title": "Кристальная жеода",
+    "cat": "Минералы",
+    "pics": [
+      {
+        "id": "p82",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p81",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Углубление с кристаллами и цельная каменная стенка",
+    "kind": "GLB",
+    "num": 17,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p81",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Минералы/Models/17.glb",
+    "uvPic": "p83",
+    "camera": [
+      -0.18,
+      0.075
+    ],
+    "collection": true
+  },
+  {
+    "id": "item18",
+    "title": "Железный меч",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p85",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p84",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Железный клинок с продольной гранью, крестовина и круглое навершие",
+    "kind": "GLB",
+    "num": 18,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p84",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/18.glb",
+    "uvPic": "p86",
+    "camera": [
+      -0.26,
+      0.06
+    ],
+    "collection": true
+  },
+  {
+    "id": "item20",
+    "title": "Топор",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p88",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p87",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Дугообразное лезвие и деревянная рукоять с обмоткой",
+    "kind": "GLB",
+    "num": 20,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p87",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/20.glb",
+    "uvPic": "p89",
+    "camera": [
+      -0.21,
+      0.05
+    ],
+    "collection": true
+  },
+  {
+    "id": "item21",
+    "title": "Копьё",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p91",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p90",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Круглое древко с листовидным наконечником и красными лентами",
+    "kind": "GLB",
+    "num": 21,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p90",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/21.glb",
+    "uvPic": "p92",
+    "camera": [
+      -0.16,
+      0.07
+    ],
+    "collection": true
+  },
+  {
+    "id": "item22",
+    "title": "Охотничий лук",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p94",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p93",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Гнутая дуга с тетивой и перевязью",
+    "kind": "GLB",
+    "num": 22,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p93",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/22.glb",
+    "uvPic": "p95",
+    "camera": [
+      -0.23,
+      0.05
+    ],
+    "collection": true
+  },
+  {
+    "id": "item23",
+    "title": "Арбалет",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p97",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p96",
+        "label": "Карточка 2D"
+      },
+      {
+        "id": "p98",
+        "label": "Исходный лист"
+      }
+    ],
+    "desc": "Изогнутые плечи и тетива на деревянном ложе",
+    "kind": "GLB",
+    "num": 23,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p96",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/23.glb",
+    "uvPic": "p99",
+    "camera": [
+      -0.2,
+      0.075
+    ],
+    "collection": true
+  },
+  {
+    "id": "item25",
+    "title": "Красный щит",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p101",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p100",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Выпуклый щит с красным полотнищем и рукоятью на обороте",
+    "kind": "GLB",
+    "num": 25,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p100",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/25.glb",
+    "uvPic": "p102",
+    "camera": [
+      -0.23,
+      0.065
+    ],
+    "collection": true
+  },
+  {
+    "id": "item26",
+    "title": "Латная перчатка",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p104",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p103",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Латная перчатка с отдельными пальцами и поясом на запястье",
+    "kind": "GLB",
+    "num": 26,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p103",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/26.glb",
+    "uvPic": "p105",
+    "camera": [
+      -0.38,
+      0.06
+    ],
+    "collection": true
+  },
+  {
+    "id": "item27",
+    "title": "Сапоги",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p107",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p106",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пара сапог с углублениями под манжетами и боковыми пряжками",
+    "kind": "GLB",
+    "num": 27,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p106",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/27.glb",
+    "uvPic": "p108",
+    "camera": [
+      -0.45,
+      0.21
+    ],
+    "collection": true
+  },
+  {
+    "id": "item28",
+    "title": "Кольчуга",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p110",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p109",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Свёрток кольчуги под двумя ремнями",
+    "kind": "GLB",
+    "num": 28,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p109",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/28.glb",
+    "uvPic": "p111",
+    "camera": [
+      -0.28,
+      0.1
+    ],
+    "collection": true
+  },
+  {
+    "id": "item29",
+    "title": "Верёвка",
+    "cat": "Снаряжение",
+    "pics": [
+      {
+        "id": "p113",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p112",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Перевязанные витки каната и свободный конец",
+    "kind": "GLB",
+    "num": 29,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p112",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Снаряжение/Models/29.glb",
+    "uvPic": "p114",
+    "camera": [
+      -0.18,
+      0.11
+    ],
+    "collection": true
+  },
+  {
+    "id": "item30",
+    "title": "Стейк рогача",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p116",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p115",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Стейк без рога · Мраморный срез с обеих сторон",
+    "kind": "GLB",
+    "num": 30,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p115",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/30.glb",
+    "uvPic": "p117",
+    "camera": [
+      -0.26,
+      0.67
+    ],
+    "collection": true
+  },
+  {
+    "id": "item31",
+    "title": "Рёбра зверя",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p119",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p118",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Цвет, нормали и шероховатость",
+    "kind": "GLB",
+    "num": 31,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p118",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/31.glb",
+    "uvPic": "p120",
+    "camera": [
+      -0.26,
+      0.125
+    ],
+    "collection": true
+  },
+  {
+    "id": "item32",
+    "title": "Пряное мясо",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p122",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p121",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Цвет, нормали и шероховатость",
+    "kind": "GLB",
+    "num": 32,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p121",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/32.glb",
+    "uvPic": "p123",
+    "camera": [
+      -0.26,
+      0.125
+    ],
+    "collection": true
+  },
+  {
+    "id": "item33",
+    "title": "Лапка грифона",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p125",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p124",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Две детали · 32 объёмных пера",
+    "kind": "GLB",
+    "num": 33,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p124",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/33.glb",
+    "uvPic": "p126",
+    "camera": [
+      -0.26,
+      0.125
+    ],
+    "collection": true
+  },
+  {
+    "id": "item34",
+    "title": "Крыло грифона",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p128",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p127",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "30 объёмных перьев · Маховые и кроющие",
+    "kind": "GLB",
+    "num": 34,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p127",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/34.glb",
+    "uvPic": "p129",
+    "camera": [
+      -0.26,
+      0.125
+    ],
+    "collection": true
+  },
+  {
+    "id": "item35",
+    "title": "Филе ящера",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p131",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p130",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Три филе с чешуйчатой кожей",
+    "kind": "GLB",
+    "num": 35,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p130",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/35.glb",
+    "uvPic": "p132",
+    "camera": [
+      -0.26,
+      0.125
+    ],
+    "collection": true
+  },
+  {
+    "id": "item36",
+    "title": "Жир ящера",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p134",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p133",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Три ломтя со слоями жира и мяса",
+    "kind": "GLB",
+    "num": 36,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p133",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/36.glb",
+    "uvPic": "p135",
+    "camera": [
+      -0.26,
+      0.28
+    ],
+    "collection": true
+  },
+  {
+    "id": "item37",
+    "title": "Охотничьи колбаски",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p137",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p136",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Четыре колбаски с перевязками",
+    "kind": "GLB",
+    "num": 37,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p136",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/37.glb",
+    "uvPic": "p138",
+    "camera": [
+      -0.26,
+      0.125
+    ],
+    "collection": true
+  },
+  {
+    "id": "item38",
+    "title": "Кусочки мяса",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p140",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p139",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "11 отдельных кубиков",
+    "kind": "GLB",
+    "num": 38,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p139",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/38.glb",
+    "uvPic": "p141",
+    "camera": [
+      -0.26,
+      0.47
+    ],
+    "collection": true
+  },
+  {
+    "id": "item39",
+    "title": "Окорок зверя",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p143",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p142",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Окорок с полой костью",
+    "kind": "GLB",
+    "num": 39,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p142",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/39.glb",
+    "uvPic": "p144",
+    "camera": [
+      -0.26,
+      0.125
+    ],
+    "collection": true
+  },
+  {
+    "id": "item40",
+    "title": "Рёбра вожака",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p146",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p145",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Шесть изогнутых рёбер с костным мозгом",
+    "kind": "GLB",
+    "num": 40,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p145",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/40.glb",
+    "uvPic": "p147",
+    "camera": [
+      -0.26,
+      0.18
+    ],
+    "collection": true
+  },
+  {
+    "id": "item41",
+    "title": "Хвост ящера",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p149",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p148",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Сегментированный хвост с мясным срезом",
+    "kind": "GLB",
+    "num": 41,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p148",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/41.glb",
+    "uvPic": "p150",
+    "camera": [
+      -0.055,
+      0.05
+    ],
+    "collection": true
+  },
+  {
+    "id": "item42",
+    "title": "Мешочек бобов",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p152",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p151",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Собранный край, два витка бечёвки и 12 отдельных бобов",
+    "kind": "GLB",
+    "num": 42,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p151",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/42.glb",
+    "uvPic": "p153",
+    "camera": [
+      -0.26,
+      0.28
+    ],
+    "collection": true
+  },
+  {
+    "id": "item43",
+    "title": "Вяленое мясо",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p155",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p154",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пять полос с неровным краем",
+    "kind": "GLB",
+    "num": 43,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p154",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/43.glb",
+    "uvPic": "p156",
+    "camera": [
+      -0.26,
+      0.09
+    ],
+    "collection": true
+  },
+  {
+    "id": "item44",
+    "title": "Грудинка зверя",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p158",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p157",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Слои мяса и жира под округлой коркой",
+    "kind": "GLB",
+    "num": 44,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p157",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/44.glb",
+    "uvPic": "p159",
+    "camera": [
+      -0.26,
+      0.25
+    ],
+    "collection": true
+  },
+  {
+    "id": "item45",
+    "title": "Мозговая кость",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p161",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p160",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Мраморный срез и кольцо с углублением",
+    "kind": "GLB",
+    "num": 45,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p160",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/45.glb",
+    "uvPic": "p162",
+    "camera": [
+      -0.055,
+      0.765
+    ],
+    "collection": true
+  },
+  {
+    "id": "item46",
+    "title": "Сердце зверя",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p164",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p163",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пять полых сосудов и две рельефные ветви",
+    "kind": "GLB",
+    "num": 46,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p163",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/46.glb",
+    "uvPic": "p165",
+    "camera": [
+      -0.26,
+      0.105
+    ],
+    "collection": true
+  },
+  {
+    "id": "item47",
+    "title": "Печень зверя",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p167",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p166",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Четыре отдельные доли",
+    "kind": "GLB",
+    "num": 47,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p166",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/47.glb",
+    "uvPic": "p168",
+    "camera": [
+      -0.26,
+      0.19
+    ],
+    "collection": true
+  },
+  {
+    "id": "item48",
+    "title": "Язык зверя",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p171",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p169",
+        "label": "Карточка 2D"
+      },
+      {
+        "id": "p172",
+        "label": "4 вида модели"
+      },
+      {
+        "id": "p170",
+        "label": "Исходный лист"
+      }
+    ],
+    "desc": "Силуэт по карточке 2D, фактура с технического листа",
+    "kind": "GLB",
+    "num": 48,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p169",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/48.glb",
+    "uvPic": "p173",
+    "camera": [
+      -0.26,
+      0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item49",
+    "title": "Рога быка",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p175",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p174",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Два загнутых внутрь рога и тёмная шерсть между основаниями",
+    "kind": "GLB",
+    "num": 49,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p174",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/49.glb",
+    "uvPic": "p176",
+    "camera": [
+      -0.15,
+      0.06
+    ],
+    "collection": true
+  },
+  {
+    "id": "item50",
+    "title": "Клыки кабана",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p178",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p177",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пара клыков с красными метками и верёвочными обмотками",
+    "kind": "GLB",
+    "num": 50,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p177",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/50.glb",
+    "uvPic": "p179",
+    "camera": [
+      -0.16,
+      0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item51",
+    "title": "Когти чудовища",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p181",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p180",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Три тёмных когтя с бронзовым отливом в рыжей меховой муфте",
+    "kind": "GLB",
+    "num": 51,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p180",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/51.glb",
+    "uvPic": "p182",
+    "camera": [
+      -0.16,
+      0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item52",
+    "title": "Пятнистая шкура",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p184",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p183",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пятнистый мех, кожаная изнанка и четыре лапы с когтями",
+    "kind": "GLB",
+    "num": 52,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p183",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/52.glb",
+    "uvPic": "p185",
+    "camera": [
+      -0.19,
+      0.05
+    ],
+    "collection": true
+  },
+  {
+    "id": "item53",
+    "title": "Белый мех",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p187",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p186",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Светлые пряди с охристой перевязью",
+    "kind": "GLB",
+    "num": 53,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p186",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/53.glb",
+    "uvPic": "p188",
+    "camera": [
+      -0.21,
+      0.1
+    ],
+    "collection": true
+  },
+  {
+    "id": "item54",
+    "title": "Кожа ящера",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p190",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p189",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Свёрнутая кожа со спиральным срезом и двойной перевязью",
+    "kind": "GLB",
+    "num": 54,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p189",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/54.glb",
+    "uvPic": "p191",
+    "camera": [
+      -0.27,
+      0.5
+    ],
+    "collection": true
+  },
+  {
+    "id": "item55",
+    "title": "Красная чешуя",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p193",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p192",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Веер из 25 отдельных выгнутых пластин",
+    "kind": "GLB",
+    "num": 55,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p192",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/55.glb",
+    "uvPic": "p194",
+    "camera": [
+      -0.18,
+      0.075
+    ],
+    "collection": true
+  },
+  {
+    "id": "item56",
+    "title": "Пёстрые перья",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p196",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p195",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Три основных пера, боковое перо и перевязь",
+    "kind": "GLB",
+    "num": 56,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p195",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/56.glb",
+    "uvPic": "p197",
+    "camera": [
+      -0.16,
+      0.07
+    ],
+    "collection": true
+  },
+  {
+    "id": "item57",
+    "title": "Лапа хищника",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p199",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p198",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Три золотистых пальца с тёмными изогнутыми когтями",
+    "kind": "GLB",
+    "num": 57,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p198",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/57.glb",
+    "uvPic": "p200",
+    "camera": [
+      -0.18,
+      0.12
+    ],
+    "collection": true
+  },
+  {
+    "id": "item58",
+    "title": "Кости зверя",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p202",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p201",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Связка изогнутых рёбер с округлыми головками",
+    "kind": "GLB",
+    "num": 58,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p201",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/58.glb",
+    "uvPic": "p203",
+    "camera": [
+      -0.19,
+      0.1
+    ],
+    "collection": true
+  },
+  {
+    "id": "item59",
+    "title": "Череп дракончика",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p205",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p204",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Череп с углублёнными глазницами и изогнутыми зубами",
+    "kind": "GLB",
+    "num": 59,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p204",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/59.glb",
+    "uvPic": "p206",
+    "camera": [
+      -0.17,
+      0.065
+    ],
+    "collection": true
+  },
+  {
+    "id": "item60",
+    "title": "Спинные шипы",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p208",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p207",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пять спинных шипов с зубчатыми основаниями и два малых отростка",
+    "kind": "GLB",
+    "num": 60,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p207",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/60.glb",
+    "uvPic": "p209",
+    "camera": [
+      -0.2,
+      0.22
+    ],
+    "collection": true
+  },
+  {
+    "id": "item61",
+    "title": "Крыло летучей мыши",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p211",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p210",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Перепонка с разрывами, выступающими лучами и когтем",
+    "kind": "GLB",
+    "num": 61,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p210",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/61.glb",
+    "uvPic": "p212",
+    "camera": [
+      -0.18,
+      0.04
+    ],
+    "collection": true
+  },
+  {
+    "id": "item62",
+    "title": "Выделанная кожа",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p214",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p213",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Два рулона выделанной кожи с двойной перевязью",
+    "kind": "GLB",
+    "num": 62,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p213",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/62.glb",
+    "uvPic": "p215",
+    "camera": [
+      0.48,
+      0.115
+    ],
+    "collection": true
+  },
+  {
+    "id": "item63",
+    "title": "Обломки костей",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p217",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p216",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Четыре пористых осколка с неровными изломами",
+    "kind": "GLB",
+    "num": 63,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p216",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/63.glb",
+    "uvPic": "p218",
+    "camera": [
+      -0.15,
+      0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item64",
+    "title": "Панцирь чудовища",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p220",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p219",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пять выгнутых пластин с зубчатыми краями",
+    "kind": "GLB",
+    "num": 64,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p219",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/64.glb",
+    "uvPic": "p221",
+    "camera": [
+      -0.26,
+      0.1
+    ],
+    "collection": true
+  },
+  {
+    "id": "item65",
+    "title": "Золотые рога",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p223",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p222",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пара круглых рогов с полыми золотыми втулками",
+    "kind": "GLB",
+    "num": 65,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p222",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/65.glb",
+    "uvPic": "p224",
+    "camera": [
+      -0.14,
+      -0.095
+    ],
+    "collection": true
+  },
+  {
+    "id": "item66",
+    "title": "Голубая слизь",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p226",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p225",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Капля, растекающееся основание и четыре пузырька",
+    "kind": "GLB",
+    "num": 66,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p225",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/66.glb",
+    "uvPic": "p227",
+    "camera": [
+      -0.26,
+      0.27
+    ],
+    "collection": true
+  },
+  {
+    "id": "item67",
+    "title": "Болотная слизь",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p229",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p228",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пузырь с волнистой горловиной, узлом и двумя подтёками",
+    "kind": "GLB",
+    "num": 67,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p228",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/67.glb",
+    "uvPic": "p230",
+    "camera": [
+      -0.19,
+      0.12
+    ],
+    "collection": true
+  },
+  {
+    "id": "item68",
+    "title": "Ядовитая железа",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p232",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p231",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Семь долей, три капли и оплетающие жгуты",
+    "kind": "GLB",
+    "num": 68,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p231",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/68.glb",
+    "uvPic": "p233",
+    "camera": [
+      -0.21,
+      0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item69",
+    "title": "Глаза чудовища",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p235",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p234",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Три выпуклых глаза и 11 изогнутых шипов",
+    "kind": "GLB",
+    "num": 69,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p234",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/69.glb",
+    "uvPic": "p236",
+    "camera": [
+      -0.16,
+      0.06
+    ],
+    "collection": true
+  },
+  {
+    "id": "item70",
+    "title": "Магическое ядро",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p238",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p237",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Рунический кристалл в костяных захватах",
+    "kind": "GLB",
+    "num": 70,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p237",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/70.glb",
+    "uvPic": "p239",
+    "camera": [
+      -0.15,
+      0.065
+    ],
+    "collection": true
+  },
+  {
+    "id": "item71",
+    "title": "Огненная печень",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p241",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p240",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Две доли и три огненных подтёка",
+    "kind": "GLB",
+    "num": 71,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p240",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/71.glb",
+    "uvPic": "p242",
+    "camera": [
+      -0.26,
+      0.14
+    ],
+    "collection": true
+  },
+  {
+    "id": "item72",
+    "title": "Сердце чудовища",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p244",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p243",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Шесть полых сосудов и две рельефные ветви",
+    "kind": "GLB",
+    "num": 72,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p243",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/72.glb",
+    "uvPic": "p245",
+    "camera": [
+      -0.26,
+      0.135
+    ],
+    "collection": true
+  },
+  {
+    "id": "item73",
+    "title": "Ядовитый клык",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p247",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p246",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Изогнутый клык с зелёной вершиной и чешуйчатым корнем",
+    "kind": "GLB",
+    "num": 73,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p246",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/73.glb",
+    "uvPic": "p248",
+    "camera": [
+      -0.18,
+      0.075
+    ],
+    "collection": true
+  },
+  {
+    "id": "item74",
+    "title": "Паучий шёлк",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p250",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p249",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Кокон со свободными петлями паучьего шёлка",
+    "kind": "GLB",
+    "num": 74,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p249",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/74.glb",
+    "uvPic": "p251",
+    "camera": [
+      -0.23,
+      0.06
+    ],
+    "collection": true
+  },
+  {
+    "id": "item75",
+    "title": "Яйцо дракончика",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p253",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p252",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Пятнистая скорлупа в венце из 16 листьев",
+    "kind": "GLB",
+    "num": 75,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p252",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/75.glb",
+    "uvPic": "p254",
+    "camera": [
+      -0.26,
+      0.19
+    ],
+    "collection": true
+  },
+  {
+    "id": "item76",
+    "title": "Кристальная кость",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p256",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p255",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Раскол с двумя кристаллами и цельная задняя стенка",
+    "kind": "GLB",
+    "num": 76,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p255",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/76.glb",
+    "uvPic": "p257",
+    "camera": [
+      -0.21,
+      0.045
+    ],
+    "collection": true
+  },
+  {
+    "id": "item77",
+    "title": "Кровь чудовища",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p259",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p258",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Флакон с пробкой, двумя витками шнура и клыком",
+    "kind": "GLB",
+    "num": 77,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p258",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/77.glb",
+    "uvPic": "p260",
+    "camera": [
+      -0.18,
+      0.1
+    ],
+    "collection": true
+  },
+  {
+    "id": "item78",
+    "title": "Ледяные перья",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p262",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p261",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Веер из двенадцати перьев с перевязью",
+    "kind": "GLB",
+    "num": 78,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p261",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/78.glb",
+    "uvPic": "p263",
+    "camera": [
+      -0.15,
+      0.06
+    ],
+    "collection": true
+  },
+  {
+    "id": "item79",
+    "title": "Ледяная железа",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p265",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p264",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Ледяная железа с полым патрубком и сосульками",
+    "kind": "GLB",
+    "num": 79,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p264",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/79.glb",
+    "uvPic": "p266",
+    "camera": [
+      -0.29,
+      -0.08
+    ],
+    "collection": true
+  },
+  {
+    "id": "item80",
+    "title": "Огненная плоть",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p268",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p267",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Оплавленные края и отдельная капля",
+    "kind": "GLB",
+    "num": 80,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p267",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/80.glb",
+    "uvPic": "p269",
+    "camera": [
+      -0.39,
+      0.42
+    ],
+    "collection": true
+  },
+  {
+    "id": "item81",
+    "title": "Теневой рог",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p271",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p270",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Изогнутый рог с ломаным раструбом и теневыми потоками",
+    "kind": "GLB",
+    "num": 81,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p270",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/81.glb",
+    "uvPic": "p272",
+    "camera": [
+      -0.35,
+      -0.075
+    ],
+    "collection": true
+  },
+  {
+    "id": "item82",
+    "title": "Синяя чешуя",
+    "cat": "Трофеи",
+    "pics": [
+      {
+        "id": "p274",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p273",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "44 отдельные чешуйки на сводчатой основе, два каскада с боковыми щитками",
+    "kind": "GLB",
+    "num": 82,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p273",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Трофеи/Models/82.glb",
+    "uvPic": "p275",
+    "camera": [
+      -0.17,
+      0.065
+    ],
+    "collection": true
+  },
+  {
+    "id": "item83",
+    "title": "Золотой жир",
+    "cat": "Провизия",
+    "pics": [
+      {
+        "id": "p277",
+        "label": "4 ракурса"
+      },
+      {
+        "id": "p276",
+        "label": "Карточка 2D"
+      }
+    ],
+    "desc": "Закрученная основа с пятью шипами и тремя подтёками",
+    "kind": "GLB",
+    "num": 83,
+    "sheet": true,
+    "draft": true,
+    "thumb": "p276",
+    "format": "glb",
+    "uv": true,
+    "file": "Collection/Провизия/Models/83.glb",
+    "uvPic": "p278",
+    "camera": [
+      -0.17,
+      0.08
+    ],
+    "collection": true
+  }
+]

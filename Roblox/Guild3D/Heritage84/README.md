@@ -22,7 +22,7 @@
 
 ## Сборка и проверки
 
-Команды выполняются из Heritage84. Нужны Node с zstd, sharp, готовые материалы и bundle.json из Heritage, GLB из Review и HeritageWeb84/Cast. Для автономного теста Luau используется luau-web 1.5.1 из кэша проекта. Переменная LUAU_WEB_PATH может указывать на его src/index.js.
+Команды выполняются из Heritage84. Нужны Node с zstd, sharp, готовые материалы и bundle.json из Heritage, GLB из Review и HeritageWeb84/Cast. Установите sharp и luau-web 1.5.1 командой `node tools/setup-lootkeeper.cjs` из корня репозитория. Переменная LUAU_WEB_PATH может указывать на его src/index.js.
 
 ```powershell
 node bake.mjs

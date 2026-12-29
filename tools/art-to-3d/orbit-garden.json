@@ -1,0 +1,111 @@
+{
+  "id": "orbit-garden",
+  "references": [
+    "art/overviews/01-orbit.png",
+    "art/concepts/01-orbit.png"
+  ],
+  "camera": {
+    "height": 26.8,
+    "distance": 29.7,
+    "projection": "orthographic"
+  },
+  "defaults": {
+    "triangleLimit": 1000,
+    "sheetSize": 1024
+  },
+  "assets": [
+    {
+      "id": "bed",
+      "name": "Грядка",
+      "subject": "Одна низкая квадратная рамка с тёмной землёй, бронзовыми уголками и свободным местом для растений. Взять форму с первого ряда цветников. Без цветов и сорняков.",
+      "clips": [],
+      "direction": "Image 1 = gameplay art direction and object reference. Image 2 = finish and painted material quality. Extract the empty square flower bed frame from image 1 first row left (remove all flowers). Four low straight walnut rails with round bevels, one board per side, lustrous honey brass L-shaped caps at 4 corners with little recessed hex bolts. A single tiny raised golden honeycomb medallion centered on the front rail ONLY distinguishes front. Flush level plain dark warm chocolate soil inside rim. Underside closed by wooden planks. No legs or feet. Show the elevation views as long low thin rectangles. Last two views as perfect squares. Width about seven times height. Premium hand-painted stylized 3D game asset model sheet. Navy #121C35 uniform backdrop. Top row straight-on front, rear, left side. Bottom row right side, looking straight down, looking straight up from underneath. Six isolated complete subjects centered in the cells. No text.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "weed",
+      "name": "Сорняк",
+      "subject": "Один живой космический сорняк с цепкими корнями и двумя выразительными боковыми листьями. Корни удерживают его на месте. Листья свободны для замаха и шуточной потасовки с соседним экземпляром. Без грядки.",
+      "clips": [
+        "Sway",
+        "Fight"
+      ],
+      "direction": "Image 1 = gameplay art direction and object reference. Image 2 = finish and painted material quality. Invent an original little sparring thistle in this illustrated space-garden universe. One plant, no pot. Squat plum-purple glossy onion bulb body with a mischievous face painted high on its front: two big luminous honey-yellow oval eyes with tiny slanted dark brows, tiny toothy crooked grin. A swept tuft of 3 magenta pointed leaf blades on top. TWO long flexible separate turquoise-green lateral leaves like cartoon arms reaching outward left and right, each a single slightly serrated curled blade raised at tips like a sparring pose, golden lime midrib. Three or four stubby curling violet roots forming low feet. No human hands, no gloves. Powerful clean readable shapes with plant veins, warm rim. Face on front only. Show one and the same character upright in same neutral action-ready pose, six projections, fully exposed limbs. Keep total width slightly wider than height. Premium hand-painted stylized 3D game asset model sheet. Navy #121C35 uniform backdrop. Top row straight-on front, rear, left side. Bottom row right side, looking straight down, looking straight up from underneath. Six isolated complete subjects centered in the cells. No text.",
+      "sheetFrame": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "soil",
+      "name": "Вскопанная земля",
+      "subject": "Одна рыхлая насыпь с крупными мягкими комочками, бороздами и местом для семечка. Без рамки и растений. Предусмотреть сухой и влажный вид.",
+      "clips": [],
+      "direction": "Image 1 = gameplay art direction and object reference. Image 2 = finish and painted material quality. Design the tilled soil insert for the frame in image 1. One low roughly square rounded pillow of rich brown, freshly turned chunky soil with THREE distinct parallel plump furrows running front to back and a shallow planting dimple at center. Rounded edge, scattered small lighter chestnut earth clods, a few tan stones and tiny flecks of gold mica. Flat darker underside. Tactile painted soil. Only this object. No wood border, grass, plant, seeds, or container. Top and underside square. Front and back show 3 bumps. The two sides show a long ridge. Premium hand-painted stylized 3D game asset model sheet. Navy #121C35 uniform backdrop. Top row straight-on front, rear, left side. Bottom row right side, looking straight down, looking straight up from underneath. Six isolated complete subjects centered in the cells. No text.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "sprout",
+      "name": "Росток",
+      "subject": "Один молодой росток с парой листьев и маленьким закрытым бутоном. Та же ботаника, что у белой астры. После полива листья поднимаются. Без грядки и горшка.",
+      "references": [
+        "art/orbit-pair/flower.png"
+      ],
+      "clips": [
+        "Grow"
+      ],
+      "direction": "Image 1 = gameplay art direction and object reference. Image 2 = finish and painted material quality. Design a baby stage of the plant in third reference. A short slightly curved upright jade stem cut flat at ground level, with exactly TWO large plump, gently folded glossy heart-shaped green leaves reaching left and right, prominent curved glowing chartreuse veins and luminous rims, topped by ONE small closed teardrop-shaped pearl white flower bud with warm gold inner light peeking through a narrow petal seam and a little emerald calyx at base. Left leaf lower than right. Keep a very clean silhouette. Single stem. No orbit, no soil, no roots, no open bloom, no bugs, no background decorations. Show the narrow side profiles, top and underside. Premium hand-painted stylized 3D game asset model sheet. Navy #121C35 uniform backdrop. Top row straight-on front, rear, left side. Bottom row right side, looking straight down, looking straight up from underneath. Six isolated complete subjects centered in the cells. No text.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "plotStates": [
+    {
+      "step": 0,
+      "layers": [
+        "bed",
+        "weed"
+      ]
+    },
+    {
+      "step": 1,
+      "layers": [
+        "bed",
+        "soil"
+      ]
+    },
+    {
+      "step": 4,
+      "layers": [
+        "bed",
+        "sprout"
+      ],
+      "variant": "dry"
+    },
+    {
+      "step": 2,
+      "layers": [
+        "bed",
+        "sprout"
+      ],
+      "variant": "watered"
+    },
+    {
+      "step": 3,
+      "layers": [
+        "bed"
+      ],
+      "existingModel": "art/orbit-pair/flower.glb"
+    }
+  ],
+  "title": "Орбита нектара",
+  "recipeDir": "garden"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "orbit-stations",
+  "title": "Орбита нектара",
+  "recipeDir": "stations",
+  "references": [
+    "art/overviews/01-orbit.png",
+    "art/concepts/01-orbit.png"
+  ],
+  "camera": {
+    "height": 26.8,
+    "distance": 29.7,
+    "projection": "orthographic"
+  },
+  "defaults": {
+    "triangleLimit": 1000,
+    "sheetSize": 1024
+  },
+  "assets": [
+    {
+      "id": "well",
+      "name": "Колодец",
+      "region": [
+        721,
+        507,
+        90,
+        98
+      ],
+      "subject": "Предмет «Колодец». Область на общем виде в пикселях [x, y, ширина, высота] — 721, 507, 90, 98.",
+      "triangleLimit": 1000,
+      "clips": [
+        "Flow"
+      ],
+      "direction": "Image 1 defines the selected object. Image 2 defines the hand-painted finish, richness of materials and colors. The little water well between the garden beds, lifted from image 1. Squat circular stone cylinder with two staggered courses of chunky warm grey lavender stone blocks, a ring of capstones around an open pool of luminous turquoise water and concentric ripples. Two simple upright mahogany posts with chunky brass caps, one horizontal curved wooden beam joining them. A short golden spigot at the very center hanging from beam pours a slim vertical cyan stream into center of water. Open top. No roof, no bucket, no crane, no rope or plants. Show the top projection with the beam across center horizontally, bottom circular stone paving. Premium stylized mobile game model sheet of a single game asset. Provide exactly 6 isolated views on flat navy #101b35. No perspective. Three columns of two rows. First row FRONT straight-on, BACK straight-on, LEFT profile facing left. Bottom row RIGHT profile facing right, TOP directly overhead, BOTTOM directly underneath. Same asset and same proportions and materials in every view. Separate views with clean margins. No cast shadows, text, frame or labels. Square canvas.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "market",
+      "name": "Лавка мёда",
+      "region": [
+        529,
+        0,
+        188,
+        168
+      ],
+      "subject": "Предмет «Лавка мёда». Область на общем виде в пикселях [x, y, ширина, высота] — 529, 0, 188, 168.",
+      "triangleLimit": 2200,
+      "clips": [],
+      "direction": "Image 1 defines the selected object. Image 2 defines the hand-painted finish, richness of materials and colors. The red market shop at top left in image 1. Tiny freestanding square wooden market booth with a pointed swept-up four-sided red berry fabric tent roof, gold seams and gold finial, striped red and vanilla scalloped front awning, circular golden honeycomb sign on the front. Honey-yellow jars on the counter, dark open selling window behind, two timber posts on front corners, timber plank base and plank back. Only a few clean details, chunky, no merchandise on ground. No wheels or people. Premium stylized mobile game model sheet of a single game asset. Provide exactly 6 isolated views on flat navy #101b35. No perspective. Three columns of two rows. First row FRONT straight-on, BACK straight-on, LEFT profile facing left. Bottom row RIGHT profile facing right, TOP directly overhead, BOTTOM directly underneath. Same asset and same proportions and materials in every view. Separate views with clean margins. No cast shadows, text, frame or labels. Square canvas.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "workshop",
+      "name": "Мастерская улучшений",
+      "region": [
+        708,
+        0,
+        146,
+        170
+      ],
+      "subject": "Предмет «Мастерская улучшений». Область на общем виде в пикселях [x, y, ширина, высота] — 708, 0, 146, 170.",
+      "triangleLimit": 2500,
+      "clips": [],
+      "direction": "Image 1 defines the selected object. Image 2 defines the hand-painted finish, richness of materials and colors. The squat interplanetary upgrade workshop in the top middle in image 1. Ivory ceramic barrel-shaped space pod with a broad round low dome, bronze ribbing, golden bolted trim, two short dark exhaust chimneys with brass rims, centered circular bronze medallion bearing luminous crossed hammer and wrench above an arched orange lit double door, two short front steps. One small glowing porthole on each side. Riveted copper pipe on back. No tools or crates on ground. Very readable chunky silhouette. Premium stylized mobile game model sheet of a single game asset. Provide exactly 6 isolated views on flat navy #101b35. No perspective. Three columns of two rows. First row FRONT straight-on, BACK straight-on, LEFT profile facing left. Bottom row RIGHT profile facing right, TOP directly overhead, BOTTOM directly underneath. Same asset and same proportions and materials in every view. Separate views with clean margins. No cast shadows, text, frame or labels. Square canvas.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "nursery",
+      "name": "Лавка семян",
+      "region": [
+        850,
+        0,
+        154,
+        168
+      ],
+      "subject": "Предмет «Лавка семян». Область на общем виде в пикселях [x, y, ширина, высота] — 850, 0, 154, 168.",
+      "triangleLimit": 2500,
+      "clips": [],
+      "direction": "Image 1 defines the selected object. Image 2 defines the hand-painted finish, richness of materials and colors. The little seed shop at top right in image 1. A round blue-teal glass botanical observatory dome with golden ribs, amber glass glowing lower windows with leafy plants behind glass, gold solar finial on apex. A dark round badge depicting a vivid lime green sprout over the centered brass-framed arched double door with two steps. 2 large potted plants flanking the entrance. Elegant restrained vines with a few pink blossoms along the equator. Clear iconic glasshouse silhouette. Premium stylized mobile game model sheet of a single game asset. Provide exactly 6 isolated views on flat navy #101b35. No perspective. Three columns of two rows. First row FRONT straight-on, BACK straight-on, LEFT profile facing left. Bottom row RIGHT profile facing right, TOP directly overhead, BOTTOM directly underneath. Same asset and same proportions and materials in every view. Separate views with clean margins. No cast shadows, text, frame or labels. Square canvas.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "jar",
+      "name": "Банка мёда",
+      "region": [
+        553,
+        119,
+        78,
+        40
+      ],
+      "subject": "Предмет «Банка мёда». Область на общем виде в пикселях [x, y, ширина, высота] — 553, 119, 78, 40.",
+      "triangleLimit": 1000,
+      "clips": [],
+      "direction": "Image 1 defines the selected object. Image 2 defines the hand-painted finish, richness of materials and colors. One small transparent jar of amber honey from the shop and honey jar worn at belt by fox in image 2. Standing squat rounded glass deco jar, gently bulging shoulders, thick clear glass base, cork stopper with shiny brass collar, full of rich translucent orange-gold honey. One embossed golden triple honeycomb emblem on the front only. Fine cream specular glints on glass, a few suspended bubbles. Bottom is a clear circular foot. No handle or strap, no text, label, ribbon, wings or drips. Premium stylized mobile game model sheet of a single game asset. Provide exactly 6 isolated views on flat navy #101b35. No perspective. Three columns of two rows. First row FRONT straight-on, BACK straight-on, LEFT profile facing left. Bottom row RIGHT profile facing right, TOP directly overhead, BOTTOM directly underneath. Same asset and same proportions and materials in every view. Separate views with clean margins. No cast shadows, text, frame or labels. Square canvas.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "seeds",
+      "name": "Мешочек семян",
+      "region": [
+        852,
+        10,
+        153,
+        158
+      ],
+      "subject": "Предмет «Мешочек семян». Область на общем виде в пикселях [x, y, ширина, высота] — 852, 10, 153, 158.",
+      "triangleLimit": 1000,
+      "clips": [],
+      "direction": "Image 1 defines the selected object. Image 2 defines the hand-painted finish, richness of materials and colors. Design one little squat pear-shaped burlap pouch of seeds sold at the sprout shop at top right in image 1. Soft warm tan woven linen, cinched dark green cord and small golden hex buckle at front of gathered neck, little tied pleated ruffle on top, centered circular sewn dark green patch with two lime-green sprout leaves on front, curved seam on back, rounded base. Readable toy silhouette, no lettering. No other objects, no loose grains or plants growing out of the top. Premium stylized mobile game model sheet of a single game asset. Provide exactly 6 isolated views on flat navy #101b35. No perspective. Three columns of two rows. First row FRONT straight-on, BACK straight-on, LEFT profile facing left. Bottom row RIGHT profile facing right, TOP directly overhead, BOTTOM directly underneath. Same asset and same proportions and materials in every view. Separate views with clean margins. No cast shadows, text, frame or labels. Square canvas.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

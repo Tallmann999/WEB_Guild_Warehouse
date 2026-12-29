@@ -1,2 +1,6 @@
 # Local asset-preview process output; source PNGs and QA images stay tracked.
 /dist/assets/New Sprites/previews/preview-server*.log
+
+# Local development only
+/.codex-cache/
+/.codex/config.toml

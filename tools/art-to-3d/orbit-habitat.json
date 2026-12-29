@@ -1,0 +1,189 @@
+{
+  "id": "orbit-habitat",
+  "title": "Орбита нектара · Окружение",
+  "recipeDir": "habitat",
+  "camera": {
+    "height": 26.8,
+    "distance": 29.7,
+    "projection": "orthographic"
+  },
+  "defaults": {
+    "triangleLimit": 1000,
+    "sheetSize": 1024
+  },
+  "references": [
+    "art/overviews/01-orbit.png",
+    "art/concepts/01-orbit.png"
+  ],
+  "assets": [
+    {
+      "id": "lamp",
+      "name": "Дорожный фонарь",
+      "region": [
+        697,
+        226,
+        41,
+        57
+      ],
+      "subject": "Один невысокий тёмный столбик с латунными ободками, широкое основание, сияющее золотое стекло и гранёный тёмно-синий колпачок как на дорожке перед домами.",
+      "clips": [],
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "fence",
+      "name": "Секция ограды",
+      "region": [
+        521,
+        217,
+        129,
+        55
+      ],
+      "subject": "Одна прямая секция ограды из двух слегка провисающих параллельных полированных реек тёмного ореха на двух стойках с золотистыми наконечниками. Без травы.",
+      "clips": [],
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "crystal",
+      "name": "Аметистовая друза",
+      "region": [
+        96,
+        262,
+        111,
+        125
+      ],
+      "subject": "Компактный сросток из трёх светящихся фиолетовых кристаллов с сиреневыми кончиками на общем основании из тёмно-синих камней.",
+      "clips": [],
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "tree",
+      "name": "Дерево острова",
+      "region": [
+        119,
+        0,
+        234,
+        225
+      ],
+      "subject": "Одно дерево с изогнутым толстым раздвоенным стволом и тремя шарообразными пышными кронами из крупных бирюзовых и синих листьев. Космическая яблоня без горшка.",
+      "clips": [],
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "pad",
+      "name": "Площадка взаимодействия",
+      "region": [
+        555,
+        385,
+        56,
+        39
+      ],
+      "subject": "Один круглый низкий золотой диск с тёмной выемкой и сияющей пиктограммой банки мёда в центре в точности как под ульем. Только площадка.",
+      "clips": [],
+      "direction": "Square sheet. THREE columns and TWO rows. Top row consists of three equally small thin horizontal side projections next to each other (front, back, left). Second row contains the fourth side projection on the far LEFT, the glowing circle showing the honey jar in the MIDDLE, and the dark bottom circular view on the RIGHT. Uniform gap, small scale, equal size grid cells. No labels. Retain all six complete views of this round golden game button, same honey jar symbol.",
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "wax",
+      "name": "Плитка воска",
+      "region": [
+        585,
+        80,
+        74,
+        56
+      ],
+      "subject": "Придумай предмет для мастерской в том же стиле. Одна толстая янтарно-золотая шестигранная плитка воска с выпуклым рельефным узором из трёх сот на лицевой поверхности.",
+      "clips": [],
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "pest",
+      "name": "Жук-вредитель",
+      "region": [
+        997,
+        470,
+        129,
+        100
+      ],
+      "subject": "Придумай жука-вредителя для грядок. Комичный хмурый жучок на шести коротких лапках, два маленьких усика, крупные белые глаза, тёмно-фиолетовый панцирь с двумя коралловыми надкрыльями и чёрными пятнами. Без ведра и крыльев пчелы.",
+      "clips": [
+        "Buzz"
+      ],
+      "sheetFrame": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "plotStates": [
+    {
+      "existingModel": "art/orbit-garden/bed.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-pair/flower.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-blooms/poppy.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-blooms/lavender.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-blooms/cornflower.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-blooms/sunflower.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-blooms/peony.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-pair/bee.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-breeds/arrow.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-breeds/barrel.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-breeds/bumble.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-breeds/ember.glb",
+      "layers": []
+    },
+    {
+      "existingModel": "art/orbit-breeds/queen.glb",
+      "layers": []
+    }
+  ]
+}

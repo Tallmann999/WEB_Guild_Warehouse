@@ -1,0 +1,31 @@
+const {chromium}=require('playwright'),fs=require('fs')
+;(async()=>{
+let b=await chromium.launch({channel:'msedge',headless:true,args:['--enable-unsafe-swiftshader']})
+try{
+let p=await b.newPage({viewport:{width:1440,height:910}})
+p.on('pageerror',e=>console.log(e.message.slice(0,200)))
+p.on('console',m=>{if(m.type()==='error')console.log(m.text().slice(0,120))})
+await p.goto(process.argv[2]||require('url').pathToFileURL(process.cwd()+'/index.html').href,{timeout:120000})
+await p.waitForSelector('canvas[data-ready="house-v2"]',{timeout:60000})
+const snap=async name=>{await p.waitForTimeout(340);await p.screenshot({path:name+'.jpg',quality:90})}
+await snap('Desk')
+const see=async id=>{await p.locator('[data-id="'+id+'"]').click();await p.waitForSelector('canvas[data-ready="'+id+'"]',{timeout:20000})}
+await see('item24');await snap('Helmet')
+await see('A01_Finn');await snap('Finn')
+await see('hunter');await snap('Thorn')
+await see('Vault');await snap('Vault')
+await see('item3')
+await p.locator('#art .ok').click();await p.locator('#mesh .redo').click();await p.fill('textarea','UV test')
+await p.reload();await p.waitForSelector('#art .ok.sel');await p.waitForSelector('#mesh .redo.sel')
+if(await p.inputValue('textarea')!=='UV test')throw Error('note')
+await p.locator('#art .del').click();await p.click('#art .del.sel')
+await p.selectOption('#category','');await p.click('#filter');await p.selectOption('#stock','missing');await p.fill('#query','Кинжал')
+if(await p.locator('#list [data-id="item19"]').count())throw Error('Кинжал ошибочно отмечен как отсутствующий')
+await p.selectOption('#stock','glb')
+await see('item19')
+await p.click('#version button');await p.waitForSelector('canvas[data-ready="item19_old"]')
+await p.click('#clear');await see('house')
+await p.setViewportSize({width:390,height:844});await snap('Mobile')
+console.log('PASS')
+}finally{await b.close()}
+})().catch(err=>{console.log(err.message.slice(0,400));process.exitCode=1})

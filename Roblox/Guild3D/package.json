@@ -1,0 +1,14 @@
+{
+  "name": "lootkeeper-guild-3d",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "luau-web": "1.5.1"
+  },
+  "scripts": {
+    "verify": "cd Heritage84 && node verify.cjs",
+    "test": "cd Heritage84 && node test.mjs",
+    "build": "cd Heritage84 && node bake.mjs && node assemble.mjs && node verify.cjs"
+  }
+}

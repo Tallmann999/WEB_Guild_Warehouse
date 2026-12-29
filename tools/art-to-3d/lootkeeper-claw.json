@@ -1,0 +1,26 @@
+{
+  "id": "lootkeeper-claw",
+  "title": "The Lootkeeper · Коготь зверя",
+  "recipeDir": "lootkeeper-claw",
+  "references": [
+    "Roblox/Guild3D/Collection/Трофеи/Art/0.png",
+    "Roblox/Mockups.png"
+  ],
+  "camera": {
+    "height": 26.8,
+    "distance": 29.7,
+    "projection": "orthographic"
+  },
+  "defaults": {
+    "triangleLimit": 1000,
+    "sheetSize": 1024
+  },
+  "assets": [
+    {
+      "id": "claw",
+      "name": "Коготь зверя",
+      "subject": "Изогнутый коготь со сколотым основанием и двумя витками шнура. Первый рисунок задаёт форму, второй — облик лавки. Покажи только коготь. Сохрани число витков и скол во всех проекциях.",
+      "clips": []
+    }
+  ]
+}

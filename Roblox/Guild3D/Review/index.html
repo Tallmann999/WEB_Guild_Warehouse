@@ -1,0 +1,34 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гильдия трофеев · Библиотека</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 42 46" width="38" height="42" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h34v28L21 43 4 32zM2 4h38M21 7v5m0 14v7M7 19Q21 4 35 19 21 34 7 19Z"/><path fill="currentColor" d="M21 13q6 6 0 12-6-6 0-12"/></svg><div>Гильдия трофеев<small>МАСТЕРСКАЯ</small></div></div>
+<div class="progress"><div>Проверено <b id="total"></b></div><div class="track"><div></div></div></div>
+<div class="actions"><span id="save"></span><button id="import" title="Импортировать решения"><i data-i="up"></i><span>Импорт</span></button><button id="export"><i data-i="down"></i>Экспорт</button></div><input hidden type="file" id="file" accept=".json">
+</header>
+<div id="workspace">
+<aside><div class="filters"><div class="line"><h2>Библиотека</h2><span id="count"></span><button id="close" title="Закрыть"><i data-i="x"></i></button></div>
+<label class="search"><i data-i="search"></i><input id="query" type="search" placeholder="Поиск по названию или ID" aria-label="Поиск"></label>
+<div class="line"><select id="category" aria-label="Раздел"><option value="">Все разделы</option></select><button id="filter" title="Фильтры"><i data-i="sliders"></i></button></div>
+<div id="extra" hidden><select id="stock" aria-label="Материалы"><option value="">Все материалы</option><option value="pair">4 вида и модель</option><option value="sheet">Есть 4 ракурса</option><option value="noart">Нет 4 ракурсов</option><option value="blank">Нет референса</option><option value="model">Есть 3D</option><option value="missing">Нет новой 3D</option><option value="glb">GLB и FBX</option><option value="scene">Из сцены</option><option value="old">Ранние формы</option><option value="note">С заметками</option></select>
+<select id="side" aria-label="Сторона оценки"><option value="">Обе стороны</option><option value="art">Только арт</option><option value="mesh">Только 3D</option><option value="draft">Ранняя форма</option></select><button id="clear">Сбросить фильтры</button></div>
+<div id="pills"></div></div>
+<div id="list"></div></aside>
+<main><div class="heading"><div><button id="catalog"><i data-i="list"></i>Библиотека</button><div id="crumb"></div><h1></h1></div>
+<div class="move"><span id="pos"></span><button id="prev" title="Назад (←)"><i data-i="left"></i></button><button id="next" title="Далее (→)"><i data-i="right"></i></button></div></div>
+<div id="compare"><section id="art"><div class="cap"><i data-i="picture"></i><h3>Арт-мокап</h3><span class="badge"></span></div>
+<div class="stage"><div class="artImage"><img id="picture" alt="Мокап" draggable="false"></div><div class="empty"></div><button class="expand" title="Развернуть арт"><i data-i="expand"></i></button></div>
+<div class="tools" id="choices"></div><div class="votes"></div></section>
+<section id="mesh"><div class="cap"><i data-i="cube"></i><h3>3D-модель</h3><span class="badge"></span></div>
+<div class="stage"><canvas></canvas><div class="empty"></div>
+<button class="expand" title="Развернуть 3D"><i data-i="expand"></i></button>
+<div id="float"><button id="plus" title="Приблизить"><i data-i="plus"></i></button><button id="minus" title="Отдалить"><i data-i="minus"></i></button><button id="reset" title="Сбросить вид"><i data-i="reset"></i></button></div>
+<div id="tris"></div><div id="version"></div></div>
+<div class="tools" id="modelTools"><button id="turn" title="Автовращение"><i data-i="spin"></i></button><select id="view" aria-label="Ракурс"><option value="-1">Общий вид</option><option value="0">Спереди</option><option value="1">Слева</option><option value="2">Сзади</option><option value="3">Справа</option><option value="4">Сверху</option><option value="5">Снизу</option><option value="6">4 вида</option></select><button id="wire"><i data-i="wire"></i>Сетка</button><button id="uv">UV</button></div><div class="votes"></div></section></div>
+<div class="memo"><div class="line"><i data-i="note"></i><b>Заметка</b><span id="description"></span></div><textarea maxlength="3000" rows="2" placeholder="Что изменить в форме, текстуре или развёртке?" aria-label="Заметка к объекту"></textarea></div>
+<div id="hint">Повторное нажатие снимает отметку. «Удалить» только помечает материал для отбора.</div>
+</main></div>
+<div id="toast" role="status"></div><dialog><h2>Загрузить решения?</h2><p></p><div class="line"><button id="cancel">Отмена</button><button id="ok">Загрузить</button></div></dialog>
+<dialog id="uvBox"><div class="line"><h2></h2><button id="uvClose" title="Закрыть UV"><i data-i="x"></i></button></div><canvas></canvas></dialog><script src="resources.js"></script><script defer src="app.js"></script>
+</body></html>
+
