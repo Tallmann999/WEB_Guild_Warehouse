@@ -1,0 +1,68 @@
+[
+  {
+    "from": 29,
+    "id": 19,
+    "clickToReadyMs": 317.2,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 19,
+    "id": 18,
+    "clickToReadyMs": 289,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 18,
+    "id": 20,
+    "clickToReadyMs": 311.6,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 20,
+    "id": 21,
+    "clickToReadyMs": 300.7,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 21,
+    "id": 22,
+    "clickToReadyMs": 383.8,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 22,
+    "id": 23,
+    "clickToReadyMs": 360.5,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 23,
+    "id": 25,
+    "clickToReadyMs": 353.6,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 25,
+    "id": 26,
+    "clickToReadyMs": 318.3,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 26,
+    "id": 27,
+    "clickToReadyMs": 434.9,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 27,
+    "id": 28,
+    "clickToReadyMs": 461.3,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 28,
+    "id": 29,
+    "clickToReadyMs": 488.8,
+    "framesBeforeCapture": 2
+  }
+]

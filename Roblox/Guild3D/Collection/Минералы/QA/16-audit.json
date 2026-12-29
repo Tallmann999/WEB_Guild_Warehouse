@@ -1,0 +1,188 @@
+{
+  "before": {
+    "file": "Models/16.glb",
+    "bytes": 2103748,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Ледяной кристалл",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Ледяной кристалл",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 948149
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 726721
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 282487
+      }
+    ]
+  },
+  "after": {
+    "file": "dedup-prune/16.glb",
+    "bytes": 2103708,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Ледяной кристалл",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Ледяной кристалл",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 948149
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 726721
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 282487
+      }
+    ]
+  },
+  "delta": {
+    "bytes": -40,
+    "meshTriangles": 0
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 6,
+    "triangles": 1000,
+    "closedParts": 8,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 7,
+    "triangles": 1000,
+    "closedParts": 6,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 8,
+    "triangles": 1000,
+    "closedParts": 52,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 9,
+    "triangles": 1000,
+    "closedParts": 47,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 10,
+    "triangles": 1000,
+    "closedParts": 13,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 11,
+    "triangles": 1000,
+    "closedParts": 49,
+    "uvOverlaps": 0
+  }
+]

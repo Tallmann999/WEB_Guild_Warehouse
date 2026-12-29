@@ -1,0 +1,38 @@
+[
+  {
+    "from": 11,
+    "id": 6,
+    "clickToReadyMs": 949.7,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 6,
+    "id": 7,
+    "clickToReadyMs": 461.5,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 7,
+    "id": 8,
+    "clickToReadyMs": 616.3,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 8,
+    "id": 9,
+    "clickToReadyMs": 682.1,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 9,
+    "id": 10,
+    "clickToReadyMs": 685.5,
+    "framesBeforeCapture": 2
+  },
+  {
+    "from": 10,
+    "id": 11,
+    "clickToReadyMs": 582.3,
+    "framesBeforeCapture": 2
+  }
+]

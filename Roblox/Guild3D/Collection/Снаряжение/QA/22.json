@@ -1,0 +1,80 @@
+{
+  "id": 22,
+  "title": "Охотничий лук",
+  "bytes": 2205464,
+  "triangles": 1000,
+  "vertices": 869,
+  "charts": 63,
+  "coverage": 51.8,
+  "overlap": 0,
+  "parts": [
+    [
+      "Wooden arc",
+      312
+    ],
+    [
+      "String",
+      20
+    ],
+    [
+      "Coil 0",
+      36
+    ],
+    [
+      "Coil 1",
+      36
+    ],
+    [
+      "Coil 2",
+      56
+    ],
+    [
+      "Coil 3",
+      56
+    ],
+    [
+      "Coil 4",
+      56
+    ],
+    [
+      "Coil 5",
+      56
+    ],
+    [
+      "Coil 6",
+      56
+    ],
+    [
+      "Coil 7",
+      56
+    ],
+    [
+      "Coil 8",
+      56
+    ],
+    [
+      "Coil 9",
+      36
+    ],
+    [
+      "Coil 10",
+      36
+    ],
+    [
+      "Crimson fold",
+      42
+    ],
+    [
+      "Crimson sash",
+      42
+    ],
+    [
+      "Ribbon tail A",
+      24
+    ],
+    [
+      "Ribbon tail B",
+      24
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 18,
+    "triangles": 1000,
+    "closedParts": 5,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 19,
+    "triangles": 1000,
+    "closedParts": 5,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 20,
+    "triangles": 1000,
+    "closedParts": 10,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 21,
+    "triangles": 1000,
+    "closedParts": 9,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 22,
+    "triangles": 1000,
+    "closedParts": 17,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 23,
+    "triangles": 1000,
+    "closedParts": 25,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 25,
+    "triangles": 1000,
+    "closedParts": 17,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 26,
+    "triangles": 1000,
+    "closedParts": 15,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 27,
+    "triangles": 1000,
+    "closedParts": 8,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 28,
+    "triangles": 1000,
+    "closedParts": 12,
+    "uvOverlaps": 0
+  },
+  {
+    "id": 29,
+    "triangles": 1000,
+    "closedParts": 12,
+    "uvOverlaps": 0
+  }
+]

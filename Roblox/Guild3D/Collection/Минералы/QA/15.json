@@ -1,0 +1,96 @@
+{
+  "id": 15,
+  "title": "Аметист",
+  "bytes": 2234536,
+  "triangles": 1000,
+  "vertices": 2869,
+  "charts": 108,
+  "coverage": 56.2,
+  "overlap": 0,
+  "parts": [
+    [
+      "crystal_0",
+      72
+    ],
+    [
+      "crystal_1",
+      72
+    ],
+    [
+      "crystal_2",
+      72
+    ],
+    [
+      "crystal_3",
+      72
+    ],
+    [
+      "crystal_4",
+      72
+    ],
+    [
+      "matrix_5",
+      96
+    ],
+    [
+      "matrix_6",
+      36
+    ],
+    [
+      "matrix_7",
+      36
+    ],
+    [
+      "matrix_8",
+      36
+    ],
+    [
+      "matrix_9",
+      36
+    ],
+    [
+      "matrix_10",
+      36
+    ],
+    [
+      "matrix_11",
+      36
+    ],
+    [
+      "matrix_12",
+      36
+    ],
+    [
+      "matrix_13",
+      36
+    ],
+    [
+      "matrix_14",
+      36
+    ],
+    [
+      "matrix_15",
+      36
+    ],
+    [
+      "matrix_16",
+      36
+    ],
+    [
+      "matrix_17",
+      36
+    ],
+    [
+      "matrix_18",
+      36
+    ],
+    [
+      "matrix_19",
+      36
+    ],
+    [
+      "matrix_20",
+      40
+    ]
+  ]
+}

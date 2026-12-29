@@ -1,0 +1,188 @@
+{
+  "before": {
+    "file": "Models/23.glb",
+    "bytes": 2314644,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Арбалет",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Арбалет",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 1141924
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 801866
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 306838
+      }
+    ]
+  },
+  "after": {
+    "file": "dedup-prune/23.glb",
+    "bytes": 2314608,
+    "validation": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 3,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 1536x1536.",
+          "severity": 2,
+          "pointer": "/images/0"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/1"
+        },
+        {
+          "code": "IMAGE_NPOT_DIMENSIONS",
+          "message": "Image has non-power-of-two dimensions: 768x768.",
+          "severity": 2,
+          "pointer": "/images/2"
+        }
+      ],
+      "truncated": false
+    },
+    "meshTriangles": 1000,
+    "meshes": [
+      {
+        "index": 0,
+        "name": "Арбалет",
+        "triangles": 1000,
+        "primitives": [
+          {
+            "triangles": 1000,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "index": 0,
+        "name": "Арбалет",
+        "alphaMode": "OPAQUE",
+        "extensions": []
+      }
+    ],
+    "textures": [
+      {
+        "index": 0,
+        "name": null,
+        "image": 0
+      },
+      {
+        "index": 1,
+        "name": null,
+        "image": 1
+      },
+      {
+        "index": 2,
+        "name": null,
+        "image": 2
+      }
+    ],
+    "images": [
+      {
+        "index": 0,
+        "name": null,
+        "mimeType": "image/jpeg",
+        "embeddedBytes": 1141924
+      },
+      {
+        "index": 1,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 801866
+      },
+      {
+        "index": 2,
+        "name": null,
+        "mimeType": "image/png",
+        "embeddedBytes": 306838
+      }
+    ]
+  },
+  "delta": {
+    "bytes": -36,
+    "meshTriangles": 0
+  }
+}

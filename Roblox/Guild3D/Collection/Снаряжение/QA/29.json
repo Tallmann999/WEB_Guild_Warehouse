@@ -1,0 +1,60 @@
+{
+  "id": 29,
+  "title": "Верёвка",
+  "bytes": 2314268,
+  "triangles": 1000,
+  "vertices": 946,
+  "charts": 76,
+  "coverage": 42.6,
+  "overlap": 0,
+  "parts": [
+    [
+      "Rope 0",
+      160
+    ],
+    [
+      "Rope 1",
+      160
+    ],
+    [
+      "Rope 2",
+      160
+    ],
+    [
+      "Rope 3",
+      160
+    ],
+    [
+      "Binding -1",
+      110
+    ],
+    [
+      "Binding 1",
+      110
+    ],
+    [
+      "Loose end",
+      60
+    ],
+    [
+      "Fibre 0",
+      16
+    ],
+    [
+      "Fibre 1",
+      16
+    ],
+    [
+      "Fibre 2",
+      16
+    ],
+    [
+      "Fibre 3",
+      16
+    ],
+    [
+      "Fibre 4",
+      16
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": 10,
+  "title": "Сухой корень",
+  "bytes": 2377736,
+  "triangles": 1000,
+  "vertices": 955,
+  "charts": 63,
+  "coverage": 44.5,
+  "overlap": 0,
+  "parts": [
+    [
+      "Taproot",
+      264
+    ],
+    [
+      "OuterEast",
+      120
+    ],
+    [
+      "OuterWest",
+      100
+    ],
+    [
+      "RearTwist",
+      130
+    ],
+    [
+      "WestFork",
+      90
+    ],
+    [
+      "EastFork",
+      64
+    ],
+    [
+      "Hook",
+      40
+    ],
+    [
+      "WestSpur",
+      32
+    ],
+    [
+      "Sinew",
+      48
+    ],
+    [
+      "EastSpur",
+      32
+    ],
+    [
+      "EastTwig",
+      24
+    ],
+    [
+      "WestTwig",
+      24
+    ],
+    [
+      "RearSpur",
+      32
+    ]
+  ]
+}
