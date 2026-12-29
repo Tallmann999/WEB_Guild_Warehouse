@@ -11,12 +11,16 @@
 | Основная игра, Luau, тесты, состав моделей | [Guild3D/Heritage84](Guild3D/Heritage84/) |
 | Автономная 3D-галерея с артами, UV и сетками | [Guild3D/Review/Library.html](Guild3D/Review/Library.html) в локальном браузере с WebGL |
 | Исходные GLB, карты, развёртки, листы и задания | [Guild3D/Collection](Guild3D/Collection/) и [manifest.json](Guild3D/Heritage84/manifest.json) |
-| Персонажи, Blender, FBX и иллюстрации | [GuildCast](GuildCast/), [Thorn3D](Thorn3D/), [Visitors2D](Visitors2D/), [Cast](Guild3D/HeritageWeb84/Cast/) |
+| Персонажи, Blender, FBX и иллюстрации | [GuildCast](GuildCast/), [Торн R6 V2](ThornR6/V2/), [шесть посетителей R6](VisitorsR6/index.html), [Visitors2D](Visitors2D/), [Cast](Guild3D/HeritageWeb84/Cast/) |
 | Мокапы, ракурсы и планы | [Mockups.png](Mockups.png), [альбом](Roblox-реализм/index.html), [интерьеры](Guild3D/InteriorStudy/), [модули](Guild3D/ModularHouse/) |
 | Скриншоты, видео и прогоны | [Heritage84/QA](Guild3D/Heritage84/QA/), [proof](Guild3D/proof/) |
 | Более ранние сборки | [Heritage](Guild3D/Heritage/), [dist](Guild3D/dist/), [первый прототип](Prototype.md) |
 
 Три этапа из локального Git Guild3D перенесены в историю этой папки. В сообщениях коммитов сохранены исходные идентификаторы. В текущем состоянии модели сгруппированы по категориям. Для поиска старого варианта используйте `git log -- Roblox/Guild3D/Collection`. Весь проект клонируется из одного репозитория.
+
+### Персонажи R6
+
+[Галерея R6](VisitorsR6/index.html) и [Торн V2](ThornR6/V2/) хранятся отдельно от действующих персонажей в Heritage84. Предыдущий [Thorn3D](https://github.com/Tallmann999/WEB_Guild_Warehouse/tree/1b9c57314535e603e4f9773b0fe28772a607d2ae/Roblox/Thorn3D) доступен в истории проекта.
 
 ## Продолжить разработку
 
