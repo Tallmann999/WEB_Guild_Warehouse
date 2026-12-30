@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "project_name": "The Lootkeeper · Звёздная лавка",
+  "phase": "research",
+  "scope": "Roblox Workshop84",
+  "prototype_platform": "Roblox",
+  "dimension": "3D",
+  "target_device": "PC, touch",
+  "production_engine": "Roblox Studio",
+  "distribution_channel": "local",
+  "business_model": "В игре только монеты. Платная косметика остаётся гипотезой.",
+  "active_feature_id": null,
+  "decisions": [
+    "Изолированная сборка Workshop84 рядом с Heritage84. Исходная Phaser-версия сохранена.",
+    "Горка из восьми находок, автоматический перелёт по нажатию, послойное раскрытие модели и вращение. Сборка из открытого ящика, две выдачи за смену.",
+    "Лесная гильдия из Parts, отдельные модели дома, двора, мебели и деревьев."
+  ],
+  "assumptions": [
+    "Со второго дня от одной до трёх поставок на заказ.",
+    "Время по событиям, без таймера ожидания."
+  ],
+  "open_questions": [
+    "Подтверждение направления автором"
+  ],
+  "idea_revision": 2,
+  "research_revision": 2,
+  "research_decision": null,
+  "research_status": "review",
+  "last_verified_test": "Roblox/Guild3D/Workshop84/QA/Playtest.md",
+  "human_test": "not_run",
+  "tool_status": {
+    "studio": "local_play_through_first_parcel_saved",
+    "place": "Roblox/Guild3D/Workshop84/Lootkeeper-Workshop84.rbxlx",
+    "sync": "local sources embedded, no live sync",
+    "autonomous": "passed",
+    "mobile": "not_run"
+  },
+  "next_action": "Обсудить с автором темп и удобство первой смены. Исследование ожидает решения автора.",
+  "updated_at": "2026-12-30"
+}

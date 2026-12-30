@@ -1,14 +1,15 @@
 # The Lootkeeper в Roblox
 
-**Актуальная сборка — [Lootkeeper-84-Play.rbxlx](Guild3D/Heritage84/Lootkeeper-84-Play.rbxlx)**. После клонирования с Git LFS откройте её в Roblox Studio через File → Open from File и нажмите **F5**. На Windows также есть [Open-Lootkeeper.cmd](Open-Lootkeeper.cmd). В редакторе видна долина. Лавка появится в Play. Для игры уже встроены геометрия, текстуры и скрипты. Подключение к сайту 2D-версии и сборка через Node.js не требуются. Звуковые эффекты зависят от загрузки из Roblox.
+**[Звёздная лавка · Workshop84](Guild3D/Workshop84/Lootkeeper-Workshop84.rbxlx)** запускается через [Open-Lootkeeper.cmd](Open-Lootkeeper.cmd) или File → Open from File в Roblox Studio. После клонирования нужен Git LFS. Нажмите **F5**. Откройте лавку, купите мешок, разберите горку и очистите неизвестную находку. Примите заказ повара и перенесите товары из открытых ящиков в посылку.
 
-Откройте лавку, купите мешок Финна за 10 монет и изучите предмет с печатью. Разложите восемь находок, позовите покупателя и примите заказ. Выберите товары в сундуках и нажмите «Выдать». [Подробности игры и проверки](Guild3D/Heritage84/README.md).
+[Галерея прохождения](Guild3D/Workshop84/index.html) · [Инструкции по сборке и проверке Workshop84](Guild3D/Workshop84/README.md) · [Предыдущая игра Heritage84](Guild3D/Heritage84/Lootkeeper-84-Play.rbxlx).
 
 ## Где что лежит
 
 | Материалы | Путь |
 | --- | --- |
-| Основная игра, Luau, тесты, состав моделей | [Guild3D/Heritage84](Guild3D/Heritage84/) |
+| Звёздная лавка, Luau, тесты и галерея | [Guild3D/Workshop84](Guild3D/Workshop84/) |
+| Heritage84, исходники каталога моделей | [Guild3D/Heritage84](Guild3D/Heritage84/) |
 | Автономная 3D-галерея с артами, UV и сетками | [Guild3D/Review/Library.html](Guild3D/Review/Library.html) в локальном браузере с WebGL |
 | Исходные GLB, карты, развёртки, листы и задания | [Guild3D/Collection](Guild3D/Collection/) и [manifest.json](Guild3D/Heritage84/manifest.json) |
 | Персонажи, Blender, FBX и иллюстрации | [GuildCast](GuildCast/), [Торн R6 V2](ThornR6/V2/), [шесть посетителей R6](VisitorsR6/index.html), [Visitors2D](Visitors2D/), [Cast](Guild3D/HeritageWeb84/Cast/) |
@@ -22,7 +23,7 @@
 
 [Галерея R6](VisitorsR6/index.html) и [Торн V2](ThornR6/V2/) хранятся отдельно от действующих персонажей в Heritage84. Предыдущий [Thorn3D](https://github.com/Tallmann999/WEB_Guild_Warehouse/tree/1b9c57314535e603e4f9773b0fe28772a607d2ae/Roblox/Thorn3D) доступен в истории проекта.
 
-## Продолжить разработку
+## Продолжить разработку Heritage84
 
 Для запуска из готового файла достаточно Studio. Для разработки нужны Node.js 24, pnpm и полностью загруженные файлы Git LFS. Запускайте команды **из корня репозитория**.
 
@@ -32,7 +33,7 @@ pnpm --dir Roblox/Guild3D run verify
 pnpm --dir Roblox/Guild3D test
 ```
 
-Проверка verify сверяет скрипты с XML, бинарные данные, карты и SHA-256 исходных GLB. Тесты прогоняют правила и имитируют вызовы сервера. Для сборки после изменений в моделях или Luau выполните `pnpm --dir Roblox/Guild3D run build`. Эта команда обновляет bundle.json, manifest.json и основной файл Studio. Сохраните сделанные только в Studio правки до пересборки. Соседний `Lootkeeper-84.rbxlx` остаётся предыдущей версией. Для правок только Luau можно выполнить `node assemble.mjs`, затем `node verify.cjs` в папке `Guild3D/Heritage84`.
+Для Heritage84 проверка verify сверяет скрипты с XML, бинарные данные, карты и SHA-256 исходных GLB. Тесты прогоняют правила и имитируют вызовы сервера. Для сборки после изменений в моделях или Luau выполните `pnpm --dir Roblox/Guild3D run build`. Эта команда обновляет bundle.json, manifest.json и основной файл Studio. Сохраните сделанные только в Studio правки до пересборки. Соседний `Lootkeeper-84.rbxlx` остаётся предыдущей версией. Для правок только Luau можно выполнить `node assemble.mjs`, затем `node verify.cjs` в папке `Guild3D/Heritage84`.
 
 ## Модели по арт-мокапам
 

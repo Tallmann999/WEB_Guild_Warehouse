@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "luau-web": "^1.5.1"
+  }
+}

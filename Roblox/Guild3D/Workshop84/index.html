@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Звёздная лавка • Workshop 84</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#091f23;color:#f8eed5;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1400px,94%);margin:auto;padding:24px 0 42px}header,nav,footer,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.line{justify-content:space-between}small{color:#93e5c4;letter-spacing:.14em;font-size:12px;font-weight:650}
+h1{font:clamp(28px,4vw,48px)/1.15 Georgia;margin:5px 0 15px}a{color:#f3c477;text-underline-offset:4px}button{cursor:pointer;background:#123438;color:#f8eed5;border:1px solid #39605c;border-radius:10px;font:inherit;padding:9px 16px}
+button:hover,button:focus-visible{border-color:#f6cb75}button[aria-pressed=true]{color:#102f30;background:#ffd58b;font-weight:650}
+nav{margin:10px 0 18px;gap:7px}figure{padding:0;margin:0}img{display:block;width:100%;border-radius:14px;aspect-ratio:1577/772;object-fit:contain;background:#0e282c}figcaption{padding:15px 3px 4px}h2{font-size:clamp(20px,2.4vw,30px);margin:0}p{margin:9px 0;color:#c1dcd5;max-width:85ch}footer{margin-top:24px;border-top:1px solid #345352;padding-top:20px}footer nav{margin:0}#page{min-width:76px;text-align:center}#src{letter-spacing:.06em}
+@media(max-width:640px){button{padding:7px 10px;font-size:14px}nav{gap:5px}main{padding-top:12px}header{gap:0}small{font-size:10px}}
+</style>
+<main><header><div><small>THE LOOTKEEPER　/　ROBLOX　•　30.12.2026</small><h1>Звёздная лавка</h1></div><a href="Lootkeeper-Workshop84.rbxlx">Файл Roblox Studio ↗</a></header>
+<nav id="tabs"></nav>
+<figure><a id="zoom"><img id="picture" alt=""></a>
+<figcaption><div class="line"><h2 id="title"></h2><small id="src"></small></div><p id="desc"></p></figcaption></figure>
+<footer><nav><button id="prev" aria-label="Предыдущий кадр">←</button><span id="page"></span><button id="next" aria-label="Следующий кадр">→</button></nav>
+<a href="../../../docs/game/concept.md">Концепт</a><a href="../../../docs/game/research.md">Разбор четырёх игр</a><a href="QA/Playtest.md">Проверки</a></footer>
+</main>
+<script>
+const frames=[
+["Двор","Line","Очередь у лавки","Четыре покупателя двигаются от дорожки к стойке. В декабре и январе вдоль дорожки горят гирлянды.",2],
+["Прилавок","Supplier","Авантюрист Финн","Финн продаёт мешок и остаётся до поворота камеры к рабочему столу. Первым за ним стоит повар Том.",2],
+["Сортировка","Pile","Восемь находок на сукне","Нажмите на предмет, чтобы отправить его по дуге в нужный сундук. Под знаком вопроса спрятана грязная находка.",2],
+["Щётка","Mud","Что прячется под мусором","Удерживайте щётку на пятне или трите его движениями мыши или пальца.",2],
+["Очистка","Reveal","Три участка из шести","В просвете уже можно разглядеть часть настоящей модели.",2],
+["Осмотр","Rotation","Обломки костей","Поверните находку в любую сторону. За первое восстановление этого вида начислено 12 монет.",2],
+["Покупатель","Cook","Заказ Тома","До приёма заказа видны гость, товары и сумма оплаты.",2],
+["Ящик","Drawer","Открытый сундук у коробки","Список слева открывает сундук. Из правой панели товар можно перенести мышью или выбрать нажатием.",2],
+["Ошибка","Incorrect","Товар останется в запасах","При попытке положить в посылку язык зверя появляется пояснение. Счётчик остаётся на нуле.",2],
+["Посылка","PackedOne","Бобы уже в коробке","Ящик остался на столе. Чтобы продолжить, выберите строку стейка или сундук с мясом.",2],
+["Концепт","Starfall","Лавка у звёздного моста","Финн приносит добычу, повар ждёт у двери. Владелец решает, как разобрать находки и кому отправить посылку. К вечеру он выбирает, на что потратить выручку."],
+["Мета-механика","Shop","Что купить после первой выдачи","Щётка ускоряет очистку, лампа находит ящик, лента увеличивает чаевые. Позднее можно нанять помощников и изменить отделку. Лавка сохраняет резерв в 40 монет.",1],
+["Инвентарь","Shelf","Те же вещи на полках","Откройте карточку, чтобы осмотреть предмет. Стрелки фильтруют сундуки. После этого кадра кристальная кость перенесена к костям и рогам.",1],
+["Мост","Portal","Дорога к архиву","Низкие бордюры отделяют путь от клумб. Светильники повторяют маршрут через воду. За мостом стоят закрытые декоративные ворота."],
+["Ночь","Evening","Вечерний двор","После второй выдачи гаснет дневной свет. Вход и каменная дорожка остаются освещёнными."],
+["Сон","Moon","До следующего утра","Владелец видит итог смены, может потратить выручку или лечь спать. На рассвете после первого дня открывается ремонт."],
+["Гильдия","Guild","Третья стадия","Широкая лестница, два дополнительных фронтона, флаги и расширенное помещение. В архитектуре дома 3 860 треугольников без мебели."],
+["До переделки","Entrance","Первый проход до замены дома","Снимок ранней версии с прежним окружением. Сравните с кадром «Двор».",1]
+]
+const el=id=>document.getElementById(id)
+function show(n){
+ n=(n+frames.length)%frames.length
+ const [tab,key,title,desc,play]=frames[n]
+ el("picture").src=el("zoom").href="QA/"+key+".jpg"
+ el("picture").alt=title
+ el("title").textContent=title
+ el("desc").textContent=desc
+ el("src").textContent=play===2?"STUDIO PLAY  /  WORKSHOP84":play?"STUDIO PLAY  /  ДО ЗАМЕНЫ ДОМА":"STUDIO EDIT  /  НОВАЯ СЦЕНА"
+ el("page").textContent=(n+1)+" / "+frames.length
+ Array.from(el("tabs").children).forEach((b,j)=>b.setAttribute("aria-pressed",j===n))
+ el("prev").onclick=()=>show(n-1)
+ el("next").onclick=()=>show(n+1)
+}
+frames.forEach(([text],i)=>{const b=document.createElement("button");b.textContent=text;b.onclick=()=>show(i);el("tabs").append(b)})
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")el("prev").click();if(e.key==="ArrowRight")el("next").click()})
+show(0)
+</script></html>
